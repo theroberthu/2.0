@@ -6,6 +6,47 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.16 - Walmart Agent Gateway article: Muse update (2026-11-28)
+
+**What changed.** `/blog/walmart-agent-gateway-agent-profiles`, Supabase
+`content` and `updated_at` only. Script: `scripts/update-walmart-agent-gateway-muse.mjs`.
+- A dated update box (244-word draft, 252 words after edits) above the opening
+  paragraph: on November 24, Walmart announced that shoppers could use Meta's
+  Muse to find products, build a basket and check out through its Agent
+  Gateway, linking Walmart's announcement at the first mention. Muse takes the
+  request; Walmart finds matching products. The box says the announcement does
+  not say how Muse orders or presents what Walmart returns, or whether Walmart
+  has any say in the final ranking, and that Walmart disclosed no usage, order
+  or sales figures.
+- One body sentence dated: "At the October announcement, Walmart had not named
+  any companies in the beta or disclosed usage."
+- "What remains unknown" split into "Answered since October" and "Still not
+  disclosed".
+- Unchanged: H1, slug, meta title and description, excerpt, tags,
+  `published_at` (October 22). `updated_at` is now 2026-11-28, which feeds
+  `article:modified_time` and JSON-LD `dateModified`.
+
+**Why.** Walmart's November 24 announcement put the Agent Profiles model from
+the October article into a live purchasing flow with a named agent. The update
+follows senior-editor review: open with the verified fact rather than a
+"first agent" claim, separate sign-in from Agent Profile setup, and date the
+October claim instead of calling the text preserved as published.
+
+**Release checks.** Dry run rerun against the current article immediately
+before applying: content unchanged since the reviewed preview (same SHA-256),
+output identical to the preview. A rollback copy of the full row was saved
+first. After applying, only `content` and `updated_at` changed. Live: update
+box present with the November 28 label, source link resolves (200), canonical
+unchanged, visible date still October 22, JSON-LD `datePublished` October 22
+and `dateModified` November 28, no dashes. IndexNow submitted.
+
+**AI Commerce 2027.** No change. The tracker already records the November 24
+rollout (Release 2.11).
+
+**Follow-ups.** None.
+
+---
+
 ## Release 2.15 - Videos: Amazon inventory placement and UPS Worldport (2026-11-27)
 
 **What changed.** In `src/lib/videos.ts`:
