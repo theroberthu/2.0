@@ -43,7 +43,13 @@ and `dateModified` November 28, no dashes. IndexNow submitted.
 **AI Commerce 2027.** No change. The tracker already records the November 24
 rollout (Release 2.11).
 
-**Follow-ups.** None.
+**Follow-up (2026-11-28): indexing not yet requested.** Test Live URL passed
+("URL is available to Google", "Page can be indexed", one valid breadcrumb
+item), but Request Indexing returned "Quota Exceeded" (daily quota). The older
+version is already indexed. IndexNow was submitted.
+
+**Follow-ups.**
+- Rerun Test Live URL and Request Indexing on or after November 29.
 
 ---
 
