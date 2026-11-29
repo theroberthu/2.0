@@ -48,8 +48,15 @@ thematic, not strict semver.
 **Expected impact.** Two indexable pages, including a fresh homepage feature
 that connects to the existing AI cooling video.
 
+**Shipped.** Commit 8174107. Live checks passed for both pages: 200, search
+titles, canonical URLs, VideoObject upload dates and durations, no dashes; all
+four images 200; homepage features the NVIDIA video; sitemap has 192 URLs with
+both pages; the UNIQLO and Nike pages show their new Shorts. IndexNow 200 for
+both pages, `/videos` and `/`.
+
 **Follow-ups.**
 - No POST_VIDEOS pairing suggested for either video.
+- Request Indexing in Search Console only if the user asks (Test Live URL first).
 
 ---
 
