@@ -54,9 +54,15 @@ four images 200; homepage features the NVIDIA video; sitemap has 192 URLs with
 both pages; the UNIQLO and Nike pages show their new Shorts. IndexNow 200 for
 both pages, `/videos` and `/`.
 
+**Follow-up (2026-11-29): indexing requested.** Both pages were already
+indexed with their videos (Search Console showed "URL is on Google" and "1 video
+indexed"). At the user's request, Test Live URL passed for each ("URL is
+available to Google", "Page can be indexed", video detected, one valid
+breadcrumb and one valid video item), then Request Indexing returned "URL was
+added to a priority crawl queue". Done in the built-in browser.
+
 **Follow-ups.**
 - No POST_VIDEOS pairing suggested for either video.
-- Request Indexing in Search Console only if the user asks (Test Live URL first).
 
 ---
 
@@ -102,8 +108,10 @@ rollout (Release 2.11).
 item), but Request Indexing returned "Quota Exceeded" (daily quota). The older
 version is already indexed. IndexNow was submitted.
 
-**Follow-ups.**
-- Rerun Test Live URL and Request Indexing on or after November 29.
+**Follow-up (2026-11-29): indexing requested.** At the user's request, Test
+Live URL passed again (9:51 AM: "URL is available to Google", "Page can be
+indexed", one valid breadcrumb item), then Request Indexing returned "URL was
+added to a priority crawl queue". Closes the quota follow-up.
 
 ---
 
