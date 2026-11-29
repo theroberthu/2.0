@@ -6,6 +6,53 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.17 - Videos: NVIDIA liquid cooling and NASA JPL EELS (2026-11-29)
+
+**What changed.** In `src/lib/videos.ts`:
+- `/videos/nvidia-ai-computer-liquid-cooling-plumbing` ("Why NVIDIA's AI
+  Computers Need Plumbing", 1:59, Energy and infrastructure). Search title
+  "NVIDIA GB200 Liquid Cooling: Why AI Computers Need Plumbing". Now the
+  homepage featured video (`FEATURED_VIDEO_SLUG`, was the Amazon inventory
+  placement page). Links in body copy to the existing Schneider / Motivair
+  video. Related research: the DoorDash / Instacart physical-layer article and
+  "AI Won't Fix Broken Work".
+- `/videos/nasa-jpl-eels-snake-robot-screws` ("Why NASA Built a Robot Out of
+  Screws", 2:51, AI in practice). Search title "NASA JPL's EELS Snake Robot:
+  Why It Moves on Screws". Related research: the Visa agent benchmark (stop
+  rule) article and the Target Ask Target article.
+- Shorts added to the top of the row: "Why UNIQLO Makes This Box Collapse"
+  (linked to the UNIQLO RFID checkout page, which its YouTube description cites
+  as the related story) and "Nike's Cooling Trick Is Hiding Between the
+  Stitches" (linked to the Nike Aero-FIT page, its "Full story").
+- Four thumbnails under `public/images/videos/` and `public/images/shorts/`.
+- `/videos` now reads 50 documentaries plus 90 Shorts; the sitemap has 192 URLs.
+
+**Why.** Four new uploads on the channel (November 27 and 28). Checks:
+- NVIDIA: the DGX GB200 user guide confirms coolant through manifolds and cold
+  plates on the CPUs and GPUs, air cooling for networking and storage, 18
+  compute trays of 2 Grace CPUs and 4 Blackwell GPUs (72 GPUs over NVLink) and
+  about 120 kW per rack. NVIDIA's October 21, 2026 DSX release confirms the
+  closed loop, outdoor dry coolers compared to large radiators, and that local
+  climate decides whether supplemental mechanical cooling is needed. Motivair
+  deal terms match the Schneider releases already cited on the Schneider page.
+- NASA JPL: the EELS page and the two May 8, 2023 JPL pages confirm the screw
+  propulsion, white plastic and black metal screws, first prototype in 2019,
+  the 3D map from four stereo camera pairs and lidar, 48 actuators with
+  force-torque sensing, risk-aware autonomy, the Enceladus inspiration, "In
+  Development" status and no NASA mission. JPL dates the Athabasca Glacier
+  perception-head test only to 2022; the video's "September 2022" comes from
+  the media reel shot list, which was not opened, so the page says "In 2022".
+- JPL pages refused curl; they and the transcripts were read in the built-in
+  browser, now the default.
+
+**Expected impact.** Two indexable pages, including a fresh homepage feature
+that connects to the existing AI cooling video.
+
+**Follow-ups.**
+- No POST_VIDEOS pairing suggested for either video.
+
+---
+
 ## Release 2.16 - Walmart Agent Gateway article: Muse update (2026-11-28)
 
 **What changed.** `/blog/walmart-agent-gateway-agent-profiles`, Supabase

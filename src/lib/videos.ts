@@ -74,6 +74,261 @@ export function youtubeThumbnailUrl(id: string): string {
 
 export const VIDEOS: VideoEntry[] = [
   {
+    slug: 'nvidia-ai-computer-liquid-cooling-plumbing',
+    youtubeId: 'DhxaarYLsY0',
+    youtubeTitle: 'Why NVIDIA’s AI Computers Need Plumbing',
+    h1: 'Why NVIDIA’s AI Computers Need Plumbing',
+    seoTitle: 'NVIDIA GB200 Liquid Cooling: Why AI Computers Need Plumbing',
+    metaDescription:
+      'NVIDIA’s GB200 racks run coolant through cold plates on the chips. Why that turns an AI computer purchase into a facility decision, and where the heat goes.',
+    dek: 'Electricity goes in. Heat has to come out.',
+    uploadDate: '2026-11-28T16:00:13-08:00',
+    duration: 'PT1M59S',
+    durationLabel: '2 min',
+    topic: 'Energy and infrastructure',
+    subject: 'NVIDIA liquid cooling',
+    thumbnail: '/images/videos/nvidia-ai-computer-liquid-cooling-plumbing.jpg',
+    thumbnailAlt: 'Video thumbnail: Robert Hu holding a tablet in a server corridor beside thick black coolant hoses, under the words NVIDIA AI Needs Plumbing. Labeled editorial composite.',
+    sections: [
+      {
+        paragraphs: [
+          'Look at the back of an NVIDIA AI computer and you find plumbing. The thick hoses on a GB200 rack carry coolant. Electricity goes in, and heat has to come out.',
+        ],
+      },
+      {
+        heading: 'Follow the coolant',
+        paragraphs: [
+          'NVIDIA’s DGX GB200 user guide describes liquid that runs up and down the rack through manifolds, then through cold plates attached to the CPUs and GPUs in each compute tray. Networking, storage and other components are still air cooled, with fans pushing air through the system.',
+          'The liquid has only moved the heat. Somewhere else, equipment has to remove it from the cooling loop.',
+        ],
+      },
+      {
+        heading: 'The compute tray',
+        paragraphs: [
+          'The video shows a worker assembling a compute tray in NVIDIA’s 2025 Blackwell assembly film. An NVL72 rack holds 18 of those trays, each with two Grace CPUs and four Blackwell GPUs, for 72 GPUs connected over NVLink so they can exchange information. NVIDIA puts the rack’s power consumption at about 120 kW.',
+        ],
+      },
+      {
+        heading: 'The facility decision',
+        paragraphs: [
+          'That is where a computer purchase becomes a facility decision. The question is no longer only which processor to buy. It is what the site can power, cool and maintain.',
+        ],
+      },
+      {
+        heading: 'The $850 million deal',
+        paragraphs: [
+          'In October 2024, Schneider Electric announced an $850 million cash deal for an initial 75% controlling stake in Motivair, a specialist in cooling powerful computers. The figure includes the value of a tax step-up, and the deal closed in February 2025. Schneider was buying into the equipment around computing, including coolant distribution units, cold plates and heat exchangers.',
+          'That amount was for a controlling stake in a business. It was not the price of these hoses or of one NVIDIA rack, and it was not an NVIDIA acquisition. [The deal, and the cooling tradeoffs behind it](/videos/schneider-motivair-ai-liquid-cooling), has its own video.',
+        ],
+      },
+      {
+        heading: 'Where the heat goes',
+        paragraphs: [
+          'Liquid cooling does not mean every drop is used once and thrown away. On October 21, 2026, NVIDIA described DSX reference designs in which coolant circulates in a closed loop and outdoor dry coolers, which it compares to large radiators, release the heat into the air without evaporating water. NVIDIA says local climate determines whether supplemental mechanical cooling is needed in the hottest periods.',
+          'The DSX designs are a separate, later announcement. The GB200 footage in the video dates from 2025.',
+        ],
+      },
+      {
+        heading: 'Look around the back',
+        paragraphs: [
+          'Next time someone shows you an extraordinary AI computer, look around the back. The less photogenic part may explain the next business opportunity.',
+        ],
+      },
+    ],
+    takeaways: [
+      'In NVIDIA’s GB200 racks, coolant runs through cold plates on the CPUs and GPUs. Networking and storage are still air cooled.',
+      'Liquid only moves the heat. Equipment elsewhere has to remove it from the loop.',
+      'An NVL72 rack connects 72 Blackwell GPUs, and NVIDIA puts its power consumption at about 120 kW. Buying one becomes a question of what the site can power, cool and maintain.',
+      'Schneider Electric’s $850 million deal bought an initial 75% of Motivair, a cooling equipment business. It was not the price of a rack, and it was not an NVIDIA purchase.',
+      'NVIDIA’s October 2026 DSX designs circulate coolant in a closed loop and release heat through outdoor dry coolers. Local climate can still require extra mechanical cooling.',
+    ],
+    chapters: [
+      { time: '0:00', label: 'Look at the hoses' },
+      { time: '0:10', label: 'Follow the coolant' },
+      { time: '0:25', label: 'The compute tray' },
+      { time: '0:40', label: 'The facility decision' },
+      { time: '0:51', label: 'The historical $850 million deal' },
+      { time: '1:03', label: 'Buying the equipment around computing' },
+      { time: '1:18', label: 'A closed loop still has to shed heat' },
+      { time: '1:43', label: 'Look around the back' },
+    ],
+    sources: [
+      {
+        label: 'NVIDIA DGX GB Rack Scale Systems User Guide: Hardware (NVIDIA documentation)',
+        date: 'Checked November 29, 2026',
+        href: 'https://docs.nvidia.com/dgx/dgxgb200-user-guide/hardware.html',
+      },
+      {
+        label: 'Schneider Electric strengthens its leading position in Data Centers by acquiring Motivair Corporation (press release)',
+        date: 'October 17, 2024',
+        href: 'https://www.se.com/ww/en/assets/564/document/492190/Schneider-Electric-acquires-Motivair-Corporation.pdf',
+      },
+      {
+        label: 'Schneider Electric completes transaction to acquire Motivair Corporation (press release)',
+        date: 'February 28, 2025',
+        href: 'https://www.se.com/ww/en/assets/564/document/506659/Schneider%20Electric-completes-acquisition-of-Motivair-Corporation.pdf',
+      },
+      {
+        label: 'European Ecosystem Builds World’s Most Efficient AI Factories With NVIDIA DSX (NVIDIA)',
+        date: 'October 21, 2026',
+        href: 'https://nvidianews.nvidia.com/news/european-ecosystem-builds-worlds-most-efficient-ai-factories-with-nvidia-dsx/',
+      },
+      {
+        label: 'First Look: NVIDIA DGX SuperPOD with DGX GB200 Systems (NVIDIA Developer, YouTube)',
+        date: 'April 7, 2025',
+        href: 'https://www.youtube.com/watch?v=uWECSx5CoiM',
+        note: 'Official film excerpted in the video.',
+      },
+      {
+        label: 'Building the Blackwell NVL72: Millions of Parts, One AI Superchip (NVIDIA, YouTube)',
+        date: 'June 11, 2025',
+        href: 'https://www.youtube.com/watch?v=YsiccpVKUIs',
+        note: 'Official film excerpted in the video.',
+      },
+    ],
+    sourcesNote:
+      'The sources cited in the video. Rack and cooling details come from NVIDIA’s documentation, and the deal terms from Schneider Electric’s releases. The footage shows NVIDIA’s 2025 GB200 systems; the October 2026 DSX designs are a separate announcement. Stock scenes are illustrative and do not show an NVIDIA or Motivair facility.',
+    related: [
+      {
+        href: '/blog/doordash-instacart-physical-layer-ai-commerce',
+        title: 'DoorDash Is Buying Instacart to Win the Physical Layer of AI Commerce',
+        note: 'The value sits in the physical system around the headline technology. The same point, in grocery fulfillment.',
+      },
+      {
+        href: '/blog/ai-wont-fix-broken-work',
+        title: 'AI Won’t Fix Broken Work',
+        note: 'The new tool is only part of the decision. What surrounds it decides whether it works.',
+      },
+    ],
+    credits:
+      'Written by Robert Hu; narration uses his authorized AI voice. Brief muted excerpts and frame grabs from NVIDIA Developer’s April 2025 SuperPOD tour and NVIDIA’s June 2025 Blackwell assembly film are analyzed with original commentary, with partner credits retained and source audio removed. This is commentary use, not a confirmed footage licence. Independent stock is illustrative, not footage of an NVIDIA or Motivair facility. Original diagrams are simplified illustrations. The thumbnail is a labeled editorial composite of Robert Hu beside illustrative cooling equipment; it does not document an NVIDIA facility visit and is not an employee portrait. Music: “Machina” by Scott Buckley, CC BY 4.0.',
+    feature: {
+      eyebrow: 'Featured Video',
+      title: 'Why NVIDIA’s AI Computers Need Plumbing',
+      description:
+        'The hoses on NVIDIA’s GB200 racks carry coolant to the chips. Why that turns an AI computer purchase into a facility decision, and where the heat finally goes.',
+      cta: 'Watch the video',
+    },
+  },
+  {
+    slug: 'nasa-jpl-eels-snake-robot-screws',
+    youtubeId: '-HhV5kNFu00',
+    youtubeTitle: 'Why NASA Built a Robot Out of Screws',
+    h1: 'Why NASA Built a Robot Out of Screws',
+    seoTitle: 'NASA JPL’s EELS Snake Robot: Why It Moves on Screws',
+    metaDescription:
+      'NASA JPL’s EELS robot moves on rotating screws instead of wheels. What its Earth tests from 2019 to 2023 show, and what they do not prove yet.',
+    dek: 'Those white rings are turning, but they are not wheels.',
+    uploadDate: '2026-11-27T16:00:09-08:00',
+    duration: 'PT2M51S',
+    durationLabel: '3 min',
+    topic: 'AI in practice',
+    subject: 'NASA JPL EELS robot',
+    thumbnail: '/images/videos/nasa-jpl-eels-snake-robot-screws.jpg',
+    thumbnailAlt: 'Video thumbnail: the EELS snake robot lying on snow, its body lined with white screw rings, under the words NASA’s Snake Robot, No Wheels. Credit NASA/JPL-Caltech; AI-assisted enhancement of a field-test frame.',
+    sections: [
+      {
+        paragraphs: [
+          'Watch the white rings. They are turning, but they are not wheels. EELS, an experimental snake-like robot from NASA’s Jet Propulsion Laboratory, moves on screws, and its designers had an unusual destination in mind: a narrow opening in the ice.',
+          'The footage in the video comes from Earth tests between 2019 and 2023. None of it was recorded on another world.',
+        ],
+      },
+      {
+        heading: 'The outside does the traveling',
+        paragraphs: [
+          'Instead of keeping the ground beneath four wheels, EELS spreads rotating screw surfaces along a flexible body. JPL says its independently actuated, counter-rotating screws provide propulsion, traction and grip on icy terrain and in loose material like snow and sand.',
+          'The team tried broad white 3D-printed plastic screws, about 8 inches (20 centimeters) across, on looser terrain, and narrower, sharper black metal screws for ice. Same exploration problem, different contact with the world. In its EELS 1.0 form, JPL says the robot weighs about 220 pounds (100 kilograms) and is built from 10 identical rotating segments.',
+        ],
+      },
+      {
+        heading: 'Look down the opening',
+        paragraphs: [
+          'Moving across a surface is only the first problem. In 2022, the team lowered the robot’s perception head, the segment with the cameras and lidar, into a vertical shaft called a moulin at the Athabasca Glacier in the Canadian Rockies. Just the head. The footage does not show the full robot climbing down on its own.',
+          'That head builds a 3D map of its surroundings using four pairs of stereo cameras and lidar. Before a robot can choose a route, it has to work out what is actually there.',
+        ],
+      },
+      {
+        heading: 'Choosing the body shape',
+        paragraphs: [
+          'Seeing a route does not give the body a safe way through it. A flexible robot has to choose its shape as well as its direction. JPL says the final design will have 48 actuators, many with built-in force-torque sensing, so EELS can feel how hard it is pressing on the terrain and push against opposing walls of a narrow chute at the same time, like a rock climber.',
+          'JPL describes the goal as risk-aware autonomy: sense the surroundings, pick a path through uncertain terrain, and recover when something goes wrong, without real-time human input.',
+        ],
+      },
+      {
+        heading: 'Inspiration is not a mission',
+        paragraphs: [
+          'The original inspiration was the geyser-spewing vents in the icy crust of Saturn’s moon Enceladus, above an ocean beneath the surface. The Enceladus sequences in the video are a 2022 concept animation, not a mission recording or a promise that EELS will fly there. JPL lists EELS as in development, and its 2023 announcement said the robot was not part of any NASA mission.',
+          'The achievement worth examining is the testing, not an imagined arrival.',
+        ],
+      },
+      {
+        heading: 'The body earns the journey',
+        paragraphs: [
+          'A useful robot does not have to resemble a person or even a vehicle. Its shape has to earn the journey. When the route changes from a road to a crack, the body becomes part of the navigation.',
+        ],
+      },
+    ],
+    takeaways: [
+      'EELS moves on rotating screws along a flexible body, not on wheels. JPL says the screws provide propulsion, traction and grip.',
+      'The team matches the screws to the surface: broad white plastic for snow and sand, sharper black metal for ice.',
+      'At the Athabasca Glacier in 2022, only the perception head was lowered into the shaft. The footage does not show the full robot descending.',
+      'The head maps its surroundings in 3D with four pairs of stereo cameras and lidar. JPL’s goal is risk-aware autonomy that can recover without human help.',
+      'Enceladus was the inspiration, not a booked mission. JPL lists EELS as in development.',
+    ],
+    chapters: [
+      { time: '0:00', label: 'Screws, not wheels' },
+      { time: '0:13', label: 'Meet EELS' },
+      { time: '0:25', label: 'The outside does the traveling' },
+      { time: '0:40', label: 'Change the surface' },
+      { time: '0:58', label: 'Look down the opening' },
+      { time: '1:13', label: 'Seeing the route' },
+      { time: '1:32', label: 'Choosing the body shape' },
+      { time: '1:57', label: 'Inspiration is not a mission' },
+      { time: '2:21', label: 'The body earns the journey' },
+      { time: '2:38', label: 'Real machines and difficult tradeoffs' },
+    ],
+    sources: [
+      {
+        label: 'EELS (Exobiology Extant Life Surveyor) (NASA JPL)',
+        date: 'Checked November 29, 2026',
+        href: 'https://www.jpl.nasa.gov/robotics-at-jpl/eels/',
+      },
+      {
+        label: 'JPL’s Snake-Like EELS Slithers Into New Robotics Terrain (NASA JPL)',
+        date: 'May 8, 2023',
+        href: 'https://www.jpl.nasa.gov/news/jpls-snake-like-eels-slithers-into-new-robotics-terrain/',
+      },
+      {
+        label: 'Testing Out JPL’s New Snake Robot (NASA JPL video)',
+        date: 'May 8, 2023',
+        href: 'https://www.jpl.nasa.gov/videos/testing-out-jpls-new-snake-robot/',
+      },
+    ],
+    sourcesNote:
+      'The JPL sources cited in the video. The footage shows dated Earth tests and a labeled 2022 concept animation. The video does not claim a booked space mission or demonstrated ocean exploration.',
+    related: [
+      {
+        href: '/blog/visa-agentic-commerce-benchmark-ai-shopping-failures',
+        title: 'Visa’s AI Shopping Benchmark Shows Why Agents Need a Stop Rule',
+        note: 'An autonomous system has to know when something has gone wrong. The same requirement, for shopping agents.',
+      },
+      {
+        href: '/blog/target-ask-target-ai-shopping-assistant-purchase-rate',
+        title: 'Target Says Ask Target Shoppers Move to Purchase at Twice the Rate. That Is Not Yet Incrementality',
+        note: 'A convincing demonstration is not the same as proof at scale. The same gap, in a retailer’s AI assistant.',
+      },
+    ],
+    credits:
+      'Written by Robert Hu; narration uses his authorized AI voice. Footage courtesy NASA/JPL-Caltech from the official EELS media reel, used for factual independent editorial use under JPL’s published media-use policy, with source audio removed. No NASA, JPL or Caltech endorsement is claimed. The thumbnail is an AI-assisted editorial enhancement of a real EELS field-test frame; it does not show a new test or an off-world mission. Music: “Signal to Noise” by Scott Buckley, CC BY 4.0.',
+    feature: {
+      eyebrow: 'Featured Video',
+      title: 'Why NASA Built a Robot Out of Screws',
+      description:
+        'EELS moves on rotating screws, not wheels. What NASA JPL’s Earth tests show about a robot built for narrow openings in the ice, and what they do not prove yet.',
+      cta: 'Watch the video',
+    },
+  },
+  {
     slug: 'amazon-inventory-placement-black-friday-delivery',
     youtubeId: 'DKhGZ8dUnwY',
     youtubeTitle: 'Why Your Black Friday Order Can Arrive So Fast',
@@ -6654,7 +6909,7 @@ export const VIDEOS: VideoEntry[] = [
 ]
 
 /** Slug of the video shown in the homepage Featured Video slot, or null to hide it. */
-export const FEATURED_VIDEO_SLUG: string | null = 'amazon-inventory-placement-black-friday-delivery'
+export const FEATURED_VIDEO_SLUG: string | null = 'nvidia-ai-computer-liquid-cooling-plumbing'
 
 export function getVideo(slug: string): VideoEntry | undefined {
   return VIDEOS.find((v) => v.slug === slug)
@@ -6703,6 +6958,8 @@ export type ShortEntry = {
 }
 
 export const SHORTS: ShortEntry[] = [
+  { youtubeId: 'V8vgSgcjRq0', title: 'Why UNIQLO Makes This Box Collapse', uploadDate: '2026-11-28T14:00:26-08:00', durationLabel: '0:35', thumbnail: '/images/shorts/V8vgSgcjRq0.jpg', related: ['uniqlo-rfid-checkout'] },
+  { youtubeId: 'WO0oJJx5-lg', title: 'Nike’s Cooling Trick Is Hiding Between the Stitches', uploadDate: '2026-11-27T14:00:11-08:00', durationLabel: '0:45', thumbnail: '/images/shorts/WO0oJJx5-lg.jpg', related: ['nike-aero-fit-jersey-textile-waste'] },
   { youtubeId: 'yPc-7grgczM', title: 'GE’s $7,735,000,000 Business After the Engine Sale', uploadDate: '2026-11-26T14:00:20-08:00', durationLabel: '0:51', thumbnail: '/images/shorts/yPc-7grgczM.jpg', related: ['ge-aerospace-engine-services-after-sale'] },
   { youtubeId: 'kPpU2z2mZfY', title: 'This Tiny Robot Folds Into a Gripper', uploadDate: '2026-11-25T14:00:37-08:00', durationLabel: '0:33', thumbnail: '/images/shorts/kPpU2z2mZfY.jpg' },
   { youtubeId: 'VLixKsRUKc0', title: 'Your Parcel Travels Inside a Much Bigger Box', uploadDate: '2026-11-24T14:00:32-08:00', durationLabel: '0:38', thumbnail: '/images/shorts/VLixKsRUKc0.jpg', related: ['ups-worldport-holiday-package-connections'] },
