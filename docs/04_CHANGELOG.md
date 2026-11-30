@@ -40,6 +40,16 @@ date move to 2026-11-30.
 **Expected impact.** A timely, query-aligned piece on Black Friday agent
 checkout that links to the Walmart, Muse and Ask Target articles and Shift 04.
 
+**Shipped.** Commit 8c6e38e; Supabase row inserted. Live checks passed: the
+article returns 200 with the search title, H1, canonical URL and four internal
+links; its JSON-LD parses (Article headline and datePublished); the share card
+PNG, SVG and `/api/og` image return 200; no dashes on the page.
+`/ai-commerce-2027` shows "Updated November 30, 2026", the Unverified tile, the
+Shift 04 addition, the tracker row and the Signals row at "Not yet" with the new
+note; the protected sentence is intact. Sitemap lists the article and the
+2026-11-30 report date. IndexNow 200 for the article, `/ai-commerce-2027` and
+`/blog`. Search Console indexing not requested (only on instruction).
+
 **Follow-up.** If Accertify publishes Cyber Monday data with matching scope and
 definitions, consider a dated update.
 
