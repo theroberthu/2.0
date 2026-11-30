@@ -10,7 +10,7 @@
  */
 
 export const PUBLISHED = '2026-09-21'
-export const LAST_UPDATED = '2026-11-24'
+export const LAST_UPDATED = '2026-11-30'
 export const READING_MINUTES = 25
 
 export const HEADLINE = 'AI Commerce 2027'
@@ -416,7 +416,7 @@ export const SHIFTS: Shift[] = [
       "There are two measurement problems. Consideration measurement asks what the AI retrieved, compared, rejected and recommended. Transaction measurement asks what happened after the shopper entered the commerce flow. The transaction half now has a real denominator: UCP Analytics divides purchases by Buy clicks. The consideration half still has none. No product reports how often a merchant was eligible for an answer and lost it."
     ],
     "consequence": "Reconcile AI-surface purchases against your order system, and cart transfers against completed orders on your own site. Report delegation separately: research, recommendation, cart building, approved purchase, standing authority and unattended orders are six different behaviors, and a single adoption percentage hides which one your business is seeing. Treat \"AI-attributed orders\" as a description of where a sale completed, not proof the AI created the demand.",
-    "unproven": "There is no cross-platform definition of an AI impression, no consideration denominator, and no platform, network or retailer reporting agent-initiated orders as a share of its total. DoorDash's \"several hundred orders\" from third-party agents is a count with no period or denominator attached. Shopify's tripling is a growth rate on an undisclosed base.",
+    "unproven": "There is no cross-platform definition of an AI impression, no consideration denominator, and no platform, network or retailer reporting agent-initiated orders as a share of its total. DoorDash's \"several hundred orders\" from third-party agents is a count with no period or denominator attached. Shopify's tripling is a growth rate on an undisclosed base. Accertify, a fraud-screening provider, has published two figures for its own clients. In March it reported a measured share: 7,741 of 3.878 billion transactions between December 1, 2025 and March 15, 2026 were \"agentic.\" In November it reported a bound: among one client group, \"agent-facilitated\" transactions appeared in \"well under 1%\" of Black Friday purchases. The samples, periods and labels differ, so the two are not a trend, and neither is defined as agent-initiated or covers a market.",
     "updatedView": "Revised. The original edition framed this as GEO becoming an operating discipline. The more useful line is between consideration and transaction, because only one side is being measured, and it is not the side marketers most need.",
     "notes": [
       {
@@ -801,7 +801,7 @@ export const SIGNALS: Signal[] = [
     "why": "It is the number that would turn capability into a market",
     "changes": "Would retire the protected sentence and reframe Shifts 02 and 04 around volume",
     "status": "Not yet",
-    "statusNote": "DoorDash gave a rough count of agent orders in October, not a share"
+    "statusNote": "Accertify reported a measured share of transactions it classified as \"agentic\" in March and a bound on \"agent-facilitated\" Black Friday purchases in November. Neither release defines its category precisely enough to verify that it matches agent-initiated orders. DoorDash reported a count, not a share."
   },
   {
     "signal": "A second published comparison of AI-surface checkout against merchant checkout",
@@ -900,6 +900,15 @@ export type TrackerEntry = {
  * the top of this array.
  */
 export const EVIDENCE_TRACKER: TrackerEntry[] = [
+  {
+    date: '2026-11-28',
+    org: 'Accertify',
+    development: 'Early Black Friday analysis: among its Device Intelligence clients, 55% of merchants experienced agent-facilitated transactions, which appeared in well under 1% of all purchases; Muse was about 70% of detected agentic orders, and agentic purchases averaged $209',
+    affects: 'Measurement',
+    evidenceType: 'Company data release (fraud-screening provider)',
+    changed: 'A fraud-screening provider reported a bound on the purchase share of agent-facilitated checkout at a holiday peak: activity reached many merchants in its sample but was rare at the purchase level; a client sample, "agent-facilitated" is not defined as agent-initiated, and detection method, sample size, geography and the exact share are not disclosed',
+    href: '/blog/accertify-black-friday-agentic-checkout-scale',
+  },
   {
     date: '2026-11-24',
     org: 'Walmart and Meta',
@@ -1274,11 +1283,11 @@ export type EvidenceNumber = {
 }
 
 /**
- * Verified figures used as an early visual anchor. The first entry is
- * deliberately zero: it is the spine of the report.
+ * Verified figures used as an early visual anchor. The first entry marks the
+ * missing market-wide share: it is the spine of the report.
  */
 export const EVIDENCE_NUMBERS: EvidenceNumber[] = [
-  { value: '0', label: 'Platforms, networks or retailers reporting agent-initiated orders as a share of their total', source: 'My search, November 2026' },
+  { value: 'Unverified', label: 'Market-wide share of agent-initiated orders. Client-sample figures are available.', source: 'Accertify, March and November 2026; my search' },
   { value: '~1/3', label: 'Conversion of Walmart\'s native checkout test inside ChatGPT, relative to click-through to Walmart.com', source: 'WIRED' },
   { value: '3x', label: 'Year over year growth in AI-driven orders to Shopify stores, on a base Shopify calls still small', source: 'Shopify, Q2 2026 call' },
   { value: '63 of 100', label: 'Bare brand-name searches for major brands showing an AI Overview by September 30, up from 5 of 98 on July 1', source: 'Ahrefs' },

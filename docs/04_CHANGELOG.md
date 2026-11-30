@@ -6,6 +6,45 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.18 - Accertify Black Friday agentic checkout article (2026-11-30)
+
+**What changed.** New authority/thesis article,
+`/blog/accertify-black-friday-agentic-checkout-scale`: what Accertify's early
+Black Friday analysis (November 28) shows about the scale of agent checkout.
+H1 "What Black Friday Revealed About the Scale of AI Checkout"; search title
+"Accertify Black Friday Data: How Big Is AI Checkout?". 1,194 words all-in
+(1,184 excluding the H1, 1,149 prose only), four internal links, five external
+sources linked once each, one closing question. No Key findings box, no chart.
+Share card SVG and PNG added.
+
+**Boundaries.** The agent finding is scoped to Accertify's Device Intelligence
+clients, not the nearly 60 million all-industry transactions. 55% is a share
+of merchants (reach); "well under 1%" is a reported bound on purchases, not an
+exact rate. Accertify does not define "agent-facilitated", the detection
+method, sample size, geography or the exact share. Agent-facilitated is not
+treated as autonomous; Muse's 70% is a share of detected orders, not market
+share, and is not attributed to Walmart. Adobe (Thanksgiving AI traffic) and
+Salesforce (a Cyber Week forecast, labeled as such) are context only. No
+comparable Cyber Monday checkout data was found, so none is used. Accertify's
+March 2026 figure is kept out of the article.
+
+**AI Commerce 2027.** One tracker row (2026-11-28, Accertify, Measurement).
+The "0" evidence tile becomes "Unverified" (market-wide share of
+agent-initiated orders; client-sample figures are available). Shift 04's
+"unproven" paragraph now distinguishes Accertify's March measured sample share
+from its November reported bound, and says neither is a trend, agent-initiated
+or market-wide. The first Signals row stays "Not yet" with a new note. Thesis,
+protected sentence and short version unchanged. `LAST_UPDATED` and the sitemap
+date move to 2026-11-30.
+
+**Expected impact.** A timely, query-aligned piece on Black Friday agent
+checkout that links to the Walmart, Muse and Ask Target articles and Shift 04.
+
+**Follow-up.** If Accertify publishes Cyber Monday data with matching scope and
+definitions, consider a dated update.
+
+---
+
 ## Release 2.17 - Videos: NVIDIA liquid cooling and NASA JPL EELS (2026-11-29)
 
 **What changed.** In `src/lib/videos.ts`:
