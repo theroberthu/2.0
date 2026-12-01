@@ -74,6 +74,261 @@ export function youtubeThumbnailUrl(id: string): string {
 
 export const VIDEOS: VideoEntry[] = [
   {
+    slug: 'mcdonalds-media-network-drive-thru-ads',
+    youtubeId: '8MS0R9AUo9Y',
+    youtubeTitle: 'McDonald’s Wants a $1 Billion Ad Business. You’re the Audience.',
+    h1: 'McDonald’s Wants a $1 Billion Ad Business. You’re the Audience.',
+    seoTitle: 'McDonald’s Media Network: Other Brands’ Ads at the Drive-Thru',
+    metaDescription:
+      'McDonald’s is testing other brands’ ads on drive-thru screens in 450 US restaurants. What its $1 billion media network aspiration does and does not mean.',
+    dek: 'The food gets one customer. The screen could get another.',
+    uploadDate: '2026-11-30T16:00:16-08:00',
+    duration: 'PT2M55S',
+    durationLabel: '3 min',
+    topic: 'Retail strategy',
+    subject: 'McDonald’s Media Network',
+    thumbnail: '/images/videos/mcdonalds-media-network-drive-thru-ads.jpg',
+    thumbnailAlt: 'Video thumbnail: Robert Hu at a McDonald’s drive-thru at night beside a menu board showing a car insurance ad, under the words Car Insurance? $1B Ad Ambition. Labeled editorial composite.',
+    sections: [
+      {
+        paragraphs: [
+          'You pull into McDonald’s for a burger, and the screen has another suggestion: car insurance. At its Investor Day on September 23, 2026, McDonald’s showed a drive-thru board carrying a GEICO ad. The food gets one customer. The screen could get another, an advertiser paying to reach you.',
+        ],
+      },
+      {
+        heading: 'The timing is the idea',
+        paragraphs: [
+          'Before you order, the screen helps sell lunch. Afterward, it can carry a message for someone selling something else. A McDonald’s spokesperson described the pilot as exploring ways to share post-purchase content that customers may find helpful, relevant or interesting.',
+          'The restaurant does not need you to buy a second burger for that slot to have value. Your wait at the window becomes somebody else’s media opportunity.',
+        ],
+      },
+      {
+        heading: 'What 450 restaurants are testing',
+        paragraphs: [
+          'Morgan Flatley, McDonald’s global chief marketing officer, told investors that the company had moved into market testing the month before, with a pilot across 450 company-owned restaurants in the United States. She called McDonald’s Media Network the first example of turning the company’s app, kiosks, menu boards and restaurants into new sources of value.',
+          'The billion-dollar number belongs to the ambition. McDonald’s described it as the beginning of an aspiration to build the network into a billion-dollar business across its system over time. It is not a result from those 450 restaurants, and it is not achieved revenue, annual profit or a disclosed investment budget.',
+        ],
+      },
+      {
+        heading: 'The advertiser’s test',
+        paragraphs: [
+          'Put yourself on the other side of the screen, buying the ad. You would not pay simply because a restaurant owns a display. You would want to know who might see your message, whether they notice it, and whether it changes anything. A screen showing an ad is easy to demonstrate. An ad that earns another budget is a harder test.',
+        ],
+      },
+      {
+        heading: 'Who actually gets paid?',
+        paragraphs: [
+          'Management described an opportunity to generate revenue for the system with little additional cost, no operational complexity and no disruption to the customer experience. That is the company’s proposition, and it is also what the pilot has to prove.',
+          'Most McDonald’s restaurants are run by franchisees. A billion-dollar business across the system is not the same as a billion dollars arriving at headquarters, or a guaranteed payout for each restaurant. Who receives the advertising revenue, who sells the space and what it costs to run decide how much of the headline becomes profit. [What McDonald’s did and did not disclose](/blog/mcdonalds-media-network-commerce-media-without-marketplace) is covered in more detail in my article on the network.',
+        ],
+      },
+      {
+        heading: 'The screen’s first job',
+        paragraphs: [
+          'The screen cannot forget why it is there. If you need to confirm an order, see where to go or collect your food, that information has to win. A quiet, relevant ad while you wait might barely register. An intrusive one could make a quick stop feel like another app demanding attention. That is a tradeoff to watch, not a customer backlash anyone can claim has already happened.',
+        ],
+      },
+      {
+        heading: 'A second product',
+        paragraphs: [
+          'A company can discover a second product inside the experience of buying the first. At McDonald’s, the burger is still on the menu. Now your attention might be too.',
+        ],
+      },
+    ],
+    takeaways: [
+      'At its September 23, 2026 Investor Day, McDonald’s showed a drive-thru board carrying a GEICO ad.',
+      'The pilot began in August across 450 company-owned US restaurants and shows other brands’ content after customers order.',
+      'The $1 billion figure is an aspiration for the McDonald’s system over time, not revenue, profit or a budget.',
+      'Most restaurants are franchised, so who receives the revenue, who sells the space and what it costs decide how much becomes profit.',
+      'Order information has to stay first on the screen. Whether ads disrupt the visit is a tradeoff to watch, not a proven backlash.',
+    ],
+    chapters: [
+      { time: '0:00', label: 'Car insurance with your burger?' },
+      { time: '0:23', label: 'Why the timing matters' },
+      { time: '0:52', label: 'What 450 restaurants are testing' },
+      { time: '1:10', label: 'Ambition versus results' },
+      { time: '1:20', label: 'The advertiser’s test' },
+      { time: '1:35', label: 'Management’s proposition' },
+      { time: '1:47', label: 'Who actually gets paid?' },
+      { time: '2:10', label: 'The screen’s first job' },
+      { time: '2:34', label: 'Your attention is a second product' },
+      { time: '2:44', label: 'Follow the business behind the screen' },
+    ],
+    sources: [
+      {
+        label: 'Investor Day 2026 replay (McDonald’s Corporation, YouTube)',
+        date: 'September 23, 2026',
+        href: 'https://www.youtube.com/watch?v=3p0Ur4Pzer8',
+        note: 'Media network remarks from about 51:20 to 52:45, including the 450-restaurant pilot and the billion-dollar aspiration.',
+      },
+      {
+        label: 'Investor Day events and presentations (McDonald’s)',
+        date: 'Checked December 1, 2026',
+        href: 'https://corporate.mcdonalds.com/corpmcd/investors/events-and-presentations.html',
+      },
+      {
+        label: 'McDonald’s Advances NEXT Strategy to Become First Choice for More Customers, More Often (McDonald’s)',
+        date: 'September 23, 2026',
+        href: 'https://corporate.mcdonalds.com/corpmcd/our-stories/article/NEXT-growth-strategy-advances.html',
+        note: 'Confirms the Investor Day date.',
+      },
+      {
+        label: 'McDonald’s Tests Selling Digital Menu Board Ad Space to Other Brands (PYMNTS)',
+        date: 'September 22, 2026',
+        href: 'https://www.pymnts.com/restaurant-technology/2026/mcdonalds-tests-selling-digital-menu-board-ad-space-to-other-brands/',
+        note: 'Carries the McDonald’s spokesperson statement on post-purchase content, first reported by Bloomberg.',
+      },
+    ],
+    sourcesNote:
+      'The pilot size, timing and billion-dollar aspiration come from McDonald’s own Investor Day remarks; the post-purchase description comes from a company spokesperson. McDonald’s has not published pilot results, advertiser demand or how revenue would be shared with franchisees.',
+    related: [
+      {
+        href: '/blog/mcdonalds-media-network-commerce-media-without-marketplace',
+        title: 'McDonald’s Is Building a Media Network Without a Marketplace',
+        note: 'The full disclosure, the franchise problem and what a billion-dollar aspiration still has to prove.',
+      },
+      {
+        href: '/blog/commerce-media-basket-data-spend-data-citi',
+        title: 'The Commerce Media Moat Is Splitting Into Basket Data and Spend Data',
+        note: 'What advertisers pay for in commerce media, and which data makes a network worth buying.',
+      },
+    ],
+    credits:
+      'Written by Robert Hu; narration uses his authorized AI voice. Selected excerpts and frames from McDonald’s Investor Day are analyzed with original commentary, with the presentation’s music and speech excluded; this is not a McDonald’s-sponsored video or a claim of blanket footage permission. Restaurant stock from RDNE Stock project and SHOX ART (Pexels) illustrates operations and the brand, not the August 2026 pilot; the unbranded pickup shot by Kampus Production (Pexels) is illustrative. The thumbnail is an AI-assisted editorial composite using Robert Hu’s portrait; the illustrated drive-thru board is not a photograph of the GEICO pilot and does not document a visit, employment or endorsement. Music: “Machina”, “Signal to Noise” and “Filaments” by Scott Buckley, CC BY 4.0.',
+    feature: {
+      eyebrow: 'Featured Video',
+      title: 'McDonald’s Wants a $1 Billion Ad Business. You’re the Audience.',
+      description:
+        'McDonald’s is testing other brands’ ads on drive-thru screens in 450 restaurants. Why the timing is the idea, and who would actually get paid.',
+      cta: 'Watch the video',
+    },
+  },
+  {
+    slug: 'cyber-monday-press-release-origin',
+    youtubeId: 'lVArwWSXgCU',
+    youtubeTitle: 'The Press Release Behind Cyber Monday',
+    h1: 'The Press Release Behind Cyber Monday',
+    seoTitle: 'Cyber Monday History: The 2005 Press Release That Named It',
+    metaDescription:
+      'Shop.org named Cyber Monday in a November 2005 press release, when the day ranked eighth for US online spending. How it reached first place by 2010.',
+    dek: 'It finished eighth. The name came first.',
+    uploadDate: '2026-11-29T16:00:39-08:00',
+    duration: 'PT1M46S',
+    durationLabel: '2 min',
+    topic: 'Retail strategy',
+    subject: 'Cyber Monday history',
+    thumbnail: '/images/videos/cyber-monday-press-release-origin.jpg',
+    thumbnailAlt: 'Video thumbnail: Robert Hu typing at an old beige office computer, under the words Cyber Monday It Wasn’t #1. Labeled illustration.',
+    sections: [
+      {
+        paragraphs: [
+          'On November 21, 2005, Shop.org, the online retail division of the National Retail Federation, sent out a press release. Its headline said Cyber Monday was quickly becoming one of the biggest online shopping days of the year. In Comscore’s ranking of US online spending days that year, it finished eighth.',
+        ],
+      },
+      {
+        heading: 'A habit before a name',
+        paragraphs: [
+          'Online retailers had noticed sales picking up on the Monday after Thanksgiving. The release cited a Shop.org and BizRate Research study in which 77% of online retailers said their sales had increased substantially on that Monday the previous year.',
+          'Scott Silverman, then Shop.org’s executive director, later gave two reasons people shopped from the office. In 2005, high-speed connections were less common at home, and at work they could shop without loved ones looking over their shoulders.',
+        ],
+      },
+      {
+        heading: 'The name reaches CNN',
+        paragraphs: [
+          'On November 28, 2005, Cyber Monday itself, Silverman appeared on CNN’s American Morning, which introduced the day as the one when online holiday shopping officially begins. A phrase that had just been introduced was already being treated like a holiday.',
+          'Silverman later recalled a problem. The release never claimed Cyber Monday was the biggest shopping day, yet it was reported that way, and Shop.org found itself defending a claim it had not made. It was not the biggest day.',
+        ],
+      },
+      {
+        heading: 'Retailers put the name to work',
+        paragraphs: [
+          'For retailers, the name was useful. By the second year, Silverman recalled, stores were sending Cyber Monday emails and turning their homepages over to promotions. Shop.org also created CyberMonday.com, a collection of deals from hundreds of retailers.',
+          'Online retail was growing at the same time, so no single press release explains all that spending. The promotions gave shoppers a reason to pay attention to this particular Monday.',
+        ],
+      },
+      {
+        heading: 'A billion dollars and first place',
+        paragraphs: [
+          'Comscore’s ranking moved slowly at first: eighth in 2005, twelfth in 2006 and ninth in 2007. Cyber Monday rose to third in 2008 and second in 2009.',
+          'On November 29, 2010, it reached $1.028 billion and, for the first time since Comscore began tracking e-commerce in 2001, finished as the heaviest online spending day of the year. That figure is US online non-travel retail spending, excluding auctions and large corporate purchases. It is not worldwide sales or retailer profit.',
+        ],
+      },
+      {
+        heading: 'A place on the calendar',
+        paragraphs: [
+          'Five years after the name arrived, the day finished first. The stores were already open. What Cyber Monday gave them was a place on the calendar.',
+        ],
+      },
+    ],
+    takeaways: [
+      'Shop.org named Cyber Monday in a November 21, 2005 press release. That year it ranked eighth among US online spending days.',
+      'Retailers had already seen sales rise on the Monday after Thanksgiving, which Silverman tied to office internet speed and privacy.',
+      'The release did not claim Cyber Monday was the biggest day, but it was reported that way.',
+      'Retailers adopted the name with emails, homepage promotions and Shop.org’s CyberMonday.com.',
+      'On November 29, 2010, Cyber Monday reached $1.028 billion in Comscore’s US online non-travel retail figures and ranked first for the first time.',
+    ],
+    chapters: [
+      { time: '0:00', label: 'The original press release' },
+      { time: '0:10', label: 'Why eighth place mattered' },
+      { time: '0:34', label: 'The name reaches CNN' },
+      { time: '0:53', label: 'Retailers put the name to work' },
+      { time: '1:21', label: 'A billion dollars and first place' },
+      { time: '1:34', label: 'A place on the calendar' },
+    ],
+    sources: [
+      {
+        label: '“Cyber Monday” Quickly Becoming One of the Biggest Online Shopping Days of the Year (Shop.org, via the Internet Archive)',
+        date: 'November 21, 2005',
+        href: 'https://web.archive.org/web/20051124063540/http://www.shop.org/press/05/112105.asp',
+      },
+      {
+        label: 'American Morning transcript (CNN)',
+        date: 'November 28, 2005',
+        href: 'https://transcripts.cnn.com/show/ltm/date/2005-11-28/segment/07',
+        note: 'Quoted in the video; the broadcast itself is not shown.',
+      },
+      {
+        label: 'Shopping Spree: Ellen Davis on creating Cyber Monday (Georgetown McDonough School of Business)',
+        date: 'November 20, 2017',
+        href: 'https://msb.georgetown.edu/news-story/shopping-spree/',
+      },
+      {
+        label: 'The History of Cyber Monday: Q&A with Scott Silverman (eMarketer)',
+        date: 'December 1, 2019',
+        href: 'https://www.emarketer.com/content/the-history-of-cyber-monday-q-a-with-scott-silverman-co-founder-of-the-biggest-day-in-ecommerce',
+      },
+      {
+        label: 'Why is Cyber Monday Becoming More Important to Holiday Season E-Commerce? (Comscore)',
+        date: 'Checked December 1, 2026',
+        href: 'https://www.comscore.com/Insights/Blog/Why-is-Cyber-Monday-Becoming-More-Important-to-Holiday-Season-E-Commerce',
+        note: 'Cyber Monday’s rank among US online spending days, 2005 to 2010.',
+      },
+      {
+        label: 'U.S. Online Holiday Shopping Season Reaches Record $32.6 Billion for November-December Period (Comscore)',
+        date: 'January 5, 2011',
+        href: 'https://www.comscore.com/Insights/Press-Releases/2011/1/U.S.-Online-Holiday-Shopping-Season-Reaches-Record-32.6-Billion-for-November-December-Period',
+      },
+    ],
+    sourcesNote:
+      'The sources cited in the video. Rankings and the 2010 figure come from Comscore’s US online non-travel retail series; the early explanations are Scott Silverman’s and Ellen Davis’s later accounts. None of this shows that a single press release caused online retail growth.',
+    related: [
+      {
+        href: '/blog/accertify-black-friday-agentic-checkout-scale',
+        title: 'What Black Friday Revealed About the Scale of AI Checkout',
+        note: 'This year’s holiday peak, and why a number means little until you know what it divides by.',
+      },
+    ],
+    credits:
+      'Written by Robert Hu; narration uses his authorized saved AI voice. Brief muted archive excerpts from AP Archive (November 2008) and the Associated Press (November 2010) and the original documents are analyzed with original narration; archive dates stay visible, and the moving images illustrate the period, not the 2005 announcement. The 2005 CNN broadcast is not shown; its transcript is quoted instead. Paper foley by Joseph Sardin, BigSoundBank (CC0); music and added sound effects are editorial sound design. The cover is a labeled conceptual illustration featuring Robert Hu, not historical evidence.',
+    feature: {
+      eyebrow: 'Featured Video',
+      title: 'The Press Release Behind Cyber Monday',
+      description:
+        'Shop.org named Cyber Monday in 2005, when it ranked eighth for online spending. How a name and a wave of promotions put it first by 2010.',
+      cta: 'Watch the video',
+    },
+  },
+  {
     slug: 'nvidia-ai-computer-liquid-cooling-plumbing',
     youtubeId: 'DhxaarYLsY0',
     youtubeTitle: 'Why NVIDIA’s AI Computers Need Plumbing',
@@ -6909,7 +7164,7 @@ export const VIDEOS: VideoEntry[] = [
 ]
 
 /** Slug of the video shown in the homepage Featured Video slot, or null to hide it. */
-export const FEATURED_VIDEO_SLUG: string | null = 'nvidia-ai-computer-liquid-cooling-plumbing'
+export const FEATURED_VIDEO_SLUG: string | null = 'mcdonalds-media-network-drive-thru-ads'
 
 export function getVideo(slug: string): VideoEntry | undefined {
   return VIDEOS.find((v) => v.slug === slug)
@@ -6958,6 +7213,9 @@ export type ShortEntry = {
 }
 
 export const SHORTS: ShortEntry[] = [
+  { youtubeId: '4ODxd5cMRy8', title: 'NASA’s Floating Cube Runs on Cabin Air', uploadDate: '2026-12-01T14:00:03-08:00', durationLabel: '0:28', thumbnail: '/images/shorts/4ODxd5cMRy8.jpg' },
+  { youtubeId: 'nXaMBgA9aVI', title: 'Why AI Servers Can Use 113°F Coolant', uploadDate: '2026-11-30T14:00:38-08:00', durationLabel: '0:54', thumbnail: '/images/shorts/nXaMBgA9aVI.jpg', related: ['schneider-motivair-ai-liquid-cooling'] },
+  { youtubeId: '4_W7zckVWIc', title: 'This AI Shopping Cart Is Being Wound Down. Why?', uploadDate: '2026-11-29T14:00:25-08:00', durationLabel: '0:52', thumbnail: '/images/shorts/4_W7zckVWIc.jpg', related: ['instacart-caper-cart-wind-down'] },
   { youtubeId: 'V8vgSgcjRq0', title: 'Why UNIQLO Makes This Box Collapse', uploadDate: '2026-11-28T14:00:26-08:00', durationLabel: '0:35', thumbnail: '/images/shorts/V8vgSgcjRq0.jpg', related: ['uniqlo-rfid-checkout'] },
   { youtubeId: 'WO0oJJx5-lg', title: 'Nike’s Cooling Trick Is Hiding Between the Stitches', uploadDate: '2026-11-27T14:00:11-08:00', durationLabel: '0:45', thumbnail: '/images/shorts/WO0oJJx5-lg.jpg', related: ['nike-aero-fit-jersey-textile-waste'] },
   { youtubeId: 'yPc-7grgczM', title: 'GE’s $7,735,000,000 Business After the Engine Sale', uploadDate: '2026-11-26T14:00:20-08:00', durationLabel: '0:51', thumbnail: '/images/shorts/yPc-7grgczM.jpg', related: ['ge-aerospace-engine-services-after-sale'] },

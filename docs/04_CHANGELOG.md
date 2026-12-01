@@ -6,6 +6,52 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.19 - Videos: McDonald's Media Network and the Cyber Monday press release (2026-12-01)
+
+**What changed.** In `src/lib/videos.ts`:
+- `/videos/mcdonalds-media-network-drive-thru-ads` ("McDonald's Wants a $1
+  Billion Ad Business. You're the Audience.", 2:55, Retail strategy). Search
+  title "McDonald's Media Network: Other Brands' Ads at the Drive-Thru". Now
+  the homepage featured video (`FEATURED_VIDEO_SLUG`, was the NVIDIA cooling
+  page). Body links to the McDonald's Media Network article; related research:
+  that article and the commerce media basket-data article.
+- `/videos/cyber-monday-press-release-origin` ("The Press Release Behind Cyber
+  Monday", 1:46, Retail strategy). Search title "Cyber Monday History: The 2005
+  Press Release That Named It". Related research: the Accertify Black Friday
+  article.
+- Three Shorts added to the top of the row: "NASA's Floating Cube Runs on Cabin
+  Air" (no related page), "Why AI Servers Can Use 113°F Coolant" (linked to the
+  Schneider / Motivair page, its "Full story") and "This AI Shopping Cart Is
+  Being Wound Down. Why?" (linked to the Instacart Caper Cart page, its "Full
+  story").
+- Five thumbnails under `public/images/videos/` and `public/images/shorts/`.
+- `/videos` now reads 52 documentaries plus 93 Shorts.
+
+**Why.** Five new uploads on the channel (November 29 to December 1). Checks:
+- McDonald's: the Investor Day replay (about 51:20 to 52:45) confirms the
+  pilot "last month" across 450 US company-owned restaurants, the "aspiration"
+  to build a billion-dollar business across the system over time, and "little
+  in the way of additional cost". The GEICO ad is visible on the drive-thru
+  board in the slide. McDonald's NEXT story confirms September 23, 2026. The
+  spokesperson's post-purchase statement is from PYMNTS (via Bloomberg). The
+  franchise point rests on the existing McDonald's article (about 95%
+  franchised, per the CFO at Investor Day).
+- Cyber Monday: the archived Shop.org release confirms November 21, 2005, the
+  headline and the 77% figure; Comscore's blog gives the 2005 to 2010 ranks
+  (8, 12, 9, 3, 2, 1); Comscore's January 5, 2011 release gives $1.028 billion
+  on November 29, 2010, US non-travel retail excluding auctions and large
+  corporate purchases. The CNN transcript confirms Silverman on November 28,
+  2005. Silverman's eMarketer Q&A dates the retailer emails and homepage
+  promotions "by the second year", so the page says so.
+
+**Expected impact.** Two indexable pages; a fresh homepage feature connected
+to the McDonald's Media Network article.
+
+**Follow-up.** A `POST_VIDEOS` pairing of the McDonald's article with the new
+video was suggested and not approved; not added.
+
+---
+
 ## Release 2.18 - Accertify Black Friday agentic checkout article (2026-11-30)
 
 **What changed.** New authority/thesis article,
