@@ -48,7 +48,14 @@ PNG, SVG and `/api/og` image return 200; no dashes on the page.
 Shift 04 addition, the tracker row and the Signals row at "Not yet" with the new
 note; the protected sentence is intact. Sitemap lists the article and the
 2026-11-30 report date. IndexNow 200 for the article, `/ai-commerce-2027` and
-`/blog`. Search Console indexing not requested (only on instruction).
+`/blog`.
+
+**Follow-up (2026-12-01): indexing requested.** Both pages already showed
+"URL is on Google". At the user's request, Test Live URL passed for each ("URL
+is available to Google", "Page can be indexed"; the article also showed one
+valid Breadcrumbs item), then Request Indexing returned "Indexing requested"
+for `/blog/accertify-black-friday-agentic-checkout-scale` and
+`/ai-commerce-2027`.
 
 **Follow-up.** If Accertify publishes Cyber Monday data with matching scope and
 definitions, consider a dated update.
