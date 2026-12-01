@@ -47,6 +47,13 @@ thematic, not strict semver.
 **Expected impact.** Two indexable pages; a fresh homepage feature connected
 to the McDonald's Media Network article.
 
+**Shipped.** Commit e1e5693. Live checks passed for both pages: 200, search
+titles, canonical URLs, VideoObject upload dates and durations, no dashes; all
+five images 200; homepage features the McDonald's video; sitemap has 195 URLs
+with both pages; `/videos` shows the three new Shorts; the Schneider and
+Instacart pages show their new Shorts. IndexNow 200 for both pages, `/videos`
+and `/`.
+
 **Follow-up.** A `POST_VIDEOS` pairing of the McDonald's article with the new
 video was suggested and not approved; not added.
 
