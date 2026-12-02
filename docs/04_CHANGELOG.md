@@ -6,6 +6,49 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.20 - Amazon AI walled garden: Perplexity court rulings update (2026-12-02)
+
+**What changed.** `/blog/amazon-ai-walled-garden` (Supabase only; H1, slug and
+the March 12, 2026 publication date unchanged), via
+`scripts/update-amazon-walled-garden-perplexity-rulings.mjs`:
+- A dated update box ("Update (December 2, 2026)", 291 words) above the April 4
+  note. It links the Ninth Circuit's August 4 opinion (No. 26-1444), which
+  vacated the March preliminary injunction, and the district court's November
+  30 order (Doc. 142) on Perplexity's motion to dismiss. The angle is who
+  connects to the retailer: on desktop the user's own browser loads Amazon's
+  pages; for Comet on iOS, Amazon alleges a Perplexity-run cloud browser
+  requests pages directly using the customer's session. The box keeps the two
+  rulings distinct and says this is not a finding of liability, not a green
+  light for desktop agents and not a reinstated injunction.
+- Ad claims narrowed to paragraph 61 of Amazon's original complaint (engineering
+  costs to filter nonhuman ad impressions before billing advertisers) in the
+  Key Takeaways bullet, "What Happened This Week" and the advertising section.
+  The unsupported "fake ad impressions", "$3.00 CPC" and "inflates CPC"
+  sentences are gone; the broader advertising point is labeled as my read.
+- The first FAQ answer now says the injunction was vacated in August 2026,
+  updated in both the visible FAQ and `schema_json.faq_data[0]` (FAQPage
+  JSON-LD). Other schema fields unchanged.
+
+In `src/lib/ai-commerce-2027.ts`: one Trust tracker row (2026-11-30, Amazon and
+Perplexity, court order on the motion to dismiss) linked to the updated
+article. `LAST_UPDATED` and the sitemap `aiCommerce2027` date moved to
+2026-12-02. Thesis and Signals unchanged.
+
+**Why.** The article still described the March injunction as governing, and
+its ad claims went beyond what Amazon's complaint said. Sources checked: the
+Ninth Circuit opinion (August 4, 2026), Doc. 142 (November 30, 2026: federal
+claim dismissed as to desktop and employee use; denied as to iOS; California
+computer-access and tortious interference claims kept; discovery stay vacated)
+and the original complaint, paragraph 61. Editorially approved by the senior
+editor before release.
+
+**Expected impact.** The article is accurate again on its central legal fact,
+and AI Commerce 2027 records the narrow desktop versus iOS distinction.
+
+**Shipped.** PENDING_COMMIT. LIVE_CHECKS.
+
+---
+
 ## Release 2.19 - Videos: McDonald's Media Network and the Cyber Monday press release (2026-12-01)
 
 **What changed.** In `src/lib/videos.ts`:

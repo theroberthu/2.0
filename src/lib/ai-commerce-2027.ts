@@ -10,7 +10,7 @@
  */
 
 export const PUBLISHED = '2026-09-21'
-export const LAST_UPDATED = '2026-11-30'
+export const LAST_UPDATED = '2026-12-02'
 export const READING_MINUTES = 25
 
 export const HEADLINE = 'AI Commerce 2027'
@@ -900,6 +900,15 @@ export type TrackerEntry = {
  * the top of this array.
  */
 export const EVIDENCE_TRACKER: TrackerEntry[] = [
+  {
+    date: '2026-11-30',
+    org: 'Amazon and Perplexity',
+    development: 'On Amazon\'s amended complaint, a federal court dismissed the federal computer-access claim as to Comet on desktop, including use by Perplexity employees, but let it proceed as to Comet for iOS, where Amazon alleges Perplexity\'s servers request Amazon pages directly using the customer\'s session',
+    affects: 'Trust',
+    evidenceType: 'Court order (motion to dismiss)',
+    changed: 'After the Ninth Circuit vacated Amazon\'s injunction in August, the desktop theories failed under federal law while the iOS theory survived at the pleading stage; these are allegations, not a finding of liability, and not a general rule for shopping agents',
+    href: '/blog/amazon-ai-walled-garden',
+  },
   {
     date: '2026-11-28',
     org: 'Accertify',
