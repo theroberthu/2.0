@@ -17,7 +17,10 @@ do not show". Markdown source mirrored.
 definition of Link, so the body named Link before explaining it. Approved by
 Robert.
 
-**Shipped.** Supabase row updated at 2026-12-02 21:47 UTC. Commit pending.
+**Shipped.** Commit 5dc31e5; Supabase row updated at 2026-12-02 21:47 UTC.
+Live check passed: the new sentence follows the dated Muse sentence, the
+December 2 update box is intact, no dashes, dateModified 2026-12-02. IndexNow
+200.
 
 ---
 
