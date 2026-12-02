@@ -1,6 +1,6 @@
 # Accertify Black Friday Agentic Checkout
 
-**Status:** PUBLISHED 2026-11-30 (Release 2.18). UPDATED 2026-12-02 (Release 2.22): dated update box after "Three measures that are easy to confuse" and the Muse approval sentence dated to September 8, both senior-editor approved; body otherwise unchanged. Senior-editor verdict EDIT, THEN PUBLISH; four edits applied, body locked at 1,194 words; AI Commerce 2027 changes approved; shipped on Robert's "ship it".
+**Status:** PUBLISHED 2026-11-30 (Release 2.18). UPDATED 2026-12-02 (Release 2.22): dated update box after "Three measures that are easy to confuse" and the Muse approval sentence dated to September 8, both senior-editor approved; "Link is Stripe's payment service." added after the Muse sentence (Release 2.23); body otherwise unchanged. Senior-editor verdict EDIT, THEN PUBLISH; four edits applied, body locked at 1,194 words; AI Commerce 2027 changes approved; shipped on Robert's "ship it".
 **Type:** Authority / thesis article, standalone
 **Assignment:** TRH, 2026-11-30
 **Gates:** Editorial EDIT, THEN PUBLISH (four edits applied); AI Commerce 2027 wording approved in two further passes. Final: PUBLISH.
@@ -59,7 +59,7 @@ The release leaves out what an operator would need to size this:
 
 ### What the figures do not show
 
-Agent-facilitated does not mean autonomous. Accertify does not say whether a person approved each purchase. [When Stripe announced the Muse integration on September 8](https://stripe.com/newsroom/news/stripe-helps-meta-muse-shop-with-link), it said shoppers were asked to approve each Link purchase total in chat. Walmart's Agent Profiles let a customer approve each purchase or set a spending limit. Either way, a person set the terms.
+Agent-facilitated does not mean autonomous. Accertify does not say whether a person approved each purchase. [When Stripe announced the Muse integration on September 8](https://stripe.com/newsroom/news/stripe-helps-meta-muse-shop-with-link), it said shoppers were asked to approve each Link purchase total in chat. Link is Stripe's payment service. Walmart's Agent Profiles let a customer approve each purchase or set a spending limit. Either way, a person set the terms.
 
 Muse's 70% is a share of the agent orders Accertify detected among its own clients. It is not Muse's share of agent shopping, and if some agents are easier to detect than others, the split would favor them.
 

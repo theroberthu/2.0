@@ -6,6 +6,21 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.23 - Accertify Black Friday article: Link definition (2026-12-02)
+
+**What changed.** `/blog/accertify-black-friday-agentic-checkout-scale`
+(Supabase; via `scripts/update-accertify-link-definition.mjs`): added "Link is
+Stripe's payment service." after the dated Muse sentence in "What the figures
+do not show". Markdown source mirrored.
+
+**Why.** Release 2.22's dated Muse sentence dropped the article's first
+definition of Link, so the body named Link before explaining it. Approved by
+Robert.
+
+**Shipped.** Supabase row updated at 2026-12-02 21:47 UTC. Commit pending.
+
+---
+
 ## Release 2.22 - Accertify Black Friday article: holiday sources update (2026-12-02)
 
 **What changed.** `/blog/accertify-black-friday-agentic-checkout-scale`
