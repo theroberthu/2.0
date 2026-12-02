@@ -20,7 +20,10 @@ Robert.
 **Shipped.** Commit 5dc31e5; Supabase row updated at 2026-12-02 21:47 UTC.
 Live check passed: the new sentence follows the dated Muse sentence, the
 December 2 update box is intact, no dashes, dateModified 2026-12-02. IndexNow
-200.
+200. Search Console: Test Live URL passed at 3:56 PM CST (URL is available to
+Google; crawl and indexing allowed, page fetch successful, user-declared
+canonical is the article URL), then indexing requested on Robert's
+instruction; Google confirmed the URL was added to a priority crawl queue.
 
 ---
 
