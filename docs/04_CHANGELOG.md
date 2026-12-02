@@ -45,7 +45,16 @@ editor before release.
 **Expected impact.** The article is accurate again on its central legal fact,
 and AI Commerce 2027 records the narrow desktop versus iOS distinction.
 
-**Shipped.** PENDING_COMMIT. LIVE_CHECKS.
+**Shipped.** Commit 3ec4203; Supabase row updated at 2026-12-02 14:22 UTC.
+Live checks passed for the article: 200, H1 unchanged, December 2 box above the
+April 4 note, both court links present, no "fake ad impressions" or CPC
+sentences, no dashes, visible FAQ and FAQPage JSON-LD both carry the new
+answer (four entries), datePublished 2026-03-12 and dateModified 2026-12-02.
+`/ai-commerce-2027` shows the linked Amazon and Perplexity row and the protected
+sentence; sitemap lastmod 2026-12-02. The Ninth Circuit PDF returns 200. Justia
+returns 403 to command-line requests but opens Document 142 normally in a
+browser. IndexNow 200 for the article and `/ai-commerce-2027`. Search Console
+indexing not requested.
 
 ---
 
