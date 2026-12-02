@@ -8,7 +8,7 @@ const GEO_DESCRIPTION =
   'How Alexa for Shopping, Walmart Sparky, ChatGPT, Gemini and Google AI Mode choose products to recommend, with the 6-dimension GEO framework and RecoScope data.'
 
 const PUBLISHED = '2026-04-30T12:00:00-07:00'
-const MODIFIED = '2026-11-22T12:00:00-08:00'
+const MODIFIED = '2026-12-02T12:00:00-08:00'
 
 export const metadata: Metadata = {
   title: 'Generative Engine Optimization (GEO) and AI Product Discovery',
@@ -204,7 +204,7 @@ const AI_SURFACES: { name: string; body: ReactNode; href?: string; linkLabel?: s
     body: (
       <>
         Two Google surfaces, governed differently. AI Overviews summarize at the top of a regular results page. AI Mode is Google’s conversational search, and Google says its shopping experience pairs Gemini with the Shopping Graph, which held more than 50 billion product listings when{' '}
-        <Ext href={SRC.googleAiModeShopping}>AI Mode shopping was announced</Ext> in May 2025. Search Console now reports impressions in both surfaces, though not the traffic they send. Merchant Center feeds and structured data on product pages are the inputs a brand controls.
+        <Ext href={SRC.googleAiModeShopping}>AI Mode shopping was announced</Ext> in May 2025. Search Console now reports impressions and clicks in both surfaces, though not the queries behind them. Merchant Center feeds and structured data on product pages are the inputs a brand controls.
       </>
     ),
     href: '/blog/product-data-shared-infrastructure-google-ai-mode',
@@ -394,7 +394,7 @@ const CONTINUE_EXPLORING: { title: string; desc: string; href: string }[] = [
     href: '/blog/google-ai-overview-ai-mode-citation-teardown-geo',
   },
   {
-    title: 'Search Console tracks AI visibility, but not AI traffic',
+    title: 'Search Console shows AI clicks, but not the questions',
     desc: 'What the AI Overviews and AI Mode report can and cannot tell you.',
     href: '/blog/google-search-console-generative-ai-visibility',
   },
@@ -783,8 +783,8 @@ export default function GEOPage() {
           </p>
           <p className="text-base text-gray-400 leading-relaxed mb-5">
             Measurement of GEO itself is thinner. BCG has put a revenue number on GEO, which is progress, but{' '}
-            <In href="/blog/bcg-geo-revenue-growth-evidence">it is not yet a benchmark</In>. Google Search Console now reports impressions inside AI Overviews and AI Mode, but{' '}
-            <In href="/blog/google-search-console-generative-ai-visibility">not the traffic those impressions send</In>. And being found is not being chosen: a Lightspeed-sponsored study of about 460,000 AI shopping answers found small retailers cited about as often as large ones, while{' '}
+            <In href="/blog/bcg-geo-revenue-growth-evidence">it is not yet a benchmark</In>. Google Search Console now reports impressions and clicks inside AI Overviews and AI Mode, but{' '}
+            <In href="/blog/google-search-console-generative-ai-visibility">not the questions behind them</In>. And being found is not being chosen: a Lightspeed-sponsored study of about 460,000 AI shopping answers found small retailers cited about as often as large ones, while{' '}
             <In href="/blog/ai-shopping-retailer-recommendation-gap-lightspeed-vaer">large chains won the lead recommendation</In>{' '}
             about two and a half times as often.
           </p>

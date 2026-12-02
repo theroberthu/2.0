@@ -169,7 +169,7 @@ export const MEASUREMENT_STAGES: MeasurementStage[] = [
 ]
 export const MEASUREMENT_TOOLS: MeasurementTool[] = [
   { name: 'No product', covers: [0, 0], reports: 'How often a merchant was eligible for an answer and lost it', gap: true },
-  { name: 'Search Console, generative AI report', covers: [1, 1], reports: 'Impressions in AI Overviews and AI Mode, with no queries and no clicks' },
+  { name: 'Search Console, generative AI report', covers: [1, 1], reports: 'Impressions and clicks in AI Overviews and AI Mode, with no individual queries' },
   { name: 'Merchant Center, AI performance insights', covers: [1, 1], reports: 'Share of voice on AI surfaces, in five markets' },
   { name: 'UCP Analytics in Merchant Center', covers: [2, 3], reports: 'Purchases, purchase rate, average order value and cancellations, starting at the Buy click' },
 ]
@@ -406,7 +406,7 @@ export const SHIFTS: Shift[] = [
     "title": "Measurement splits into consideration and transaction",
     "changed": "First-party measurement for AI shopping arrived in 2026, and each instrument covers one half of the journey.",
     "evidence": [
-      "Google's Search Console generative AI report shows impressions of a site's pages inside AI Overviews and AI Mode, with no queries and no clicks.",
+      "Google's Search Console generative AI report shows impressions of a site's pages inside AI Overviews and AI Mode and, since December 1, clicks, with no individual queries.",
       "Google's UCP Analytics in Merchant Center starts at the Buy click and reports purchases, purchase rate, average order value and cancellations, with no impressions.",
       "Merchant Center's AI performance insights compare share of voice on AI surfaces in five markets.",
       "Shopify reported that AI-driven traffic and orders to its merchants tripled year over year in the second quarter, while saying \"the volume from agentic commerce is still small relative to our massive GMV.\"",
@@ -900,6 +900,15 @@ export type TrackerEntry = {
  * the top of this array.
  */
 export const EVIDENCE_TRACKER: TrackerEntry[] = [
+  {
+    date: '2026-12-01',
+    org: 'Google',
+    development: 'Search Console added clicks and average CTR to its generative AI performance reports for Search and Discover, and began a gradual rollout of grouped AI queries with impression share ranges',
+    affects: 'Measurement',
+    evidenceType: 'Platform documentation',
+    changed: 'Site owners can now see visits from AI Overviews and AI Mode, though still not the individual queries behind them or which of the two surfaces sent them',
+    href: '/blog/google-search-console-generative-ai-visibility',
+  },
   {
     date: '2026-11-30',
     org: 'Amazon and Perplexity',

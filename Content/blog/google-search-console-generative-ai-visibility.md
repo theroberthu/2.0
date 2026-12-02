@@ -1,6 +1,6 @@
-# Google Search Console Now Tracks AI Visibility, but Not AI Traffic
+# Google Search Console Now Shows AI Clicks, but Not the Questions Behind Them
 
-**Status:** Published.
+**Status:** Published. Dated update December 2, 2026 (clicks and CTR added to the report; retitled from "Google Search Console Now Tracks AI Visibility, but Not AI Traffic").
 **Type:** Strategic Analysis
 **Primary sources:** Google Search Central Blog (June 3, 2026); Search Console Help, Generative AI performance report (Search); Search Console Help, impressions/position/clicks.
 **First-party evidence:** Search Console Generative AI features report, theroberthu.com property, 28-day window ending August 8, 2026.
@@ -13,10 +13,10 @@
 
 ```yaml
 slug: google-search-console-generative-ai-visibility
-title: "Google Search Console Now Tracks AI Visibility, but Not AI Traffic"
+title: "Google Search Console Now Shows AI Clicks, but Not the Questions Behind Them"
 category: "GEO & SEO"
-meta_title: "Google Search Console Now Tracks AI Visibility, but Not AI Traffic"
-meta_description: "Google's new Search Console report shows AI Overviews and AI Mode impressions. What my first 28 days revealed, and what it still cannot answer."
+meta_title: "Search Console Generative AI Report: Clicks, CTR, No Queries"
+meta_description: "Google's Search Console report now shows clicks and CTR from AI Overviews and AI Mode. What my data shows, and what it still cannot answer."
 canonical: /blog/google-search-console-generative-ai-visibility
 og_image: /images/blog/google-search-console-generative-ai-visibility.svg
 featured_image_alt: "A measurement instrument that shows where content appeared in Google generative AI features but not what question caused it"
@@ -34,7 +34,7 @@ has_faq_schema: false
 ## Featured image specification
 
 **Path:** `/images/blog/google-search-console-generative-ai-visibility.svg` (source), PNG via /api/og
-**Left panel:** "Visibility," (white) / "Not Traffic." (`#42a5c8`)
+**Left panel:** "Clicks Now," (white) / "Not Questions." (`#42a5c8`). Changed December 2, 2026 from "Visibility," / "Not Traffic."
 **Right panel:** Pull quote `"That is a reporting change, not a measurement change."` gold italic Georgia, attribution `ROBERT HU - ON MEASURING AI VISIBILITY`
 **Background:** `#1a2a32` - **Quote color:** `#c5a94e`
 
@@ -52,7 +52,19 @@ impressions. The Google account avatar is visible in the top-right corner.
 
 ---
 
-# Google Search Console Now Tracks AI Visibility, but Not AI Traffic
+# Google Search Console Now Shows AI Clicks, but Not the Questions Behind Them
+
+> **Update (December 2, 2026)**
+>
+> The headline's central claim no longer holds. On December 1, 2026, Google [added clicks and average CTR to its generative AI performance reports](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights). In my property, the clicks go back further than that: the daily table shows them from May 20, 2026, two days after my report's data begins. Google's post does not mention history, so I cannot say every property will see the same.
+>
+> The 28 days I describe below, about 1.37K impressions ending August 8, now show 16 clicks. For the three months ending November 30, the report shows 137 clicks from 9.48K impressions, an average CTR of 1.4%. My standard Search report shows 672 clicks for the same period. Google says the generative AI data is included in the overall performance report, so those 137 clicks are part of the 672, not extra traffic.
+>
+> The new column sharpens the distinction this article draws rather than retiring it. /geo, the page that led my first 28 days, had 647 impressions over those three months and no clicks. A page on [who pays for Walmart's drone deliveries](/videos/walmart-wing-drone-delivery-economics) had 723 impressions and 13 clicks, the most of any page.
+>
+> Two gaps remain. There are still no queries. Google says it cannot show individual generative AI queries while meeting its privacy standards, and it is gradually rolling out grouped queries with a range for impression share in the Insights report. That card has not appeared for my property yet. And AI Overviews and AI Mode are still combined under different impression rules, so I would not compare this 1.4% with my overall Search CTR of 0.6% as if they measured the same thing.
+>
+> I can now see whether anyone clicked. I still cannot see what they asked.
 
 A new report appeared in my Search Console property. Under Performance, next to the report I have been reading for years, there is now a second one labeled Generative AI features, still marked Beta.
 
@@ -64,7 +76,7 @@ Google announced these reports on June 3, 2026, and the documentation is specifi
 
 The Search version covers two features: AI Overviews and AI Mode. Search Labs experiments are excluded because they are still in active development, and Google adds that it expects "to update this list over time as we develop Google Search." Discover has its own separate report.
 
-An impression is defined as how many times links to your site were shown to a user in a generative AI feature on Google Search. The available dimensions are Pages, Countries, Dates, and Devices. There are no queries. There are no clicks and no click-through rate. Google's announcement mentions "adding additional metrics over time," but I could not find anywhere that Google explains why clicks and queries are absent today, so I am not going to guess at the reason.
+An impression is defined as how many times links to your site were shown to a user in a generative AI feature on Google Search. The available dimensions are Pages, Countries, Dates, and Devices. There are no queries. When I wrote this in August, there were also no clicks and no click-through rate; Google added both on December 1, 2026. Google's announcement mentioned "adding additional metrics over time," but at the time I could not find anywhere that Google explained why clicks and queries were absent, so I did not guess at the reason.
 
 One detail reframes the whole thing. Google says this data "is included in the overall performance report, where it will continue to be tracked." These impressions were already being counted. What is new is the ability to see them separately. That is a reporting change, not a measurement change, and it is a meaningful distinction if you are tempted to read a new number as new performance.
 
@@ -74,7 +86,7 @@ For the 28-day window ending August 8, my property shows approximately 1.37K imp
 
 ![Google Search Console Generative AI features report for theroberthu.com showing approximately 1.37K impressions over 28 days, a single Total impressions metric card, and tabs for Pages, Countries, Devices, and Days with no queries or clicks.](/images/blog/gsc-generative-ai-report-28-days.png)
 
-That screenshot is most of the argument in one frame. One metric card where the standard Performance report gives me four, and four tabs with no Queries among them.
+That August screenshot was most of the argument in one frame. One metric card where the standard Performance report gave me four, and four tabs with no Queries among them.
 
 The top pages visible in my report:
 
@@ -114,9 +126,9 @@ So my 1.37K is a sum of two surfaces measured by two different standards, and th
 
 This is the distinction I keep returning to.
 
-An impression tells me Google showed a link to my site inside a generative AI experience. It does not tell me anyone clicked, and the report contains no clicks and no click-through rate. It does not tell me what question prompted it, because there are no queries. It does not tell me whether my page anchored the answer or sat in a row of supporting links, because the report has no concept of prominence.
+An impression tells me Google showed a link to my site inside a generative AI experience. When I wrote this, it did not tell me whether anyone clicked; Google has since added clicks and click-through rate. It does not tell me what question prompted it, because there are no queries. It does not tell me whether my page anchored the answer or sat in a row of supporting links, because the report has no concept of prominence.
 
-Put plainly: I can now see that Google's generative systems surfaced a page. I still cannot see what the person asked, why Google chose that page, what role it played in the answer, or what happened next. Something similar shows up in commerce, where [AI-referred traffic behaves measurably differently once it lands](/blog/adobe-ai-traffic-393-percent-retail) but the upstream reasoning stays with the platform. It is also the same shape as the problem [retailers face when the assistant keeps the conversation](/blog/retailers-ai-traffic-customer-ownership) and the merchant gets the order.
+Put plainly: I can now see that Google's generative systems surfaced a page. I still cannot see what the person asked, why Google chose that page, what role it played in the answer, or, beyond a click count, what happened next. Something similar shows up in commerce, where [AI-referred traffic behaves measurably differently once it lands](/blog/adobe-ai-traffic-393-percent-retail) but the upstream reasoning stays with the platform. It is also the same shape as the problem [retailers face when the assistant keeps the conversation](/blog/retailers-ai-traffic-customer-ownership) and the merchant gets the order.
 
 Search Console has started to close the first layer of that gap. It has not closed the second.
 
@@ -130,8 +142,8 @@ The most defensible reading may be that GEO is not turning out to be a separate 
 
 ## What I would actually do with this
 
-Export it now, because I do not know whether Google will backfill history for properties that gain access later. The documentation does not say, and an unanswered question about history is a reason to keep your own copy.
+Export it now. When I wrote this, I did not know whether Google would backfill history for properties that gained access later, and the documentation did not say. When clicks arrived in December, my report showed them back to May 2026. An unanswered question about history is still a reason to keep your own copy.
 
 Then treat it as a hypothesis generator rather than a scoreboard. Watch which pages appear, notice the ones you did not expect, and go read them to see what they have in common. That is a question worth investigating, not a metric worth optimizing.
 
-If Google can now tell me where my content appeared but not what question caused it to appear or what happened next, what exactly should I optimize?
+If Google can now tell me where my content appeared and whether anyone clicked, but not what question caused it to appear, what exactly should I optimize?

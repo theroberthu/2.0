@@ -90,7 +90,7 @@ That is really two problems. One is transaction measurement: what happens once a
 
 UCP Analytics addresses the first. It does not touch the second. There are no impressions, no prompts, no queries, and nothing about products that were considered and not chosen.
 
-Google's other instrument covers a different slice. The [Search Console generative AI report](/blog/google-search-console-generative-ai-visibility) shows impressions of your pages inside AI Overviews and AI Mode, but no queries and no clicks. UCP Analytics starts at the Buy click and has no impressions.
+Google's other instrument covers a different slice. The [Search Console generative AI report](/blog/google-search-console-generative-ai-visibility) shows impressions of your pages inside AI Overviews and AI Mode and, since December 2026, clicks to your site, but no individual queries. UCP Analytics starts at the Buy click and has no impressions.
 
 A merchant now has two partial views of the same journey from the same company, and nothing documented connects them.
 

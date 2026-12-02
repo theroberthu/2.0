@@ -6,6 +6,54 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.21 - Search Console article: AI clicks update and retitle (2026-12-02)
+
+**What changed.** `/blog/google-search-console-generative-ai-visibility`
+(Supabase; slug and the August 10, 2026 publication date unchanged), via
+`scripts/update-gsc-genai-visibility-clicks.mjs`:
+- Retitled. H1 and Article headline: "Google Search Console Now Shows AI
+  Clicks, but Not the Questions Behind Them" (was "...Now Tracks AI Visibility,
+  but Not AI Traffic"). Search title: "Search Console Generative AI Report:
+  Clicks, CTR, No Queries". Meta description rewritten to match.
+- A dated update box ("Update (December 2, 2026)") above the first paragraph.
+  It links Google's December 1 Search Central post adding clicks and average
+  CTR, and reports what my property shows: clicks back to May 20, 2026; 16
+  clicks for the original 28-day window; 137 clicks from 9.48K impressions
+  (1.4% CTR) for the three months ending November 30, inside the 672 clicks of
+  the standard report; /geo at 647 impressions and no clicks; the Walmart drone
+  video page leading with 13 clicks. Queries are still absent; grouped queries
+  are rolling out in Insights but have not reached this property.
+- Six minimum edits to sentences that said the report has no clicks, now
+  written in the past tense where they described August.
+- OG card left panel now reads "Clicks Now, / Not Questions." (SVG and the one
+  PNG re-rendered).
+
+`/blog/google-ucp-analytics-merchant-center-ai-checkout`: one clause now says
+the report shows clicks since December 2026 but no individual queries.
+
+`/geo`: three statements updated to say Search Console reports impressions and
+clicks but not the queries behind them; `MODIFIED` and the sitemap `geo` date
+moved to 2026-12-02.
+
+`/ai-commerce-2027` (`src/lib/ai-commerce-2027.ts`): the Shift 04 measurement
+map and evidence line now include clicks, and a new Measurement tracker row
+(2026-12-01, Google) links to the updated article. The 2026-08-31 row is kept
+as a historical record. Thesis and Signals unchanged.
+
+Markdown sources in `Content/blog/` mirror both article edits.
+
+**Why.** Google added clicks to the generative AI reports on December 1, 2026,
+which made the article's headline claim and the same claim on /geo, AI
+Commerce 2027 and the UCP article false. The thesis survives in a narrower
+form: clicks are visible, queries are not.
+
+**Expected impact.** The article and the pages that cite it are accurate again,
+and the new title matches the question searchers now ask about the report.
+
+**Shipped.** Supabase rows updated at 2026-12-02 20:13 UTC. Commit pending.
+
+---
+
 ## Release 2.20 - Amazon AI walled garden: Perplexity court rulings update (2026-12-02)
 
 **What changed.** `/blog/amazon-ai-walled-garden` (Supabase only; H1, slug and
