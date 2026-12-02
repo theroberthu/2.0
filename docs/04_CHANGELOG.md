@@ -50,7 +50,16 @@ form: clicks are visible, queries are not.
 **Expected impact.** The article and the pages that cite it are accurate again,
 and the new title matches the question searchers now ask about the report.
 
-**Shipped.** Supabase rows updated at 2026-12-02 20:13 UTC. Commit pending.
+**Shipped.** Commit a60d16d; Supabase rows updated at 2026-12-02 20:13 UTC.
+Live checks passed. Article: 200, new H1, Article headline and title tag, new
+meta description, December 2 box with the Google post link (200), no "no
+clicks" sentences, no dashes, datePublished 2026-08-10 and dateModified
+2026-12-02, OG image 200 and identical to the committed PNG. `/geo` shows all
+three updated statements and no "no clicks" wording. `/ai-commerce-2027` shows
+the December 1 Google row linked to the article, the clicks wording and the
+protected sentence. The UCP article carries the new clause. Sitemap lastmod
+2026-12-02 for all four URLs. IndexNow 200 for all four. Search Console
+indexing not requested.
 
 ---
 
