@@ -43,7 +43,15 @@ attributed to the Times. Stripe September 8 release re-read for the Muse
 sentence. No shares calculated across sources. Senior-editor verdict: revise
 once, then ship; three revisions applied.
 
-**Shipped.** Supabase row updated at 2026-12-02 20:26 UTC. Commit pending.
+**Shipped.** Commit 41e6096; Supabase row updated at 2026-12-02 20:26 UTC.
+Live checks passed: 200, H1 and title tag unchanged, update box between "Three
+measures that are easy to confuse" and "What operators should test now",
+Shopify, Adobe and Times links present once each, Muse sentence dated with the
+Stripe link kept, no dashes, one question mark (the existing closing question),
+datePublished 2026-11-30 and dateModified 2026-12-02, sitemap lastmod
+2026-12-02. Adobe and Stripe links return 200; the SEC link returns 403 to
+command-line requests but opens normally in a browser. IndexNow 200. Search
+Console indexing not requested.
 
 ---
 
