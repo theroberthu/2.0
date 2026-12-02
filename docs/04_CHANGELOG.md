@@ -6,6 +6,47 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.22 - Accertify Black Friday article: holiday sources update (2026-12-02)
+
+**What changed.** `/blog/accertify-black-friday-agentic-checkout-scale`
+(Supabase; H1, slug, meta fields and the November 30, 2026 publication date
+unchanged), via `scripts/update-accertify-holiday-sources.mjs`:
+- A dated update box ("Update (December 2, 2026)", 227 words) after "Three
+  measures that are easy to confuse", before "What operators should test now".
+  It separates three questions (who surfaced the product, who chose it, who
+  placed the order) and gives each source's scope: Shopify's SEC-filed BFCM
+  release ("orders from AI channels were up 6.6x from 2025"; new-buyer orders
+  from AI channels at nearly 2x the rate of other online channels; no count,
+  share or definition), Adobe's Cyber Monday release (AI-referred visits
+  "converted 72% better", a relative difference between groups) and The New
+  York Times (about $20 million in consumer orders placed by agents using
+  Stripe's Link wallet, Black Friday through Cyber Monday; attributed to the
+  Times). Accertify's finding stays scoped to one client group on Black Friday.
+- One body edit, in "What the figures do not show": the Muse approval claim
+  is now dated to Stripe's September 8, 2026 announcement. Link documents
+  auto-approval under a user-set policy, and I could not verify whether Muse
+  supports it.
+
+`Content/blog/accertify-black-friday-agentic-checkout-scale.md` mirrors both
+edits and the new sources. AI Commerce 2027 unchanged: no source supplies a
+numerator and denominator for agent-initiated order share.
+
+**Why.** Holiday data arrived from three sources that measure different
+things, and secondary coverage was combining them. The Muse sentence stated a
+September product rule in the present tense.
+
+**Verification.** Shopify: SEC Exhibit 99.1, read in full. Adobe: newsroom
+release, December 1. Times: the Times page returned a CAPTCHA, which I did not
+bypass; wording, amount, wallet and dates verified through The Star's full
+republication. No public Stripe post confirms the dollar figure, so it is
+attributed to the Times. Stripe September 8 release re-read for the Muse
+sentence. No shares calculated across sources. Senior-editor verdict: revise
+once, then ship; three revisions applied.
+
+**Shipped.** Supabase row updated at 2026-12-02 20:26 UTC. Commit pending.
+
+---
+
 ## Release 2.21 - Search Console article: AI clicks update and retitle (2026-12-02)
 
 **What changed.** `/blog/google-search-console-generative-ai-visibility`

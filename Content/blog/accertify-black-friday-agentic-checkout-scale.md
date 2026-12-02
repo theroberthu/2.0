@@ -1,6 +1,6 @@
 # Accertify Black Friday Agentic Checkout
 
-**Status:** PUBLISHED 2026-11-30 (Release 2.18). Senior-editor verdict EDIT, THEN PUBLISH; four edits applied, body locked at 1,194 words; AI Commerce 2027 changes approved; shipped on Robert's "ship it".
+**Status:** PUBLISHED 2026-11-30 (Release 2.18). UPDATED 2026-12-02 (Release 2.22): dated update box after "Three measures that are easy to confuse" and the Muse approval sentence dated to September 8, both senior-editor approved; body otherwise unchanged. Senior-editor verdict EDIT, THEN PUBLISH; four edits applied, body locked at 1,194 words; AI Commerce 2027 changes approved; shipped on Robert's "ship it".
 **Type:** Authority / thesis article, standalone
 **Assignment:** TRH, 2026-11-30
 **Gates:** Editorial EDIT, THEN PUBLISH (four edits applied); AI Commerce 2027 wording approved in two further passes. Final: PUBLISH.
@@ -59,7 +59,7 @@ The release leaves out what an operator would need to size this:
 
 ### What the figures do not show
 
-Agent-facilitated does not mean autonomous. Accertify does not say whether a person approved each purchase. [Stripe has said](https://stripe.com/newsroom/news/stripe-helps-meta-muse-shop-with-link) that Muse users approve the total for every purchase made with Link, Stripe's payment service. Walmart's Agent Profiles let a customer approve each purchase or set a spending limit. Either way, a person set the terms.
+Agent-facilitated does not mean autonomous. Accertify does not say whether a person approved each purchase. [When Stripe announced the Muse integration on September 8](https://stripe.com/newsroom/news/stripe-helps-meta-muse-shop-with-link), it said shoppers were asked to approve each Link purchase total in chat. Walmart's Agent Profiles let a customer approve each purchase or set a spending limit. Either way, a person set the terms.
 
 Muse's 70% is a share of the agent orders Accertify detected among its own clients. It is not Muse's share of agent shopping, and if some agents are easier to detect than others, the split would favor them.
 
@@ -78,6 +78,16 @@ Black Friday week produced three kinds of AI figures:
 More AI referrals or AI-influenced sales do not, by themselves, tell us whether agent-facilitated checkout increased.
 
 This is the split I described in [AI Commerce 2027](/ai-commerce-2027#measurement-split): consideration and transaction are measured by different instruments. Accertify's figure is unusual because it puts agent checkout against total purchases at a holiday peak, even though it reports a bound rather than an exact rate.
+
+> **Update (December 2, 2026)**
+>
+> Black Friday through Cyber Monday produced more AI figures. They answer different questions: who surfaced the product, who chose it, and who placed the order.
+>
+> [Shopify reported](https://www.sec.gov/Archives/edgar/data/1594805/000159480526000075/a2026bfcmpressrelease.htm) that across its merchants over the weekend, "orders from AI channels were up 6.6x from 2025" and "new buyer orders from AI channels occurred at nearly 2x the rate of other online channels." That sorts orders by the channel they came through. Shopify does not define AI channels or give an order count or a share of all orders, and its release says prior-year results are not directly comparable. It does not say agents placed those orders.
+>
+> [Adobe reported](https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record) that on Cyber Monday, traffic to U.S. retail sites from AI sources "converted 72% better" than non-AI traffic. That is a relative difference, not 72 percentage points. It compares how often visits from each group ended in a purchase. It does not show who chose the product, who completed the order, or that the AI caused the sale.
+>
+> [The New York Times reported](https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html) that agents placed about $20 million in consumer orders using Stripe's Link wallet from Black Friday through Cyber Monday. That is a dollar total for one wallet, not an order count or a market share. Accertify provides a different measure: a bound on the share of purchases it classified as agent-facilitated for one client group on Black Friday.
 
 ### What operators should test now
 
@@ -118,10 +128,13 @@ If agents reached your store this weekend, could you say how many orders they pl
 ## EXTERNAL SOURCES (each linked once in the body)
 
 - Accertify press release, Nov 28 2026: https://www.accertify.com/resource/accertify-black-friday-data-shows-dollar-volume-up-24-3-as-agentic-commerce-emerges/ (anchor: "published an early analysis of Black Friday")
-- Stripe, Sept 8 2026, Muse and Link: https://stripe.com/newsroom/news/stripe-helps-meta-muse-shop-with-link (anchor: "Stripe has said"; carried over from the TRH Muse article's verified notes, not re-opened today)
+- Stripe, Sept 8 2026, Muse and Link: https://stripe.com/newsroom/news/stripe-helps-meta-muse-shop-with-link (anchor: "When Stripe announced the Muse integration on September 8"; re-opened Dec 2 2026: "For every purchase, consumers are asked to approve the transaction total directly in the chat interface")
 - Walmart, Nov 24 2026, "Walmart's Black Friday Deals Continue. Meta's Muse Can Now Shop Them, Too.": https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse (anchor: "Walmart began letting Muse shop its Black Friday deals")
 - Adobe, 2026 Holiday Shopping Report (checked Nov 30 2026): https://business.adobe.com/resources/holiday-shopping-report.html (anchor: "Adobe said")
 - Salesforce, Nov 19 2026, Cyber Week predictions: https://www.salesforce.com/news/stories/cyber-week-ai-sales-2026/ (anchor: "Salesforce forecast")
+- Update box (Dec 2 2026): Shopify BFCM release, SEC Exhibit 99.1, Dec 1 2026: https://www.sec.gov/Archives/edgar/data/1594805/000159480526000075/a2026bfcmpressrelease.htm (anchor: "Shopify reported")
+- Update box: Adobe, Dec 1 2026, Cyber Monday: https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record (anchor: "Adobe reported"; "AI traffic converted 72% better (visits that result in purchases) than non-AI traffic")
+- Update box: The New York Times, Dec 1 2026: https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html (anchor: "The New York Times reported"; verified through The Star's full republication, Dec 2 2026; attributed to the Times, not to a Stripe publication)
 
 ## SOURCE NOTES
 
