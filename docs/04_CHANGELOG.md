@@ -128,8 +128,13 @@ clicks" sentences, no dashes, datePublished 2026-08-10 and dateModified
 three updated statements and no "no clicks" wording. `/ai-commerce-2027` shows
 the December 1 Google row linked to the article, the clicks wording and the
 protected sentence. The UCP article carries the new clause. Sitemap lastmod
-2026-12-02 for all four URLs. IndexNow 200 for all four. Search Console
-indexing not requested.
+2026-12-02 for all four URLs. IndexNow 200 for all four. Search Console, on
+Robert's instruction (2026-12-03): the article's indexed copy was from a
+September 6 crawl; Test Live URL passed at 9:02 AM CST (URL is available to
+Google; crawl and indexing allowed, page fetch successful, user-declared
+canonical is the article URL), then indexing requested; Google confirmed the
+URL was added to a priority crawl queue. Not requested for /geo,
+/ai-commerce-2027 or the UCP article.
 
 ---
 
