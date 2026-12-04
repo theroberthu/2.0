@@ -74,6 +74,375 @@ export function youtubeThumbnailUrl(id: string): string {
 
 export const VIDEOS: VideoEntry[] = [
   {
+    slug: 'five-guys-fry-bag',
+    youtubeId: 'YZxK32VEuzU',
+    youtubeTitle: 'Why Five Guys Ditched the Fry Cup',
+    h1: 'Why Five Guys Ditched the Fry Cup',
+    seoTitle: 'Five Guys Fry Bags: Why the Extra Scoop Was the Hard Part',
+    metaDescription:
+      'Five Guys replaced its fry cup with a paper bag. How it matched the old cup with paper, scissors and tape, and what a same-size promise can and cannot prove.',
+    dek: 'The hardest part to replace was the fries that never fit in the cup.',
+    uploadDate: '2026-12-03T16:00:05-08:00',
+    duration: 'PT2M28S',
+    durationLabel: '2 min',
+    topic: 'Retail strategy',
+    subject: 'Five Guys fry bags',
+    thumbnail: '/images/videos/five-guys-fry-bag.jpg',
+    thumbnailAlt: 'Video thumbnail: Robert Hu in a restaurant booth looking at a paper bag of seasoned fries spilling across the table beside an empty white cup, under the words Extra Fries? Labeled editorial composite.',
+    sections: [
+      {
+        paragraphs: [
+          'Five Guys replaced its fry cup with a paper bag. The cup was easy to retire. The harder part to replace was the extra fries that never fit inside it, the ones customers expected to find loose at the bottom of the order.',
+        ],
+      },
+      {
+        heading: 'The extra scoop',
+        paragraphs: [
+          'Five Guys opened in 1986 as a carryout burger shop in Arlington, Virginia, and says an extra scoop of fries has been a tradition since it opened its doors. The cup went into the takeout bag, and the extra fries went in after it. You could finish the cup and still find more at the bottom. The bag had a second act.',
+        ],
+      },
+      {
+        heading: 'Tested first in Korea',
+        paragraphs: [
+          'Five Guys says it first tested fry bags during its expansion into Korea, where packaging waste laws required it to rethink its fry containers. The company says the bags used less material and let air circulate, so steam was less likely to make the fries soggy on the trip home. Its rollout team says it then tested the bags in stores for dine-in, carryout and delivery.',
+        ],
+      },
+      {
+        heading: 'Paper, scissors and tape',
+        paragraphs: [
+          'Then came the brief for suppliers. How do you ask a vendor for a bag that holds as much as a cup when the two shapes look nothing alike?',
+          'Five Guys says its team went into a store with paper, scissors and tape and made a replica of the fry cup. It took that prototype to vendors and asked for bags that hold the same volume, allowing only for the way paper stretches once the fries go in.',
+        ],
+      },
+      {
+        heading: 'Same amount, different shape',
+        paragraphs: [
+          'Shape changes what you think you see. Fries that reach the rim of a tall cup spread across the bottom of a wide bag. Show someone only the two containers and they can come away with two different impressions of the same amount.',
+          'Matching the containers tells you how much each one can hold. It does not measure a serving. To check that, you would weigh everything that went out with the order, the loose fries included, and repeat it across stores.',
+        ],
+      },
+      {
+        heading: 'What 411 grams tells you',
+        paragraphs: [
+          'Five Guys’ US nutrition and allergen guide, dated September 1, 2026, lists a regular order of its classic Five Guys Style fries at 411 grams. That is one published reference for the order today.',
+          'It does not tell you what a crew put in a bag on a particular afternoon, or how those fries hold up after 20 minutes on the road. Those are separate questions, and all of them show up when the customer opens the bag.',
+        ],
+      },
+      {
+        heading: 'The part people remembered',
+        paragraphs: [
+          'Five Guys says the portions and the extra scoop stayed. That claim is about more than the size of a container. The cup was the package. Finding more fries after you thought you were done was the part people remembered.',
+        ],
+      },
+    ],
+    takeaways: [
+      'Five Guys replaced its fry cup with a paper bag and says portions and the extra scoop did not change.',
+      'The company says it first tested fry bags in Korea, where packaging waste laws required a new container, and found the bags also kept fries fresher.',
+      'To brief suppliers, its team built a paper replica of the cup and asked for bags with the same volume, allowing for the paper stretching.',
+      'Matching container volume is not the same as measuring a serving, which would mean weighing whole orders, loose fries included, across stores.',
+      'The September 2026 US nutrition guide lists a regular Five Guys Style fry at 411 grams, a published reference rather than a measurement of any one order.',
+    ],
+    chapters: [
+      { time: '0:00', label: 'The fries that never fit' },
+      { time: '0:13', label: 'A carryout shop in 1986' },
+      { time: '0:34', label: 'The test in Korea' },
+      { time: '1:01', label: 'Paper, scissors and tape' },
+      { time: '1:14', label: 'Same amount, different shape' },
+      { time: '1:36', label: 'What 411 grams tells you' },
+      { time: '2:02', label: 'Opening the bag' },
+    ],
+    sources: [
+      {
+        label: 'Five Guys Fry Bags: Same Fries, New Container (Five Guys)',
+        date: 'December 22, 2025',
+        href: 'https://www.fiveguys.com/news/blog/five-guys-fry-bags-same-fries-new-container/',
+        note: 'The Korea test, in-store testing, the paper replica, supplier volume matching and the same-portions statement.',
+      },
+      {
+        label: 'Our Story (Five Guys)',
+        date: 'Checked December 4, 2026',
+        href: 'https://www.fiveguys.com/our-story/',
+        note: 'The 1986 carryout opening in Arlington, Virginia.',
+      },
+      {
+        label: 'FAQs (Five Guys)',
+        date: 'Checked December 4, 2026',
+        href: 'https://www.fiveguys.com/support-hub/faqs/',
+        note: 'The extra scoop as a tradition since 1986.',
+      },
+      {
+        label: 'US Nutrition and Allergen Guide (Five Guys)',
+        date: 'Dated September 1, 2026',
+        href: 'https://www.fiveguys.com/wp-content/uploads/2025/07/five-guys-us-nutrition-allergen-guide-english-1-final.pdf',
+        note: 'Regular Five Guys Style fries: 411 g serving size.',
+      },
+    ],
+    sourcesNote:
+      'The packaging account, the history and the portion statement are Five Guys’ own. I could not find an independent measurement of portions before and after the switch.',
+    related: [
+      {
+        href: '/blog/doordash-instacart-physical-layer-ai-commerce',
+        title: 'DoorDash Is Buying Instacart to Win the Physical Layer of AI Commerce',
+        note: 'What arrives at the door still decides whether an order worked. The same point, in delivery.',
+      },
+    ],
+    credits:
+      'Written by Robert Hu; narration uses his authorized AI voice. The cup photo is by Jerry Huddleston, Five Guys Burgers and Fries (2012), CC BY 2.0, cropped and reframed. Five Guys product photos and brief muted excerpts are used for direct commentary. The comparison graphic illustrates how one amount can look different in two shapes. Original music and designed food sounds. The thumbnail is an AI-assisted editorial composite based on a real Five Guys product photo and Robert Hu’s portrait.',
+    feature: {
+      eyebrow: 'Featured Video',
+      title: 'Why Five Guys Ditched the Fry Cup',
+      description:
+        'Five Guys swapped its fry cup for a bag. How it matched the old cup with paper, scissors and tape, and why the extra scoop was the hard part.',
+      cta: 'Watch the video',
+    },
+  },
+  {
+    slug: 'loreal-chatgpt-beauty-counter',
+    youtubeId: 'UBexEFhybf8',
+    youtubeTitle: 'L’Oréal Wants Your Next Beauty Counter Inside ChatGPT',
+    h1: 'L’Oréal Wants Your Next Beauty Counter Inside ChatGPT',
+    seoTitle: 'L’Oréal and OpenAI: Maybelline Virtual Try-On Inside ChatGPT',
+    metaDescription:
+      'L’Oréal plans Maybelline virtual try-on in ChatGPT and has brands in its ad pilot. Whose products are in the answer, and what the announcement does not prove.',
+    dek: 'The conversation could become another beauty counter.',
+    uploadDate: '2026-12-02T16:00:09-08:00',
+    duration: 'PT2M51S',
+    durationLabel: '3 min',
+    topic: 'AI in practice',
+    subject: 'L’Oréal and ChatGPT',
+    thumbnail: '/images/videos/loreal-chatgpt-beauty-counter.jpg',
+    thumbnailAlt: 'Video thumbnail: Robert Hu at a beauty counter holding a lipstick and a phone, beside a large red lipstick, a phone showing shade options and swatches on an arm, under the words Who Picks Your Lipstick? Labeled editorial composite.',
+    sections: [
+      {
+        paragraphs: [
+          'All these shades. Which one do you actually buy? L’Oréal wants to be part of that answer before you reach the checkout, and the place it is looking is a conversation.',
+        ],
+      },
+      {
+        heading: 'What L’Oréal announced',
+        paragraphs: [
+          'On June 17, 2026, at VivaTech, L’Oréal announced a collaboration with OpenAI. One part of the plan is to bring Maybelline New York’s makeup virtual try-on into ChatGPT, powered by L’Oréal’s ModiFace technology. L’Oréal also said it would work with OpenAI to strengthen discovery of its products within ChatGPT in the United States.',
+          'The company’s announcement image shows a product card inside the conversation and, beside it, a preview of the lipstick on a face: advice, product and try-on brought closer together. That is an announcement visual, not my test of a live shopping service, and an announced plan does not establish general availability.',
+        ],
+      },
+      {
+        heading: 'Why the location matters',
+        paragraphs: [
+          'L’Oréal reported about 35.3 billion euros in group sales for the first nine months of 2026. For a business that size, where the conversation happens matters. The customer sees a recommendation. The company sees a new place to be discovered.',
+          'That figure is group sales. It is not an AI budget, a profit figure or a result produced by AI.',
+        ],
+      },
+      {
+        heading: 'Whose products are in the answer?',
+        paragraphs: [
+          'L’Oréal Paris already runs its own assistant, Beauty Genius, which offers routines, product recommendations and virtual try-ons. On its US website, L’Oréal Paris says Beauty Genius recommends from more than 750 L’Oréal Paris products. That number describes the brand’s own range. It is not a comparison with the whole market.',
+          'That detail changes how you should read the answer. At a particular beauty counter, you know which products the person can sell. A conversational interface can feel much broader, so the boundaries of what it considered need to stay visible. A confident answer is only useful if you understand what it was choosing from.',
+        ],
+      },
+      {
+        heading: 'Connecting product information',
+        paragraphs: [
+          'At VivaTech, L’Oréal described beauty knowledge graphs that connect its information for use in conversations. Think of the links between a product, its characteristics and the question being asked. The diagram in the video is my simplified explanation, not a view inside L’Oréal’s system. The quality of the answers still has to be tested.',
+        ],
+      },
+      {
+        heading: 'Advice, advertising and try-on',
+        paragraphs: [
+          'In the same announcement, L’Oréal said SkinCeuticals, CeraVe and Garnier are part of the global ChatGPT ad pilot. Recommendations, virtual try-ons and advertisements are different parts of this story, and their value depends on people being able to tell them apart.',
+        ],
+      },
+      {
+        heading: 'Wearing it still matters',
+        paragraphs: [
+          'The screen is not the whole product. A simulated shade can help you explore a look. Wearing the lipstick brings in texture, feel and how long it lasts, and those questions continue after the preview ends.',
+          'L’Oréal’s October sales release tells you the size of the business. It does not tell you how much additional sales or profit these AI experiences have produced. That is a result to watch. The real test is what happens after the recommendation: did the customer find something they actually wanted?',
+        ],
+      },
+    ],
+    takeaways: [
+      'On June 17, 2026, L’Oréal announced a collaboration with OpenAI that includes bringing Maybelline’s ModiFace-powered virtual try-on into ChatGPT.',
+      'SkinCeuticals, CeraVe and Garnier are part of the global ChatGPT ad pilot, so recommendations, try-ons and ads need to stay distinguishable.',
+      'L’Oréal Paris’s Beauty Genius recommends from more than 750 of the brand’s own products, a range boundary rather than a market comparison.',
+      'L’Oréal reported about 35.3 billion euros in group sales for the first nine months of 2026, which is not an AI budget, profit or AI-driven result.',
+      'The announcement does not establish general availability or measured returns. The test is whether customers find what they actually wanted.',
+    ],
+    chapters: [
+      { time: '0:00', label: 'Which shade do you buy?' },
+      { time: '0:20', label: 'Inside the announcement image' },
+      { time: '0:38', label: 'The scale of the business' },
+      { time: '0:52', label: 'Whose products are in the answer?' },
+      { time: '1:30', label: 'Connecting product information' },
+      { time: '1:51', label: 'Advice and the advertising pilot' },
+      { time: '2:10', label: 'Wearing it still matters' },
+      { time: '2:37', label: 'The decision after the recommendation' },
+    ],
+    sources: [
+      {
+        label: 'L’Oréal and OpenAI join forces for Transformation in Beauty with AI (L’Oréal)',
+        date: 'June 17, 2026',
+        href: 'https://www.loreal.com/en/press-release/research-and-innovation/l-oreal-and-openai-join-forces-for-transformation-in-beauty-with-ai/',
+        note: 'Maybelline virtual try-on in ChatGPT, US product discovery work and the ChatGPT ad pilot brands.',
+      },
+      {
+        label: 'Sales at 30 September 2026 (L’Oréal Finance)',
+        date: 'October 22, 2026',
+        href: 'https://www.loreal-finance.com/eng/press-release/sales-30-september-2026',
+        note: 'Group sales of 35,337.6 million euros for the first nine months.',
+      },
+      {
+        label: 'Beauty Genius (L’Oréal Paris USA)',
+        date: 'Checked December 4, 2026',
+        href: 'https://www.lorealparisusa.com/beauty-genius-ai-beauty-virtual-assistant',
+        note: 'Recommendations from more than 750 L’Oréal Paris products, with virtual try-on.',
+      },
+      {
+        label: 'Welcome to the Beauty Odyssey by L’Oréal Groupe (VivaTech, Dailymotion)',
+        date: 'Posted June 19, 2026',
+        href: 'https://www.dailymotion.com/video/xah8fw2',
+        note: 'L’Oréal’s VivaTech session, cited in the video for the beauty knowledge graph description.',
+      },
+    ],
+    sourcesNote:
+      'The plans, the pilot brands and the sales figure come from L’Oréal’s own releases and pages. I could not find a general availability date for the ChatGPT try-on or any measured return from these AI experiences.',
+    related: [
+      {
+        href: '/blog/openai-business-hub-chatgpt-business-agents',
+        title: 'OpenAI Business Hub Separates Participation From Influence',
+        note: 'What a brand can and cannot control inside ChatGPT’s answers.',
+      },
+      {
+        href: '/blog/chatgpt-ads-billion-revenue-run-rate-distribution',
+        title: 'ChatGPT Ads Hit a $1 Billion Run Rate in 200 Days. The Audience Came First.',
+        note: 'The advertising business growing alongside ChatGPT’s answers.',
+      },
+      {
+        href: '/blog/amazon-world-product-graph-ai-shopping',
+        title: 'Amazon’s World Product Graph Shows Why Product Feeds Are Not Enough',
+        note: 'Why connected product knowledge matters when an AI does the recommending.',
+      },
+    ],
+    credits:
+      'Written by Robert Hu; narration uses his authorized AI voice. The June 2026 Maybelline and ChatGPT announcement illustration, © L’Oréal, is shown briefly during direct commentary only; it is a company illustration, not a test of a live service, and its use is case-specific commentary, not a confirmed corporate footage licence. Other beauty footage is licensed illustrative Pexels stock, not L’Oréal facilities, employees or customer results. Diagrams are original simplified explanations, and source audio is removed. Music: “Filaments” by Scott Buckley, CC BY 4.0. The thumbnail is a fictional editorial composite of Robert Hu at a beauty counter with illustrative products and an abstract phone display; it is not a live ChatGPT interface, a site visit or a product test.',
+    feature: {
+      eyebrow: 'Featured Video',
+      title: 'L’Oréal Wants Your Next Beauty Counter Inside ChatGPT',
+      description:
+        'L’Oréal plans to bring Maybelline’s virtual try-on into ChatGPT. Whose products are in the answer, and what the announcement does not prove.',
+      cta: 'Watch the video',
+    },
+  },
+  {
+    slug: 'samsung-certified-re-newed-phones',
+    youtubeId: 'uISGNXmWuWg',
+    youtubeTitle: 'Why Samsung Wants to Sell the Same Phone Twice',
+    h1: 'Why Samsung Wants to Sell the Same Phone Twice',
+    seoTitle: 'Samsung Certified Re-Newed on Amazon: The Second Sale',
+    metaDescription:
+      'Samsung’s Certified Re-Newed phones reached Amazon from $489. The new battery, 147 checks and warranty behind the offer, and what Samsung did not disclose.',
+    dek: 'A used phone comes with something you cannot see in the box: doubt.',
+    uploadDate: '2026-12-01T16:00:13-08:00',
+    duration: 'PT2M20S',
+    durationLabel: '2 min',
+    topic: 'Retail strategy',
+    subject: 'Samsung Certified Re-Newed',
+    thumbnail: '/images/videos/samsung-certified-re-newed-phones.jpg',
+    thumbnailAlt: 'Video thumbnail: Robert Hu at a repair bench beside a Samsung phone and an open empty box, with a screwdriver and screws, under the words Samsung Sold Twice. Labeled editorial composite.',
+    sections: [
+      {
+        paragraphs: [
+          'A used phone comes with something you cannot see in the box: doubt. Is the battery worn out? If it fails next month, whose problem is it? Samsung’s Certified Re-Newed program is an attempt to sell confidence in an older device, and with it, a second sale of the same phone.',
+        ],
+      },
+      {
+        heading: 'The work beneath the glass',
+        paragraphs: [
+          'For its current US program, Samsung says its specialists inspect each phone, repair it with genuine Samsung parts and fit a certified new battery. The video shows a back cover coming off and the internal connections exposed, but that footage comes from Samsung’s 2022 self-repair demonstration for an older Galaxy, not from the Certified Re-Newed factory.',
+          'The new battery changes the offer. The next owner is not simply inheriting the previous owner’s battery wear.',
+        ],
+      },
+      {
+        heading: '147 checks and a warranty',
+        paragraphs: [
+          'Samsung says each device must pass 147 quality checkpoints before it earns the Certified Re-Newed label. The phones in its Amazon announcement come with a one-year limited manufacturer warranty.',
+          'A warranty does not make failure impossible. It tells the buyer who is making the commitment if a covered problem happens. These are Samsung’s descriptions of its own program, not results of independent testing.',
+        ],
+      },
+      {
+        heading: 'The Amazon offer',
+        paragraphs: [
+          'On October 21, 2026, Samsung announced that Certified Re-Newed Galaxy phones were expanding onto Amazon in the United States, starting at $489 before taxes and fees. The announcement listed 14 models from the Galaxy S24 and S25 lines.',
+          'The $489 figure is the entry price for that range. It is not the price of every phone, and it is not Samsung’s profit.',
+        ],
+      },
+      {
+        heading: 'Opportunity, not proof',
+        paragraphs: [
+          'Samsung can offer an older device to someone who might not buy a new flagship, and Amazon gives that offer another place to be discovered. That is an opportunity, not proof of an extra sale. Some buyers might have chosen a new Samsung anyway. Others might have bought from another seller or kept the phone they have.',
+          'The company still has work to pay for: bringing devices back, inspecting them, replacing parts, testing, packaging and supporting the next owner. Samsung’s announcement does not disclose the program’s margin or sales volume, so the $489 headline does not tell you what is left after those costs. The cost of a product’s next journey is also the question behind [why Amazon sometimes refunds you without asking for the item back](/videos/amazon-returns-after-refund).',
+        ],
+      },
+      {
+        heading: 'The second sale',
+        paragraphs: [
+          'Go back to the box. The phone inside has a history. What the next buyer wants is confidence about what happens next. That is the second sale Samsung is trying to earn.',
+        ],
+      },
+    ],
+    takeaways: [
+      'Samsung says Certified Re-Newed phones are repaired by its specialists with genuine parts, including a certified new battery.',
+      'By Samsung’s account, each device must pass 147 quality checkpoints, and the Amazon phones carry a one-year limited manufacturer warranty.',
+      'On October 21, 2026, Samsung expanded the program to Amazon in the US with 14 Galaxy S24 and S25 models, starting at $489 before taxes and fees.',
+      'The $489 entry price is not every model’s price and not profit. Samsung did not disclose the program’s margin or sales volume.',
+      'An Amazon listing is an opportunity, not proof of an extra sale: some buyers would have bought new, bought elsewhere or kept their phone.',
+    ],
+    chapters: [
+      { time: '0:00', label: 'Doubt and the work beneath the glass' },
+      { time: '0:21', label: 'The certified new battery' },
+      { time: '0:47', label: 'A limited warranty is a commitment' },
+      { time: '1:02', label: 'The announced Amazon offer' },
+      { time: '1:22', label: 'Opportunity and the work to pay for' },
+      { time: '2:02', label: 'Back to the box' },
+    ],
+    sources: [
+      {
+        label: 'A Galaxy First: Samsung Certified Re-Newed Now Available on Amazon.com (Samsung Newsroom US)',
+        date: 'October 21, 2026',
+        href: 'https://news.samsung.com/us/samsung-galaxy-first-certified-re-newed-now-available-amazon/',
+        note: 'Specialists, genuine parts and a new battery, 147 checkpoints, the 14 models, the $489 starting price and the one-year limited warranty.',
+      },
+      {
+        label: 'Certified Re-Newed phones (Samsung US)',
+        date: 'Checked December 4, 2026',
+        href: 'https://www.samsung.com/us/smartphones/certified-re-newed-phones/',
+        note: 'Program description, inspection, genuine parts and warranty.',
+      },
+      {
+        label: 'Galaxy S21 self-repair demonstration (Samsung, YouTube)',
+        date: '2022',
+        href: 'https://www.youtube.com/watch?v=UJEcmYV2Pk8',
+        note: 'Archive footage analyzed in the video. It is not Certified Re-Newed factory footage.',
+      },
+    ],
+    sourcesNote:
+      'The refurbishment steps, checkpoint count and warranty are Samsung’s own descriptions, not independent testing. Samsung has not disclosed the program’s margin or sales volume, and availability and prices may change.',
+    related: [
+      {
+        href: '/blog/youtube-amazon-shopping-discovery-transaction',
+        title: 'YouTube and Amazon Just Split the Shopping Journey',
+        note: 'Where a product is discovered and where the sale closes are separate questions.',
+      },
+    ],
+    credits:
+      'Written by Robert Hu; narration uses his authorized AI voice. Brief muted excerpts from Samsung’s 2022 Galaxy S21 self-repair demonstration are used only to analyze the back cover and internal connections shown; this is not Certified Re-Newed factory footage. Illustrative repair and unboxing footage by Tima Miroshnichenko, Pavel Danilyuk and fauxels (Pexels) does not show Samsung refurbishment facilities or verified Certified Re-Newed customers. Explanatory graphics are original. Music: “Cylinder Eight” by Chris Zabriskie, CC BY 4.0. The thumbnail is an editorial composite with Robert Hu, not an on-site visit, employee portrait, interview or independent product test.',
+    feature: {
+      eyebrow: 'Featured Video',
+      title: 'Why Samsung Wants to Sell the Same Phone Twice',
+      description:
+        'Samsung’s Certified Re-Newed phones reached Amazon from $489. What a new battery and 147 checks promise, and what the headline price does not tell you.',
+      cta: 'Watch the video',
+    },
+  },
+  {
     slug: 'mcdonalds-media-network-drive-thru-ads',
     youtubeId: '8MS0R9AUo9Y',
     youtubeTitle: 'McDonald’s Wants a $1 Billion Ad Business. You’re the Audience.',
@@ -7164,7 +7533,7 @@ export const VIDEOS: VideoEntry[] = [
 ]
 
 /** Slug of the video shown in the homepage Featured Video slot, or null to hide it. */
-export const FEATURED_VIDEO_SLUG: string | null = 'mcdonalds-media-network-drive-thru-ads'
+export const FEATURED_VIDEO_SLUG: string | null = 'five-guys-fry-bag'
 
 export function getVideo(slug: string): VideoEntry | undefined {
   return VIDEOS.find((v) => v.slug === slug)
@@ -7213,6 +7582,8 @@ export type ShortEntry = {
 }
 
 export const SHORTS: ShortEntry[] = [
+  { youtubeId: 'w4uWGJJHl8Q', title: 'Walmart’s Robot Warehouse Has a Cold Problem', uploadDate: '2026-12-03T14:00:17-08:00', durationLabel: '0:51', thumbnail: '/images/shorts/w4uWGJJHl8Q.jpg', related: ['walmart-store-ready-grocery-pallets'] },
+  { youtubeId: 'jyVpMdKKeNI', title: 'Why Amazon Sometimes Refunds You Without a Return', uploadDate: '2026-12-02T14:00:25-08:00', durationLabel: '0:48', thumbnail: '/images/shorts/jyVpMdKKeNI.jpg', related: ['amazon-returns-after-refund'] },
   { youtubeId: '4ODxd5cMRy8', title: 'NASA’s Floating Cube Runs on Cabin Air', uploadDate: '2026-12-01T14:00:03-08:00', durationLabel: '0:28', thumbnail: '/images/shorts/4ODxd5cMRy8.jpg' },
   { youtubeId: 'nXaMBgA9aVI', title: 'Why AI Servers Can Use 113°F Coolant', uploadDate: '2026-11-30T14:00:38-08:00', durationLabel: '0:54', thumbnail: '/images/shorts/nXaMBgA9aVI.jpg', related: ['schneider-motivair-ai-liquid-cooling'] },
   { youtubeId: '4_W7zckVWIc', title: 'This AI Shopping Cart Is Being Wound Down. Why?', uploadDate: '2026-11-29T14:00:25-08:00', durationLabel: '0:52', thumbnail: '/images/shorts/4_W7zckVWIc.jpg', related: ['instacart-caper-cart-wind-down'] },

@@ -6,6 +6,60 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.24 - Videos: Five Guys fry bags, L'Oréal in ChatGPT and Samsung Certified Re-Newed (2026-12-04)
+
+**What changed.** In `src/lib/videos.ts`:
+- `/videos/five-guys-fry-bag` ("Why Five Guys Ditched the Fry Cup", 2:28,
+  Retail strategy). Search title "Five Guys Fry Bags: Why the Extra Scoop Was
+  the Hard Part". Now the homepage featured video (`FEATURED_VIDEO_SLUG`, was
+  the McDonald's page). Related research: the DoorDash and Instacart physical
+  layer article. The YouTube description has no chapters, so chapters come from
+  the transcript timestamps.
+- `/videos/loreal-chatgpt-beauty-counter` ("L'Oréal Wants Your Next Beauty
+  Counter Inside ChatGPT", 2:51, AI in practice). Search title "L'Oréal and
+  OpenAI: Maybelline Virtual Try-On Inside ChatGPT". Related research: the
+  OpenAI Business Hub, ChatGPT ads run rate and Amazon World Product Graph
+  articles.
+- `/videos/samsung-certified-re-newed-phones` ("Why Samsung Wants to Sell the
+  Same Phone Twice", 2:20, Retail strategy). Search title "Samsung Certified
+  Re-Newed on Amazon: The Second Sale". Body links to the Amazon returns
+  companion page; related research: the YouTube and Amazon article.
+- Two Shorts added to the top of the row: "Walmart's Robot Warehouse Has a Cold
+  Problem" (linked to the Walmart grocery pallets page) and "Why Amazon
+  Sometimes Refunds You Without a Return" (linked to the Amazon returns page).
+- Five thumbnails under `public/images/videos/` and `public/images/shorts/`.
+- `/videos` now reads 55 documentaries plus 95 Shorts.
+
+**Why.** Six new uploads on the channel (December 1 to 3). The channel trailer
+("How Things Work | Robert Hu Channel Trailer", 0:29) was left off: it is a
+channel promo, not a documentary. Checks:
+- Five Guys: its December 22, 2025 fry-bag post confirms the Korea test,
+  in-store testing, the paper, scissors and tape cup replica, supplier volume
+  matching and "same portions"; its story page and FAQ confirm the 1986
+  Arlington opening and the extra scoop as a tradition since 1986; the US
+  nutrition guide dated September 1, 2026 lists a regular Five Guys Style fry
+  at 411 g.
+- L'Oréal: the June 17, 2026 release confirms Maybelline virtual try-on in
+  ChatGPT powered by ModiFace, US product discovery work and SkinCeuticals,
+  CeraVe and Garnier in the ChatGPT ad pilot; the September 30 sales release
+  gives 35,337.6 million euros for nine months (page says "about 35.3
+  billion"); the Beauty Genius page confirms "over 750 L'Oréal Paris
+  products". The knowledge graph remark is attributed to L'Oréal's VivaTech
+  session (Dailymotion recording), which was not re-verified.
+- Samsung: the October 21, 2026 newsroom post confirms specialists, genuine
+  parts and a certified new battery, 147 checkpoints, 14 S24 and S25 models,
+  $489 before taxes and fees and the one-year limited warranty, with no margin
+  or volume disclosed.
+
+**Expected impact.** Three indexable pages; a fresh homepage feature.
+
+**Shipped.** See commit below.
+
+**Follow-up.** A `POST_VIDEOS` pairing of the OpenAI Business Hub article with
+the L'Oréal video was suggested and not approved; not added.
+
+---
+
 ## Release 2.23 - Accertify Black Friday article: Link definition (2026-12-02)
 
 **What changed.** `/blog/accertify-black-friday-agentic-checkout-scale`
