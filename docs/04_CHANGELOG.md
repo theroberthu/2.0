@@ -53,7 +53,12 @@ channel promo, not a documentary. Checks:
 
 **Expected impact.** Three indexable pages; a fresh homepage feature.
 
-**Shipped.** See commit below.
+**Shipped.** Commit 830c738. Live checks passed for all three pages: 200,
+search titles, canonical URLs, VideoObject upload dates and durations, no
+dashes; all five images 200; homepage features the Five Guys video; sitemap
+has 198 URLs including the three pages; `/videos` reads 55 documentaries plus
+95 Shorts; the Walmart grocery pallets and Amazon returns pages show their new
+Shorts. IndexNow 200 for the three pages, `/videos` and `/`.
 
 **Follow-up.** A `POST_VIDEOS` pairing of the OpenAI Business Hub article with
 the L'Oréal video was suggested and not approved; not added.
