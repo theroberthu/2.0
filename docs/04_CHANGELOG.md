@@ -6,6 +6,46 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.25 - ChatGPT Wallet article (2026-12-04)
+
+**What changed.** New authority article,
+`/blog/chatgpt-wallet-agent-checkout-merchant`: how ChatGPT Wallet (launched
+November 13 in dots for U.S. Pro subscribers, rolling out to eligible U.S.
+Plus subscribers from December 2) moves the shopper's approval into the
+conversation while checkout stays with the merchant. H1 "ChatGPT Wallet Moves
+Approval Into the Conversation. Checkout Still Belongs to the Merchant.";
+search title "ChatGPT Wallet Explained: How Agent Purchases Reach Checkout".
+1,186 words, four internal links, seven external sources, one closing
+question. No Key findings box, no chart. Share card SVG and PNG added.
+Insert script `scripts/insert-chatgpt-wallet-post.mjs`.
+
+**Boundaries.** Four steps kept separate: shopper approval, substitute
+credential (network token), submission through the merchant's existing
+checkout, merchant confirmation; issuer authorization is a separate decision.
+Wallet is kept apart from Business Agents and from the Chat mode. Advance
+delegation appears in the terms but is not documented as available. Web Bot
+Auth identifies the traffic source, not shopper approval; Forwarded headers
+are risk context only; a Payment Account Reference does not identify a Wallet
+purchase. No adoption, lift, universal availability or checkout replacement
+is claimed. No live purchase was made. Sources read December 4.
+
+**Pullback cross-link.** Dated update box (December 4, 2026) above the first
+paragraph of `/blog/chatgpt-shopping-pullback-sellers`, senior-editor text,
+via `scripts/update-pullback-wallet-crosslink.mjs`. Body unchanged; the legacy
+triage correction stays separate.
+
+**AI Commerce 2027.** One tracker row (2026-12-02, OpenAI, Website handoff),
+described as a rollout, not adoption. No thesis, Signals or checkout-table
+changes. `LAST_UPDATED` and the sitemap date move to 2026-12-04.
+
+**Expected impact.** A timely, query-aligned explainer on ChatGPT Wallet for
+merchants, linked from the March pullback article and the tracker.
+
+**Follow-up.** If OpenAI makes advance delegation available, or discloses
+volume or merchant data, consider a dated update and a tracker row.
+
+---
+
 ## Release 2.24 - Videos: Five Guys fry bags, L'Oréal in ChatGPT and Samsung Certified Re-Newed (2026-12-04)
 
 **What changed.** In `src/lib/videos.ts`:

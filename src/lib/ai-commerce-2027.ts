@@ -10,7 +10,7 @@
  */
 
 export const PUBLISHED = '2026-09-21'
-export const LAST_UPDATED = '2026-12-02'
+export const LAST_UPDATED = '2026-12-04'
 export const READING_MINUTES = 25
 
 export const HEADLINE = 'AI Commerce 2027'
@@ -900,6 +900,15 @@ export type TrackerEntry = {
  * the top of this array.
  */
 export const EVIDENCE_TRACKER: TrackerEntry[] = [
+  {
+    date: '2026-12-02',
+    org: 'OpenAI',
+    development: 'ChatGPT Wallet, launched November 13 in dots for U.S. Pro subscribers, began rolling out to eligible U.S. Plus subscribers with dots; each purchase request needs biometric approval, then a network payment token is used on the merchant\'s existing checkout, with no Wallet-specific merchant integration',
+    affects: 'Website handoff',
+    evidenceType: 'Company announcement, terms and documentation; card network partner release',
+    changed: 'A rollout to eligible users, not a measure of use: agent payment runs through the merchant\'s own checkout rather than a protocol integration; the merchant stays merchant of record, the issuer and merchant still decide authorization and acceptance, advance delegation appears in the terms but is not live, and no volume or adoption was disclosed',
+    href: '/blog/chatgpt-wallet-agent-checkout-merchant',
+  },
   {
     date: '2026-12-01',
     org: 'Google',
