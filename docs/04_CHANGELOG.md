@@ -59,6 +59,11 @@ dashes; all five images 200; homepage features the Five Guys video; sitemap
 has 198 URLs including the three pages; `/videos` reads 55 documentaries plus
 95 Shorts; the Walmart grocery pallets and Amazon returns pages show their new
 Shorts. IndexNow 200 for the three pages, `/videos` and `/`.
+Search Console, on Robert's instruction (2026-12-04): all three pages were
+unknown to Google; Test Live URL passed for each at 8:27 to 8:28 AM CST (URL
+is available to Google, page can be indexed, video detected, one valid
+Breadcrumbs and one valid Videos item), then indexing requested; Google
+confirmed each URL was added to a priority crawl queue.
 
 **Follow-up.** A `POST_VIDEOS` pairing of the OpenAI Business Hub article with
 the L'Oréal video was suggested and not approved; not added.
