@@ -44,6 +44,16 @@ merchants, linked from the March pullback article and the tracker.
 **Follow-up.** If OpenAI makes advance delegation available, or discloses
 volume or merchant data, consider a dated update and a tracker row.
 
+**Live check (2026-12-04).** Commit 2193008 deployed. Article, pullback
+article, `/ai-commerce-2027`, share card SVG and PNG, OG endpoint and sitemap
+all 200. Title tag is the search title; H1, canonical and Article JSON-LD
+headline match; 0 dashes and one question in the rendered body; all seven
+external sources and four internal links present. The pullback update box
+renders above the first paragraph; the tracker row is live; the sitemap shows
+2026-12-04 for `/ai-commerce-2027`. IndexNow 200 for the article, the
+pullback article and `/ai-commerce-2027`. Search Console indexing not
+requested.
+
 ---
 
 ## Release 2.24 - Videos: Five Guys fry bags, L'Oréal in ChatGPT and Samsung Certified Re-Newed (2026-12-04)
