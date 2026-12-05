@@ -37,6 +37,13 @@ watching on November 5.
 **Follow-up.** If a written source turns up for those three details, they can
 be added with attribution.
 
+**Live check (2026-12-05).** Commit 3963234 deployed. The page, `/videos`,
+`/`, both thumbnails, the UPS related page and the sitemap all 200. Title tag
+is the search title; canonical is the page URL; VideoObject JSON-LD carries
+the upload date, PT3M35S and eight chapters; 0 dashes on the page. The
+homepage features the new video and `/videos` shows the new Short. IndexNow
+200 for the page, `/videos` and `/`. Search Console indexing not requested.
+
 ---
 
 ## Release 2.25 - ChatGPT Wallet article (2026-12-04)
