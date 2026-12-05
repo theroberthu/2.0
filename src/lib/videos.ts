@@ -74,6 +74,155 @@ export function youtubeThumbnailUrl(id: string): string {
 
 export const VIDEOS: VideoEntry[] = [
   {
+    slug: 'rockefeller-center-christmas-tree-move',
+    youtubeId: '4wUxgbvEDyg',
+    youtubeTitle: 'How New York Moves a 76-Foot Christmas Tree Into Manhattan',
+    h1: 'How New York Moves a 76-Foot Christmas Tree Into Manhattan',
+    seoTitle: 'How the Rockefeller Center Christmas Tree Gets to Midtown',
+    metaDescription:
+      'The 2026 Rockefeller Center Christmas Tree is 76 feet tall and 50 feet wide. How the crew fits it on one trailer, stands it back up, and where the wood goes next.',
+    dek: 'The tree is the same at every handoff. What changes is what holds it up.',
+    uploadDate: '2026-12-04T16:00:12-08:00',
+    duration: 'PT3M35S',
+    durationLabel: '4 min',
+    topic: 'Delivery and logistics',
+    subject: 'Rockefeller Center tree',
+    thumbnail: '/images/videos/rockefeller-center-christmas-tree-move.jpg',
+    thumbnailAlt: 'Video thumbnail: Robert Hu at Rockefeller Plaza watching a bundled spruce hang from a crane above a flatbed trailer, under the words 11 Tons. One Truck. Labeled editorial composite.',
+    sections: [
+      {
+        paragraphs: [
+          'The 2026 Rockefeller Center Christmas Tree is a Norway spruce about 76 feet tall and 50 feet wide, and it weighs about 11 tons. To get it into Manhattan, the crew has to fit it on one truck, lying on its side.',
+        ],
+      },
+      {
+        heading: 'A spruce beside a house',
+        paragraphs: [
+          'The tree grew in West Edmeston, a hamlet in central New York. Carl Camenga built a house there and, in the early 1970s, planted the spruce beside it with his son Wade. The property now belongs to Rebecca Decker, who donated the tree when Rockefeller Center asked for it.',
+        ],
+      },
+      {
+        heading: 'Changing the shape',
+        paragraphs: [
+          'The shape that made the tree worth taking to New York is the shape that makes it hard to move. On November 5, the crew drew the branches in toward the trunk with ropes to make the crown narrower, and a crane lowered the tree onto a 100-foot trailer. The long trailer gives the trunk somewhere to go.',
+          'The same branches have to spread back out once the tree is standing over the rink.',
+        ],
+      },
+      {
+        heading: 'Handing off the weight',
+        paragraphs: [
+          'It is the same tree at every step. What changes is what holds it up. The crane takes the weight while the crew cuts the trunk free. Then the trailer carries it roughly 200 miles to Midtown, with a police escort on the road.',
+        ],
+      },
+      {
+        heading: 'Standing it back up',
+        paragraphs: [
+          'On November 7, a crane at Rockefeller Center took the weight again. The tree spent the journey lying down, and the crew had to bring all 76 feet back to vertical and set it in the plaza. That is the last move most people never see.',
+          'By the time the lights went on on December 2, the truck and the crane were gone. Everything that held the tree up along the way had left the picture.',
+        ],
+      },
+      {
+        heading: 'The first tree, in 1931',
+        paragraphs: [
+          'The first Rockefeller Center tree went up while the complex was still being built. In 1931, construction workers pooled their money for a 20-foot balsam fir, and some of their families made the garlands. This year’s spruce carries more than 50,000 LED lights.',
+        ],
+      },
+      {
+        heading: 'Where the wood goes next',
+        paragraphs: [
+          'After the holidays, Rockefeller Center says the tree will be milled into lumber and donated to Habitat for Humanity, and the receiving affiliate will decide how to use the wood.',
+          'Habitat has documented what that can look like. Wood from the 2012 tree went into a garage wall of a Habitat home in Madison, New Jersey. One of the homeowners, David, told Habitat the wood is still exposed and he can see the stamp every time he gets in his car.',
+          'This year’s tree started beside a home a father built. When the lights come down, its wood goes to Habitat for Humanity, where it may become part of someone else’s home.',
+        ],
+      },
+    ],
+    takeaways: [
+      'The 2026 Rockefeller Center Christmas Tree is a Norway spruce about 76 feet tall, 50 feet wide and 11 tons, from West Edmeston, New York.',
+      'Carl Camenga planted it beside the house he built in the early 1970s, with his son Wade; Rebecca Decker, the current owner, donated it.',
+      'To fit one truck, the crew drew the branches in toward the trunk, and a crane lowered the tree onto a 100-foot trailer for a roughly 200-mile trip.',
+      'On November 7, a crane at Rockefeller Center raised the tree back to vertical in the plaza, ahead of the December 2 lighting.',
+      'After the holidays, the tree will be milled into lumber and donated to Habitat for Humanity; wood from the 2012 tree went into a Habitat home in New Jersey.',
+    ],
+    chapters: [
+      { time: '0:00', label: 'Fifty feet wide, one truck' },
+      { time: '0:25', label: 'A spruce in West Edmeston' },
+      { time: '0:56', label: 'Changing the shape' },
+      { time: '1:20', label: 'Handing off the weight' },
+      { time: '1:54', label: 'Standing it back up' },
+      { time: '2:22', label: 'The first tree, in 1931' },
+      { time: '2:51', label: 'Where the wood goes next' },
+      { time: '3:23', label: 'From one home to another' },
+    ],
+    sources: [
+      {
+        label: 'Meet the 2026 Rockefeller Center Christmas Tree (Rockefeller Center)',
+        date: 'October 26, 2026',
+        href: 'https://www.rockefellercenter.com/magazine/arts-culture/rockefeller-center-christmas-tree/',
+        note: 'Height, width, weight, origin, the November 7 arrival, the December 2 lighting, more than 50,000 lights and the Habitat for Humanity donation.',
+      },
+      {
+        label: 'The man who planted this year’s Rockefeller Center Christmas tree (WBNG)',
+        date: 'October 28, 2026',
+        href: 'https://www.wbng.com/2026/10/28/man-who-planted-this-years-rockefeller-center-christmas-tree/',
+        note: 'Carl Camenga built the house and planted the tree in the early 1970s; his son Wade helped plant it.',
+      },
+      {
+        label: 'Rockefeller Center’s iconic Christmas tree is coming from a tiny Central NY hamlet (Syracuse.com, via Yahoo News)',
+        date: 'October 26, 2026',
+        href: 'https://www.yahoo.com/news/articles/rockefeller-center-iconic-christmas-tree-225501042.html',
+        note: 'Rebecca Decker donated the tree.',
+      },
+      {
+        label: 'Tree From West Edmeston On Its Way to Rockefeller Center (WKTV)',
+        date: 'November 5, 2026',
+        href: 'https://www.wktv.com/news/local/tree-from-west-edmeston-on-its-way-to-rockefeller-center/article_55bad62b-6311-4976-aa57-d21a7b5c1cc6.html',
+        note: 'The November 5 cut and the crane lift onto a 100-foot trailer.',
+      },
+      {
+        label: 'Rockefeller Christmas Tree Begins Its Journey to NYC (CNY News)',
+        date: 'November 5, 2026',
+        href: 'https://cnynews.com/ixp/39/p/rockefeller-tree-journey-2026/',
+        note: 'The police escort and route out of central New York.',
+      },
+      {
+        label: 'Rockefeller Center Christmas tree headed to New York City (Associated Press, via MyNorthwest)',
+        date: 'November 5, 2026',
+        href: 'https://mynorthwest.com/odd/rockefeller-center-christmas-tree-headed-to-new-york-city/4295348',
+        note: 'The roughly 200-mile trip and the 1931 tree with handmade garlands.',
+      },
+      {
+        label: '10 Secrets of the Rockefeller Center Christmas Tree (Untapped New York)',
+        date: 'November 30, 2022',
+        href: 'https://untappedcities.com/2022/11/30/secrets-rockefeller-center-christmas-tree-2/8/',
+        note: 'In 1931, workers pooled their money for a 20-foot balsam fir; some of their families made the garlands.',
+      },
+      {
+        label: 'Rockefeller Center Christmas tree part of Habitat for Humanity home (Habitat for Humanity)',
+        date: 'Checked December 5, 2026',
+        href: 'https://www.habitat.org/stories/rockefeller-center-christmas-tree-part-habitat-humanity-home',
+        note: 'Wood from the 2012 tree in a garage wall in Madison, New Jersey.',
+      },
+    ],
+    sourcesNote:
+      'The tree’s size, the lighting and the Habitat donation are Rockefeller Center’s. The planting account comes from local reporting. Rockefeller Center describes the tree as about 75 years old, while the planting family dates it to the early 1970s, so this page gives no age.',
+    related: [
+      {
+        href: '/videos/ups-worldport-holiday-package-connections',
+        title: 'The Deadline Your Holiday Package Has to Beat',
+        note: 'Another holiday journey that depends on handoffs between vehicles, crews and a deadline.',
+      },
+    ],
+    credits:
+      'Narration uses Robert Hu’s own AI voice. Archive excerpts: NBC New York’s November 5 lift and the Associated Press’s November 7 installation, used with original commentary. Flatbed image: Diane Bondareff, AP Content Services for Tishman Speyer. Original explanatory illustrations are labeled. The thumbnail is an editorial composite.',
+    feature: {
+      eyebrow: 'Featured Video',
+      title: 'How New York Moves a 76-Foot Christmas Tree Into Manhattan',
+      description:
+        'A 76-foot spruce from a yard in central New York, one trailer and two cranes. How the Rockefeller Center tree reaches Midtown, and where its wood goes next.',
+      cta: 'Watch the video',
+    },
+  },
+  {
     slug: 'five-guys-fry-bag',
     youtubeId: 'YZxK32VEuzU',
     youtubeTitle: 'Why Five Guys Ditched the Fry Cup',
@@ -7533,7 +7682,7 @@ export const VIDEOS: VideoEntry[] = [
 ]
 
 /** Slug of the video shown in the homepage Featured Video slot, or null to hide it. */
-export const FEATURED_VIDEO_SLUG: string | null = 'five-guys-fry-bag'
+export const FEATURED_VIDEO_SLUG: string | null = 'rockefeller-center-christmas-tree-move'
 
 export function getVideo(slug: string): VideoEntry | undefined {
   return VIDEOS.find((v) => v.slug === slug)
@@ -7582,6 +7731,7 @@ export type ShortEntry = {
 }
 
 export const SHORTS: ShortEntry[] = [
+  { youtubeId: '3FCG5fYGbDM', title: 'How Rockefeller Center Moves an 11-Ton Christmas Tree', uploadDate: '2026-12-04T14:00:19-08:00', durationLabel: '0:32', thumbnail: '/images/shorts/3FCG5fYGbDM.jpg', related: ['rockefeller-center-christmas-tree-move'] },
   { youtubeId: 'w4uWGJJHl8Q', title: 'Walmart’s Robot Warehouse Has a Cold Problem', uploadDate: '2026-12-03T14:00:17-08:00', durationLabel: '0:51', thumbnail: '/images/shorts/w4uWGJJHl8Q.jpg', related: ['walmart-store-ready-grocery-pallets'] },
   { youtubeId: 'jyVpMdKKeNI', title: 'Why Amazon Sometimes Refunds You Without a Return', uploadDate: '2026-12-02T14:00:25-08:00', durationLabel: '0:48', thumbnail: '/images/shorts/jyVpMdKKeNI.jpg', related: ['amazon-returns-after-refund'] },
   { youtubeId: '4ODxd5cMRy8', title: 'NASA’s Floating Cube Runs on Cabin Air', uploadDate: '2026-12-01T14:00:03-08:00', durationLabel: '0:28', thumbnail: '/images/shorts/4ODxd5cMRy8.jpg' },

@@ -6,6 +6,39 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.26 - Videos: Rockefeller Center Christmas tree (2026-12-05)
+
+**What changed.** In `src/lib/videos.ts`:
+- `/videos/rockefeller-center-christmas-tree-move` ("How New York Moves a
+  76-Foot Christmas Tree Into Manhattan", 3:35, Delivery and logistics).
+  Search title "How the Rockefeller Center Christmas Tree Gets to Midtown".
+  Now the homepage featured video (`FEATURED_VIDEO_SLUG`, was the Five Guys
+  page). The YouTube description has no chapters, so chapters come from the
+  transcript timestamps. Related: the UPS Worldport companion page, the first
+  video page used in a "Related research" list (no current-standard article
+  fits).
+- One Short added to the top of the row: "How Rockefeller Center Moves an
+  11-Ton Christmas Tree", linked to the new page.
+- Two thumbnails under `public/images/videos/` and `public/images/shorts/`.
+
+**Why.** Two new uploads on the channel (December 4). The channel trailer
+stays off. Checks: size, origin, lighting and the Habitat donation from
+Rockefeller Center (October 26); planting by Carl and Wade Camenga in the
+early 1970s (WBNG); Rebecca Decker as donor (Syracuse.com); the 100-foot
+trailer (WKTV); the police escort (CNY News); the 200-mile trip (AP); the 1931
+workers' 20-foot balsam fir (Untapped New York); the 2012 tree's wood in a
+Madison, New Jersey Habitat home (Habitat for Humanity). Rockefeller Center
+says the tree is about 75 years old while the family dates the planting to
+the early 1970s, so the page gives no age. Three narration details with no
+written source were left off the page: the planting family calling the owner,
+the undersheriff's "handoff" description of the escort, and neighbors
+watching on November 5.
+
+**Follow-up.** If a written source turns up for those three details, they can
+be added with attribution.
+
+---
+
 ## Release 2.25 - ChatGPT Wallet article (2026-12-04)
 
 **What changed.** New authority article,
