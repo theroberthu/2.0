@@ -32,7 +32,9 @@ changed.
 video enhancement) and `/blog/chatgpt-wallet-agent-checkout-merchant` (page
 and breadcrumbs) already "URL is on Google", so no indexing request was made.
 
-**Commits.** (this release)
+**Commits.** 4d1b236. Live check on a 375 px phone viewport: the list is a
+flex row with x mandatory snap, all 56 cards and 56 play buttons render, and
+the page itself does not scroll sideways.
 
 ---
 
