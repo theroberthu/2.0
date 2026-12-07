@@ -115,7 +115,7 @@ export default function VideosIndexPage() {
           className="absolute inset-0 opacity-[0.03]"
           style={{ backgroundImage: 'radial-gradient(circle at 1px 1px, #2d7d9a 1px, transparent 0)', backgroundSize: '32px 32px' }}
         />
-        <div className="relative max-w-6xl mx-auto px-5 sm:px-8 lg:grid lg:grid-cols-[minmax(0,1fr)_400px] lg:gap-12 lg:items-end">
+        <div className="relative max-w-6xl mx-auto px-5 sm:px-8 lg:grid lg:grid-cols-[minmax(0,1fr)_400px] lg:gap-12 lg:items-start">
           <div>
             <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-brand-gold mb-3 block">Videos</span>
             <h1 className="text-2xl md:text-[2.5rem] font-bold text-white leading-tight tracking-tight mb-4">

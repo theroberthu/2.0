@@ -6,6 +6,29 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.27 - /videos hero alignment fix (2026-12-07)
+
+**What changed.** In `src/app/videos/page.tsx`, the desktop hero grid now
+top-aligns its two columns (`lg:items-start`, was `lg:items-end`).
+
+**Why.** The intro column was bottom-aligned with the "In short" card. That
+card lists every documentary subject by topic and has grown with each release
+(56 documentaries as of Release 2.26), so it now stands far taller than the
+intro and left a large empty block above the "Videos" eyebrow and H1. Robert
+flagged it from a screenshot. Top alignment puts the heading at the top of the
+first screen at any card height.
+
+**Impact.** Layout only. No copy, metadata or structured data changed. Below
+the lg breakpoint the hero was already stacked and is unchanged. Trade-off:
+some empty space under the intro while the card finishes on desktop.
+
+**Commits.** (this release)
+
+**Follow-ups.** If the card keeps growing, consider moving it full width under
+the intro with the topics in two columns.
+
+---
+
 ## Release 2.26 - Videos: Rockefeller Center Christmas tree (2026-12-05)
 
 **What changed.** In `src/lib/videos.ts`:
