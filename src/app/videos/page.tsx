@@ -152,9 +152,13 @@ export default function VideosIndexPage() {
 
       <section className="pb-14 md:pb-16 bg-brand-dark" aria-label="Documentaries">
         <div className="max-w-6xl mx-auto px-5 sm:px-8">
-          <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 lg:gap-6">
+          {/* Phones: one row of cards that swipes sideways, with the next card peeking in. sm and up: the grid. */}
+          <p className="sm:hidden text-[13px] font-mono text-gray-500 mb-3">
+            Swipe to browse all {VIDEOS.length} documentaries
+          </p>
+          <ul className="flex gap-4 overflow-x-auto snap-x snap-mandatory scroll-px-5 -mx-5 px-5 pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:mx-0 sm:px-0 sm:pb-0 sm:scroll-px-0 sm:grid sm:grid-cols-2 lg:grid-cols-3 sm:gap-5 lg:gap-6 sm:overflow-visible">
             {VIDEOS.map((v) => (
-              <li key={v.slug}>
+              <li key={v.slug} className="snap-start shrink-0 w-[85%] sm:w-auto">
                 <Link
                   href={`/videos/${v.slug}`}
                   className="group block h-full bg-white/[0.05] border border-white/[0.08] rounded-xl overflow-hidden hover:border-brand-accent/40 transition-colors duration-200"
@@ -165,8 +169,15 @@ export default function VideosIndexPage() {
                       alt={v.thumbnailAlt}
                       fill
                       className="object-cover"
-                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 380px"
+                      sizes="(max-width: 640px) 85vw, (max-width: 1024px) 50vw, 380px"
                     />
+                    <span className="absolute inset-0 flex items-center justify-center" aria-hidden="true">
+                      <span className="w-12 h-12 rounded-full bg-brand-gold/90 group-hover:bg-brand-gold flex items-center justify-center shadow-lg transition-transform duration-200 group-hover:scale-110">
+                        <svg className="w-5 h-5 text-white translate-x-0.5" viewBox="0 0 24 24" fill="currentColor">
+                          <path d="M8 5v14l11-7z" />
+                        </svg>
+                      </span>
+                    </span>
                     <span className="absolute bottom-2.5 right-2.5 bg-black/80 text-white text-[11px] font-mono px-1.5 py-0.5 rounded">
                       {v.durationLabel}
                     </span>

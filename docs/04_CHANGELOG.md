@@ -6,6 +6,36 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.28 - /videos mobile swipe row and play buttons (2026-12-07)
+
+**What changed.** In `src/app/videos/page.tsx`:
+- Below the sm breakpoint (640 px), the documentary cards are one horizontal
+  row with scroll snap (`snap-x snap-mandatory`, cards at 85% width so the
+  next card peeks in, scrollbar hidden). A "Swipe to browse all N
+  documentaries" line sits above the row on phones only. From sm up the grid
+  (2 columns, 3 at lg) is unchanged. Same CSS-only pattern as `ShortsRow`, one
+  list in the HTML, no client JavaScript.
+- Every card thumbnail has a centered gold play button, matching the
+  homepage `FeaturedVideo` card, so the cards read as videos.
+- Card image `sizes` on phones changed from 100vw to 85vw.
+
+**Why.** Robert asked for swipeable video cards on mobile with a visible play
+cue. With 56 documentaries stacked one per row, the Shorts section sat behind
+a very long scroll on phones.
+
+**Impact.** Tapping a card still opens its companion page, where the video
+plays; no inline playback on the index. No copy, metadata or structured data
+changed.
+
+**Search Console (same day).** URL Inspection showed both
+`/videos/rockefeller-center-christmas-tree-move` (page, video, breadcrumbs and
+video enhancement) and `/blog/chatgpt-wallet-agent-checkout-merchant` (page
+and breadcrumbs) already "URL is on Google", so no indexing request was made.
+
+**Commits.** (this release)
+
+---
+
 ## Release 2.27 - /videos hero layout fix (2026-12-07)
 
 **What changed.** In `src/app/videos/page.tsx`, the desktop hero grid now
