@@ -115,7 +115,7 @@ export default function VideosIndexPage() {
           className="absolute inset-0 opacity-[0.03]"
           style={{ backgroundImage: 'radial-gradient(circle at 1px 1px, #2d7d9a 1px, transparent 0)', backgroundSize: '32px 32px' }}
         />
-        <div className="relative max-w-6xl mx-auto px-5 sm:px-8 lg:grid lg:grid-cols-[minmax(0,1fr)_400px] lg:gap-12 lg:items-start">
+        <div className="relative max-w-6xl mx-auto px-5 sm:px-8">
           <div>
             <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-brand-gold mb-3 block">Videos</span>
             <h1 className="text-2xl md:text-[2.5rem] font-bold text-white leading-tight tracking-tight mb-4">
@@ -130,16 +130,16 @@ export default function VideosIndexPage() {
 
           {/* In short: derived from the video data so it never goes stale */}
           {LATEST && (
-            <div className="mt-8 lg:mt-0 max-w-3xl bg-white/[0.04] border border-white/[0.08] rounded-xl p-5 md:p-6">
+            <div className="mt-8 md:mt-10 bg-white/[0.04] border border-white/[0.08] rounded-xl p-5 md:p-6">
               <p className="text-[11px] font-mono font-semibold uppercase tracking-[0.2em] text-brand-gold mb-3">In short</p>
-              <p className="text-[15px] text-gray-300 leading-relaxed mb-3">
+              <p className="text-[15px] text-gray-300 leading-relaxed mb-4 max-w-3xl">
                 {VIDEOS.length} documentaries by Robert Hu, the most recent published on{' '}
                 <time dateTime={LATEST.uploadDate}>{formatDate(LATEST.uploadDate)}</time>, plus {SHORTS.length} one-minute
                 Shorts. Topics covered:
               </p>
-              <ul className="space-y-1.5">
+              <ul className="md:columns-2 md:gap-x-10">
                 {topics.map(({ topic, videos }) => (
-                  <li key={topic} className="text-[14px] text-gray-400 leading-relaxed">
+                  <li key={topic} className="text-[14px] text-gray-400 leading-relaxed mb-2 break-inside-avoid">
                     <span className="font-semibold text-gray-200">{topic}:</span>{' '}
                     {listOf(videos.map((v) => v.subject))}
                   </li>

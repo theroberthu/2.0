@@ -6,7 +6,7 @@ thematic, not strict semver.
 
 ---
 
-## Release 2.27 - /videos hero alignment fix (2026-12-07)
+## Release 2.27 - /videos hero layout fix (2026-12-07)
 
 **What changed.** In `src/app/videos/page.tsx`, the desktop hero grid now
 top-aligns its two columns (`lg:items-start`, was `lg:items-end`).
@@ -22,10 +22,16 @@ first screen at any card height.
 the lg breakpoint the hero was already stacked and is unchanged. Trade-off:
 some empty space under the intro while the card finishes on desktop.
 
-**Commits.** (this release)
+**Commits.** 89187f1.
 
-**Follow-ups.** If the card keeps growing, consider moving it full width under
-the intro with the topics in two columns.
+**Follow-up, same day (Release 2.27b).** Top alignment moved the empty space
+below the intro instead of removing it, which Robert also flagged. The hero is
+now a single column: the "In short" card sits full width under the intro, and
+its topic list flows into two columns on md and up (`md:columns-2`, entries
+kept whole with `break-inside-avoid`). At 1280 px the heading, intro and the
+whole card fit on the first screen with no empty block, and the card no longer
+competes with the intro for height as videos are added. Mobile is unchanged
+(stacked). No copy, metadata or structured data changed.
 
 ---
 
