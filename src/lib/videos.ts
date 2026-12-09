@@ -74,6 +74,124 @@ export function youtubeThumbnailUrl(id: string): string {
 
 export const VIDEOS: VideoEntry[] = [
   {
+    slug: 'candy-cane-hook-machine',
+    youtubeId: 'wXSbxpbyrNI',
+    youtubeTitle: 'How a Candy Cane Gets Its Hook',
+    h1: 'How a Candy Cane Gets Its Hook',
+    seoTitle: 'How Candy Canes Get Their Hook, by Hand and by Machine',
+    metaDescription:
+      'A candy cane gets one chance to bend before it hardens. How candy makers shape the hook by hand, and how a 1957 patent made it repeatable on a moving line.',
+    dek: 'The candy gets one chance to bend. A 1957 machine made that chance repeatable.',
+    uploadDate: '2026-12-08T16:00:21-08:00',
+    duration: 'PT2M10S',
+    durationLabel: '3 min',
+    topic: 'Manufacturing',
+    subject: 'Candy cane hook',
+    thumbnail: '/images/videos/candy-cane-hook-machine.jpg',
+    thumbnailAlt: 'Video thumbnail: Robert Hu looks at a red and white candy cane hanging on a lit Christmas tree, under the words Bend or Break? Labeled editorial composite.',
+    sections: [
+      {
+        paragraphs: [
+          'A candy cane bends only while it is still warm. Let it cool and it snaps. The hook on every cane is the result of a race against the clock, and there are two ways to win it: by hand, or by a machine that bends the candy without stopping it.',
+        ],
+      },
+      {
+        heading: 'The stripe comes first',
+        paragraphs: [
+          'In the Hammond’s Candies factory footage, the red stripe starts as a strip of candy laid against a much larger piece of white candy. The piece is pulled and rolled into a long rope, and the red stretches along with the white. The stripe exists before there is a cane.',
+          'The rope is cut into lengths. For a moment, what is on the tray is a set of straight peppermint sticks.',
+        ],
+      },
+      {
+        heading: 'Bending just the end',
+        paragraphs: [
+          'Now the candy maker has to do two things at once: keep most of each stick straight while turning only the end. Bend a finished cane and you get two smaller pieces, neither of which will hang on a tree.',
+          'Hammond’s, a Denver candy maker founded in 1920, still sells candy canes it describes as handmade.',
+        ],
+      },
+      {
+        heading: 'A machine that bends on the move',
+        paragraphs: [
+          'Making the same bend over and over on a moving line is a different problem. On May 13, 1957, Gregory H. Keller of North Little Rock, Arkansas, filed a patent for a candy cane forming machine. It was granted in 1960 as U.S. patent 2,956,520.',
+          'The patent describes semi-plastic candy sticks carried through the machine one after another. Grippers hold the part of each stick that has to stay straight, and the end projects past them. At the bending station, rollers roll that end around a die shaped to the inside curve of the crook while the stick keeps moving.',
+        ],
+      },
+      {
+        heading: 'Why the roller matters',
+        paragraphs: [
+          'The roller does not press down on the middle of the stick. It works around the end, a little farther along the curve as the candy passes, while the grippers stop the rest from turning with it. The point is not that a machine pushes harder than a hand. It repeats the same bend while the candy is still soft enough to take it.',
+        ],
+      },
+      {
+        heading: 'One turn',
+        paragraphs: [
+          'The candy gets one turn before it hardens. A candy maker makes it by hand. Keller’s roller makes it on the move. The machine did not change the shape of the hook. It made that one chance repeatable.',
+        ],
+      },
+    ],
+    takeaways: [
+      'A candy cane can be bent only while it is still warm; once it cools, it breaks instead.',
+      'The red stripe is laid onto the white candy before the rope is pulled and rolled, so the stripe exists before the cane does.',
+      'Hammond’s, founded in Denver in 1920, still sells candy canes it describes as handmade.',
+      'Gregory H. Keller filed a patent for a candy cane forming machine on May 13, 1957; it was granted in 1960 as U.S. patent 2,956,520.',
+      'In the patent, grippers hold each semi-plastic stick straight while rollers bend the projecting end around a curved die as the stick keeps moving.',
+    ],
+    chapters: [
+      { time: '0:00', label: 'A race against the clock' },
+      { time: '0:09', label: 'The stripe comes first' },
+      { time: '0:31', label: 'Cutting the sticks' },
+      { time: '0:39', label: 'Bending just the end' },
+      { time: '0:54', label: 'Hammond’s, by hand' },
+      { time: '1:02', label: 'Keller’s 1957 patent' },
+      { time: '1:19', label: 'The roller and the curved form' },
+      { time: '1:44', label: 'Repeating the bend' },
+      { time: '1:59', label: 'One chance, made repeatable' },
+    ],
+    sources: [
+      {
+        label: 'U.S. Patent 2,956,520: Candy cane forming machine (Google Patents)',
+        date: 'Filed May 13, 1957; granted October 18, 1960',
+        href: 'https://patents.google.com/patent/US2956520A/en',
+        note: 'Gregory H. Keller as inventor, the filing and grant dates, and how grippers and rollers bend semi-plastic sticks into crooks as they move.',
+      },
+      {
+        label: 'Our Story: Hammond’s Candies history',
+        date: 'Checked December 9, 2026',
+        href: 'https://hammondscandies.com/pages/our-story',
+        note: 'Carl T. Hammond Sr.’s Denver candy apprenticeships and the company’s opening in 1920.',
+      },
+      {
+        label: 'Peppermint Candy Canes (Hammond’s Candies)',
+        date: 'Checked December 9, 2026',
+        href: 'https://hammondscandies.com/products/peppermint-candy-cane',
+        note: 'Hammond’s describes its candy canes as handmade.',
+      },
+    ],
+    sourcesNote:
+      'The machine sequence in the video is a reconstruction drawn from the patent, not footage of a working machine. The stripe, rope and cutting steps come from the credited Hammond’s factory footage and show one maker’s process.',
+    related: [
+      {
+        href: '/videos/soda-can-stay-on-tab',
+        title: 'Why Soda Can Tabs Stay On',
+        note: 'Another small shape on an everyday product, and the patents behind making it work at scale.',
+      },
+      {
+        href: '/videos/hersheys-kiss-paper-plume',
+        title: 'Why Every Hershey’s Kiss Has That Little Paper Flag',
+        note: 'A candy detail that also came from a machine, in this case a 1921 wrapping machine.',
+      },
+    ],
+    credits:
+      'Factory footage: Hammond’s Candies and Mondragon Films. Finished candy cane footage: Nicolas Schebitz, Pexels. Machine reconstruction based on U.S. patent 2,956,520. Original sound design. The thumbnail is an editorial composite. Narration uses Robert Hu’s authorized AI voice.',
+    feature: {
+      eyebrow: 'Featured Video',
+      title: 'How a Candy Cane Gets Its Hook',
+      description:
+        'A candy cane gets one chance to bend before it hardens. How candy makers shape the hook by hand, and how a 1957 machine made the same turn repeatable without stopping the line.',
+      cta: 'Watch the video',
+    },
+  },
+  {
     slug: 'dutch-bros-escape-lane',
     youtubeId: 'fCSj3HjatM8',
     youtubeTitle: 'Why Dutch Bros Built an Escape Lane for Coffee',
@@ -8076,7 +8194,7 @@ export const VIDEOS: VideoEntry[] = [
 ]
 
 /** Slug of the video shown in the homepage Featured Video slot, or null to hide it. */
-export const FEATURED_VIDEO_SLUG: string | null = 'dutch-bros-escape-lane'
+export const FEATURED_VIDEO_SLUG: string | null = 'candy-cane-hook-machine'
 
 export function getVideo(slug: string): VideoEntry | undefined {
   return VIDEOS.find((v) => v.slug === slug)
@@ -8125,6 +8243,7 @@ export type ShortEntry = {
 }
 
 export const SHORTS: ShortEntry[] = [
+  { youtubeId: 'BwTUJlcrJmw', title: 'Why Target Moved Shipping Out of 18 Chicago Stores', uploadDate: '2026-12-08T14:00:38-08:00', durationLabel: '0:43', thumbnail: '/images/shorts/BwTUJlcrJmw.jpg', related: ['target-sortation-center-extra-stop'] },
   { youtubeId: 'HcBfUvrWmIo', title: 'Dutch Bros Has an Escape Lane for Coffee', uploadDate: '2026-12-07T14:00:24-08:00', durationLabel: '0:34', thumbnail: '/images/shorts/HcBfUvrWmIo.jpg', related: ['dutch-bros-escape-lane'] },
   { youtubeId: '7eRxnU0BVvM', title: 'Would You Trust a Used Samsung? Its 147-Check Promise', uploadDate: '2026-12-06T14:00:03-08:00', durationLabel: '0:52', thumbnail: '/images/shorts/7eRxnU0BVvM.jpg', related: ['samsung-certified-re-newed-phones'] },
   { youtubeId: '_s4TjQxeM0I', title: 'Why Hershey’s Kisses Have That Tiny Paper Flag', uploadDate: '2026-12-05T14:00:26-08:00', durationLabel: '0:34', thumbnail: '/images/shorts/_s4TjQxeM0I.jpg', related: ['hersheys-kiss-paper-plume'] },

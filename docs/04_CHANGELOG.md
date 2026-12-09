@@ -6,6 +6,32 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.31 - Videos: candy cane hook (2026-12-09)
+
+**What changed.** In `src/lib/videos.ts`:
+- `/videos/candy-cane-hook-machine` ("How a Candy Cane Gets Its Hook", 2:10,
+  Manufacturing). Search title "How Candy Canes Get Their Hook, by Hand and by
+  Machine". The YouTube description has no chapters, so the nine chapters come
+  from the transcript timestamps. Now the homepage featured video
+  (`FEATURED_VIDEO_SLUG`, was the Dutch Bros page). Related: the soda can tab
+  and Hershey's Kiss plume pages.
+- One Short added to the top of the row: "Why Target Moved Shipping Out of 18
+  Chicago Stores", linked to the Target sortation page (the Short's "Full
+  story" link points to that video).
+- Two thumbnails under `public/images/videos/` and `public/images/shorts/`.
+
+**Why.** Two new uploads on the channel (December 8). Checks: U.S. patent
+2,956,520 (Gregory H. Keller, North Little Rock, Arkansas; filed May 13, 1957;
+granted October 18, 1960) for the inventor, dates and the gripper and roller
+mechanism on semi-plastic sticks; Hammond's Candies history page for the 1920
+opening after Denver apprenticeships; Hammond's product page, which describes
+its canes as handmade (the narration says hand-shaped, so the page uses
+Hammond's word). The machine sequence is labeled a reconstruction from the
+patent. The patent's half assignment to Robert E. McCormack is not mentioned in
+the video and was left off the page.
+
+---
+
 ## Release 2.30 - AI product listings approval throughput article (2026-12-09)
 
 **What changed.** New operator article,
