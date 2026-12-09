@@ -6,6 +6,51 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.29 - Videos: Dutch Bros escape lanes, soda can stay-on tabs and Hershey's Kiss plumes (2026-12-09)
+
+**What changed.** In `src/lib/videos.ts`:
+- `/videos/dutch-bros-escape-lane` ("Why Dutch Bros Built an Escape Lane for
+  Coffee", 3:53, Retail strategy). Search title "Dutch Bros Escape Lanes: How
+  the Drive-Thru Layout Works". Nine chapters. Now the homepage featured
+  video (`FEATURED_VIDEO_SLUG`, was the Rockefeller Center page). Related: the
+  Chipotle Chipotlane and Starbucks Smart Queue pages.
+- `/videos/soda-can-stay-on-tab` ("Why Soda Can Tabs Stay On", 3:23,
+  Manufacturing). Search title "Why Soda Can Tabs Stay On: How the Stay-On Tab
+  Works". Ten chapters. Related: the TOMRA and Five Guys pages.
+- `/videos/hersheys-kiss-paper-plume` ("Why Every Hershey's Kiss Has That
+  Little Paper Flag", 1:56, Retail strategy). Search title "Why Hershey's
+  Kisses Have a Paper Plume". Eight chapters. Related: the Hershey cocoa
+  prices and Five Guys pages.
+- Three Shorts added to the top of the row: Dutch Bros (linked to the new
+  page), Samsung's 147-check promise (linked to the existing Samsung
+  Certified Re-Newed page) and Hershey's Kisses (linked to the new page).
+- Six thumbnails under `public/images/videos/` and `public/images/shorts/`.
+
+**Why.** Six new uploads on the channel (December 5 to 7). Checks:
+- Dutch Bros: store counts, layout, runners, escape lanes and order ahead from
+  the 2025 10-K, the 2021 IPO prospectus and the Q3 2026 10-Q; the 7 Brew deal
+  from Daily Coffee News, the August 31 Dutch Bros release and Reed Smith on
+  the September 29 court-approved sale. The page uses the court-approved
+  $123 million for 63 leases; some reports gave about $143 million for 73
+  sites, noted in the sources note. Three narration details with no written
+  source were left off the page beyond the unsourced first franchise in 2000: the brothers
+  leaving the dairy business, and the cart by the railroad tracks.
+- Soda can tabs: Reynolds Metals v. Continental Group, 525 F. Supp. 950
+  (1981), read through the Caselaw Access Project, plus US 3,967,752 and
+  US 3,349,949. The ring-pull patent lists Omar L. Brown and Don B. Peters,
+  not Ermal Fraze, so the page credits Fraze only with the rivet system the
+  court attributes to him.
+- Hershey's Kisses: the Hershey Community Archives encyclopedia and
+  HersheyArchives@30, plus the Hersheyland Kisses page, the only source for
+  the 1994 plume change.
+
+**Follow-up.** The Samsung Short's YouTube description still carries stale
+"Scheduled November 9" text (a YouTube Studio fix, not a site change). If
+written sources turn up for the left-off Dutch Bros details, they can be added
+with attribution.
+
+---
+
 ## Release 2.28 - /videos mobile swipe row and play buttons (2026-12-07)
 
 **What changed.** In `src/app/videos/page.tsx`:

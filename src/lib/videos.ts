@@ -74,6 +74,400 @@ export function youtubeThumbnailUrl(id: string): string {
 
 export const VIDEOS: VideoEntry[] = [
   {
+    slug: 'dutch-bros-escape-lane',
+    youtubeId: 'fCSj3HjatM8',
+    youtubeTitle: 'Why Dutch Bros Built an Escape Lane for Coffee',
+    h1: 'Why Dutch Bros Built an Escape Lane for Coffee',
+    seoTitle: 'Dutch Bros Escape Lanes: How the Drive-Thru Layout Works',
+    metaDescription:
+      'A Dutch Bros runner can hand over your drink before the window, and an escape lane lets you leave early. Why that layout mattered in the Salad and Go bidding.',
+    dek: 'Your drink can be ready before the car ahead of you. The layout decides whether you can leave.',
+    uploadDate: '2026-12-07T16:00:37-08:00',
+    duration: 'PT3M53S',
+    durationLabel: '4 min',
+    topic: 'Retail strategy',
+    subject: 'Dutch Bros escape lanes',
+    thumbnail: '/images/videos/dutch-bros-escape-lane.jpg',
+    thumbnailAlt: 'Video thumbnail: Robert Hu beside a tabletop model of a Dutch Bros drive-thru, with a yellow arrow showing a car leaving the line through a side lane, under the words Escape Lane? Illustrated layout.',
+    sections: [
+      {
+        paragraphs: [
+          'At some Dutch Bros drive-thrus, a worker can bring your drink to the car while you are still in line, and a separate lane lets you drive out before you reach the window. Once you see why that lane matters, it makes more sense that two coffee chains bid against each other for a set of empty salad drive-thrus.',
+        ],
+      },
+      {
+        heading: 'From a pushcart in Grants Pass',
+        paragraphs: [
+          'Dutch Bros started in 1992, when brothers Dane and Travis Boersma set up a double-head espresso machine on a pushcart in Grants Pass, Oregon. By the end of 2015 it had 254 shops in seven states. By June 30, 2021, the year it went public, it had 471 shops in 11 states.',
+          'Each new shop had to deliver the same quick, personal exchange to people sitting in cars. A car takes up far more room than a person standing at a counter.',
+        ],
+      },
+      {
+        heading: 'A small building on a big lot',
+        paragraphs: [
+          'Dutch Bros says its current shop is about 800 to 1,000 square feet, and that it typically looks for lots of at least 25,000 square feet to handle the car volume. Most of its shops have no lobby. About 85% of its business goes through the drive-thru, and the rest through walk-up windows.',
+          'If most customers arrive by car, the driveway is part of the shop. It is where customers wait while their drinks are made.',
+        ],
+      },
+      {
+        heading: 'One order through the driveway',
+        paragraphs: [
+          'When a shop is busy, a runner walks out to the line and takes your order on a tablet. The order reaches the drink bar while you are still several cars back, so someone can start making it right away.',
+          'At many shops, the runner can also bring the drink out, and an escape lane lets you leave the line before you reach the window. Your drink might be ready before the order ahead of yours. The lane gives your car somewhere to go. Without it, the finished drink waits in traffic with you.',
+        ],
+      },
+      {
+        heading: 'Ordering ahead',
+        paragraphs: [
+          'In 2024, Dutch Bros added ordering ahead in its app. The phone gets your order into the system earlier, but someone still has to make the drink, and a drive-thru pickup still needs a way in and out.',
+          'Dutch Bros says many of its shops have more than one drink bar, along with escape lanes and pickup windows, and that it can slow the flow of advance orders into production at busy times.',
+        ],
+      },
+      {
+        heading: 'Growth means real estate',
+        paragraphs: [
+          'On September 30, 2026, Dutch Bros had 1,273 shops in 27 states. It opened 48 that quarter, 42 of them company-operated, and 960 of its shops were company-operated, more than three quarters of the total. For most of its expansion, Dutch Bros itself has to find the land, build or adapt a site, and staff it.',
+        ],
+      },
+      {
+        heading: 'The empty salad shops',
+        paragraphs: [
+          'Salad and Go, an Arizona-founded drive-thru salad chain, filed for Chapter 11 on August 4, 2026. Under an agreement dated the same day, Dutch Bros agreed to buy the leases and site assets of up to 65 of its locations: 51 in Arizona and Nevada, plus 14 leases in Texas and Oklahoma. Salad and Go’s lawyers put the original deal at $105 million.',
+          'The attraction was what those sites already had. An existing drive-thru already has curb cuts, a lane around the building and a pickup window. Each site still has to be judged on how much traffic it can handle, what needs remodeling and whether the numbers work.',
+          'Then 7 Brew, another drive-thru coffee chain, entered the bidding. On August 31, Dutch Bros said it would not raise its offer. On September 29, the bankruptcy court approved a $123 million sale of the leases at 63 former Salad and Go sites to 7 Brew. Dutch Bros says its $10 million escrow deposit was refunded in full.',
+        ],
+      },
+      {
+        heading: 'Back to the first car',
+        paragraphs: [
+          'The runner handed over the coffee while the driver was still in line, and the driver could leave only because someone had drawn an extra lane into the plan. Next time you pass a coffee drive-thru, look at where the sidewalk ends and the drive-thru lane begins. That was what two coffee chains were bidding for.',
+        ],
+      },
+    ],
+    takeaways: [
+      'At many Dutch Bros shops, a runner takes orders on a tablet in the line, and an escape lane lets a customer leave after the runner delivers the drink, before reaching the window.',
+      'Dutch Bros says its current shops are about 800 to 1,000 square feet on lots of at least 25,000 square feet, and about 85% of its business goes through the drive-thru.',
+      'Dutch Bros grew from 254 shops at the end of 2015 to 1,273 on September 30, 2026, and 960 of those were company-operated.',
+      'In August 2026, Dutch Bros agreed to buy up to 65 former Salad and Go drive-thru sites; Salad and Go’s counsel put the original deal at $105 million.',
+      'Dutch Bros declined to raise its offer, and the bankruptcy court approved a $123 million sale of 63 site leases to 7 Brew.',
+    ],
+    chapters: [
+      { time: '0:00', label: 'An escape lane for coffee' },
+      { time: '0:19', label: 'From a pushcart in Grants Pass' },
+      { time: '0:52', label: 'A small building on a big lot' },
+      { time: '1:24', label: 'One order through the driveway' },
+      { time: '1:54', label: 'Ordering ahead' },
+      { time: '2:22', label: 'Growth means real estate' },
+      { time: '2:44', label: 'The empty salad shops' },
+      { time: '3:12', label: '7 Brew wins the sites' },
+      { time: '3:31', label: 'Back to the first car' },
+    ],
+    sources: [
+      {
+        label: 'Dutch Bros Inc. Form 10-K, fiscal year ended December 31, 2025 (SEC)',
+        date: 'Fiscal year 2025',
+        href: 'https://www.sec.gov/Archives/edgar/data/1866581/000186658126000006/bros-20251231.htm',
+        note: 'The 1992 founding, shop sizes and lot sizes, the 85% drive-thru share, runners, escape lanes, the 2024 order-ahead launch and production throttling.',
+      },
+      {
+        label: 'Dutch Bros Inc. initial public offering prospectus (SEC)',
+        date: 'September 14, 2021',
+        href: 'https://www.sec.gov/Archives/edgar/data/1866581/000162828021018784/dutchbros424b4.htm',
+        note: '254 shops at the end of 2015 and 471 shops as of June 30, 2021.',
+      },
+      {
+        label: 'Dutch Bros Inc. Form 10-Q for the quarter ended September 30, 2026 (SEC)',
+        date: 'Quarter ended September 30, 2026',
+        href: 'https://www.sec.gov/Archives/edgar/data/1866581/000186658126000180/bros-20260930.htm',
+        note: '1,273 shops, 960 company-operated, 48 openings in the quarter and the refunded Salad and Go escrow deposit.',
+      },
+      {
+        label: 'Dutch Bros Pursues Dozens of Recently Closed Salad and Go Sites (Daily Coffee News)',
+        date: 'August 6, 2026',
+        href: 'https://dailycoffeenews.com/2026/08/06/dutch-bros-pursues-dozens-of-recently-closed-salad-and-go-sites/',
+        note: 'The August 4 asset purchase agreement: 51 locations in Arizona and Nevada plus 14 leases in Texas and Oklahoma.',
+      },
+      {
+        label: 'Dutch Bros Chooses Not to Increase Offer for Salad and Go Sites (Dutch Bros, via Business Wire)',
+        date: 'August 31, 2026',
+        href: 'https://www.financialcontent.com/article/bizwire-2026-8-31-dutch-bros-chooses-not-to-increase-offer-for-salad-and-go-sites',
+      },
+      {
+        label: 'Reed Smith guides Salad and Go through Chapter 11 sale generating $123 million (Reed Smith)',
+        date: 'September 29, 2026',
+        href: 'https://www.reedsmith.com/news/reed-smith-guides-salad-and-go-through-chapter-11-sale-generating-123-million/',
+        note: 'The $105 million original agreement with Dutch Bros and the court-approved $123 million sale of 63 leases to 7 Brew.',
+      },
+    ],
+    sourcesNote:
+      'Shop counts, shop layouts and order ahead come from Dutch Bros’ own SEC filings. The deal prices come from Salad and Go’s counsel. Some reports put 7 Brew’s auction bid at about $143 million for 73 sites; this page uses the court-approved sale of 63 leases. The lane in the video is an editorial illustration, not a plan of any one shop.',
+    related: [
+      {
+        href: '/videos/chipotle-chipotlane-pickup-lane',
+        title: 'Why Chipotle Built a Drive-Thru That Won’t Take Your Order',
+        note: 'Another chain that redesigned the lane around how orders reach the window.',
+      },
+      {
+        href: '/videos/starbucks-smart-queue-staffing-investment',
+        title: 'Why Starbucks’ $500,000,000 Bet Starts Behind the Counter',
+        note: 'The same throughput problem at a coffee chain, solved behind the counter instead of in the driveway.',
+      },
+    ],
+    credits:
+      'The lane animation and thumbnail are editorial illustrations. Coffee preparation footage is illustrative: cottonbro studio and Mizuno K, Pexels. Dutch Bros exterior photograph: “Dutch Bros Coffee (54860187923).jpg” by ajay_suresh, cropped and used as thumbnail reference, CC BY 4.0. Opening pour: “Liquid Pouring With Ice” by ericlichtenberg, CC0. Music: “Amberlight” by Scott Buckley, CC BY 4.0. Narration uses Robert Hu’s authorized AI voice.',
+    feature: {
+      eyebrow: 'Featured Video',
+      title: 'Why Dutch Bros Built an Escape Lane for Coffee',
+      description:
+        'A runner brings your drink before the window, and a side lane lets you leave early. Why that layout is worth paying for, and why two coffee chains bid on empty salad drive-thrus.',
+      cta: 'Watch the video',
+    },
+  },
+  {
+    slug: 'soda-can-stay-on-tab',
+    youtubeId: 'czxJSAxo9HU',
+    youtubeTitle: 'Why Soda Can Tabs Stay On',
+    h1: 'Why Soda Can Tabs Stay On',
+    seoTitle: 'Why Soda Can Tabs Stay On: How the Stay-On Tab Works',
+    metaDescription:
+      'Ring pulls used to come off the can. How Daniel Cudzik’s stay-on tab at Reynolds lets the pressure out first, then opens one large hole with the same lift.',
+    dek: 'One lift does two jobs. The hiss lets the pressure out, and the same motion opens the can.',
+    uploadDate: '2026-12-06T16:00:35-08:00',
+    duration: 'PT3M23S',
+    durationLabel: '4 min',
+    topic: 'Manufacturing',
+    subject: 'Soda can stay-on tab',
+    thumbnail: '/images/videos/soda-can-stay-on-tab.jpg',
+    thumbnailAlt: 'Video thumbnail: Robert Hu holds up a detached ring pull beside an opened can with a stay-on tab, under the words It Used to Come Off.',
+    sections: [
+      {
+        paragraphs: [
+          'The ring on a soda can used to come right off. Now it stays on. The hiss you hear when you open a can is the first half of a two-step trick that your finger finishes before you notice.',
+        ],
+      },
+      {
+        heading: 'The old pull tab',
+        paragraphs: [
+          'With the old pull tab, you lifted the ring, pulled it back and peeled a whole strip of metal out of the lid. The can was open, but you were holding a second piece of trash. You bought one drink and ended up with two things to throw away.',
+          'The detachable tab still made opening a can much easier. Before the early 1960s, beverage cans needed a separate opener. Ermal C. Fraze and his company, Dayton Reliable Tool and Manufacturing, developed the rivet system that held a pull tab to the panel it tore out.',
+        ],
+      },
+      {
+        heading: 'Why a replacement became urgent',
+        paragraphs: [
+          'Thrown-away tabs became litter, and their sharp edges were a hazard. A 1981 federal court opinion describes how local and state laws banning cans with detachable opening devices made finding a replacement more urgent.',
+          'The brief sounds simple: keep the metal on the can, make the opening big enough to drink from, and make it cheap enough for a high-speed production line. Doing all three at once proved hard.',
+        ],
+      },
+      {
+        heading: 'A clever lid that never shipped',
+        paragraphs: [
+          'Continental, a major can maker, thought it had the answer: a tape seal. A piece of flexible tape covered several small holes in the lid and stayed on the can after you pulled it back. Continental promoted it in its 1974 annual report and secured at least 20 patents on it.',
+          'According to the court, the tooling cost was prohibitive and the industry wanted a single large opening, not several small holes. The tape seal never reached the U.S. market. A clever lid still had to work as a product.',
+        ],
+      },
+      {
+        heading: 'Cudzik’s lever',
+        paragraphs: [
+          'In August 1971, Reynolds Metals gave one of its engineers, Daniel F. Cudzik, the job of inventing a tab that would not come off. His first version set the tab at right angles to the opening. By late 1974 he had moved it in line with the opening, and that design became Reynolds’ Stay-On-Tab end. First sales came around the end of 1975.',
+          'His design kept the motion people already knew: put a finger under the ring and lift. What changed was what happens underneath.',
+        ],
+      },
+      {
+        heading: 'The hiss comes first',
+        paragraphs: [
+          'Watch the rivet in the middle of the lid. As you start lifting, the front of the tab presses on the panel just in front of the rivet. The rivet lifts slightly, working with the pressure inside the can rather than against it, and a short stretch of the score line, the shallow groove that marks the opening, breaks next to the rivet. Gas escapes through that small break. That is the hiss.',
+          'Keep lifting and the tab pushes the panel down. The break runs around the scored edge, and the panel swings down into the can. One short section was left unscored, so it bends like a hinge and holds the panel in place. The ring stays riveted on top.',
+          'Think of a wheelbarrow turning into a seesaw halfway through the lift. The pivot point moves, but your finger keeps moving the same way. Because the pressure is already out, the second half of the opening does not have to push the panel against a sealed, pressurized can.',
+        ],
+      },
+      {
+        heading: 'Nearly 20 billion ends',
+        paragraphs: [
+          'Reynolds bet on one familiar motion, one large drinking opening and nothing left loose. The court found that production of non-detachable can ends using Cudzik’s inventions went from nothing to almost 20 billion in 1979, within about three years. That is a historical production figure, but it shows how quickly a design that suited both the drinker and the factory could scale.',
+          'Next time you open a can, listen. The hiss is the pressure getting out, and the same lift finishes the hole. When you put the can down, the ring and the little door are both still attached.',
+        ],
+      },
+    ],
+    takeaways: [
+      'Detachable ring pulls left a loose, sharp piece of metal, and local and state bans on detachable tabs pushed can makers to find a replacement.',
+      'Continental’s tape-seal lid covered several small holes with tape, but the tooling cost was prohibitive and the industry wanted one large opening, so it never reached the U.S. market.',
+      'Reynolds engineer Daniel F. Cudzik’s Stay-On-Tab end keeps the same lift, but the first part of the lift vents the pressure and the rest pushes the panel into the can.',
+      'An unscored section of the score line acts as a hinge, so both the panel and the tab stay attached.',
+      'A 1981 court opinion found that production of can ends using Cudzik’s inventions went from nothing to almost 20 billion in 1979, within about three years.',
+    ],
+    chapters: [
+      { time: '0:00', label: 'The ring that stays on' },
+      { time: '0:11', label: 'The old pull tab' },
+      { time: '0:38', label: 'A hard brief' },
+      { time: '0:57', label: 'Continental’s tape seal' },
+      { time: '1:18', label: 'Cudzik’s design at Reynolds' },
+      { time: '1:35', label: 'The hiss comes first' },
+      { time: '1:54', label: 'The panel swings down' },
+      { time: '2:20', label: 'One lever, two pivots' },
+      { time: '2:47', label: 'Nearly 20 billion ends' },
+      { time: '3:04', label: 'Listen to the next can' },
+    ],
+    sources: [
+      {
+        label: 'Reynolds Metals Co. v. Continental Group, Inc., 525 F. Supp. 950 (N.D. Ill. 1981) (Caselaw Access Project)',
+        date: 'July 6, 1981',
+        href: 'https://static.case.law/f-supp/525/html/0950-01.html',
+        note: 'The Fraze and Dayton Reliable rivet system, the litter and legislation behind the search for a replacement, Continental’s tape seal, Cudzik’s development of the Stay-On-Tab end, how it opens and the 1979 production figure.',
+      },
+      {
+        label: 'US Patent 3,967,752, Daniel F. Cudzik, assigned to Reynolds Metals (Google Patents)',
+        date: 'July 6, 1976',
+        href: 'https://patents.google.com/patent/US3967752A/en',
+      },
+      {
+        label: 'US Patent 3,349,949, “Ring-shaped tab for tear strips of containers” (Google Patents)',
+        date: 'October 31, 1967',
+        href: 'https://patents.google.com/patent/US3349949A/en',
+        note: 'The detachable ring tab. Google Patents lists Omar L. Brown and Don B. Peters as inventors.',
+      },
+    ],
+    sourcesNote:
+      'Most of the history comes from the 1981 opinion in Reynolds’ patent suit against Continental. It is a court’s findings in a dispute, not a neutral industry history. The court credits Ermal C. Fraze and Dayton Reliable with the detachable tab’s rivet system. The ring-tab patent cited in the video lists other inventors, so this page credits Fraze only with the rivet system.',
+    related: [
+      {
+        href: '/videos/tomra-bottle-recycling-business',
+        title: 'Why Your Empty Bottle Is Big Business for TOMRA',
+        note: 'What happens to the can and bottle after the drink is gone, and why keeping the metal together matters.',
+      },
+      {
+        href: '/videos/five-guys-fry-bag',
+        title: 'Why Five Guys Ditched the Fry Cup',
+        note: 'Another small packaging change that had to work for the customer and the operation at the same time.',
+      },
+    ],
+    credits:
+      'Excerpts from “The Ingenious Design of the Aluminum Beverage Can” by Bill Hammack, CC BY 3.0, muted, reframed and annotated. Modern can and brewery footage: cottonbro studio and 8 K, Pexels. Can-opening Foley: Joseph Sardin / BigSoundBank, CC0. Music: “Filaments” by Scott Buckley, CC BY 4.0. Explanatory diagrams are labeled. Narration uses Robert Hu’s own synthetic voice.',
+    feature: {
+      eyebrow: 'Featured Video',
+      title: 'Why Soda Can Tabs Stay On',
+      description:
+        'The ring used to come off in your hand. How one lever lets the pressure out first and then opens the can, and why that design scaled to billions of lids.',
+      cta: 'Watch the video',
+    },
+  },
+  {
+    slug: 'hersheys-kiss-paper-plume',
+    youtubeId: 'vEvGAqa4C7c',
+    youtubeTitle: 'Why Every Hershey’s Kiss Has That Little Paper Flag',
+    h1: 'Why Every Hershey’s Kiss Has That Little Paper Flag',
+    seoTitle: 'Why Hershey’s Kisses Have a Paper Plume',
+    metaDescription:
+      'Early Hershey’s Kisses hid the Hershey name on tissue under the candy. How a 1921 wrapping machine moved it to a paper plume shoppers could see before buying.',
+    dek: 'The name used to be hidden under the chocolate. The plume moved it outside the foil.',
+    uploadDate: '2026-12-05T16:00:33-08:00',
+    duration: 'PT1M56S',
+    durationLabel: '2 min',
+    topic: 'Retail strategy',
+    subject: 'Hershey’s Kisses plume',
+    thumbnail: '/images/videos/hersheys-kiss-paper-plume.jpg',
+    thumbnailAlt: 'Video thumbnail: Robert Hu looks at an oversized foil-wrapped chocolate with a paper plume reading Kisses, under the words Why the Flag? Labeled editorial composite.',
+    sections: [
+      {
+        paragraphs: [
+          'You can recognize a Hershey’s Kiss without unwrapping it. Look closely and there is a narrow strip of paper sticking out of the top of the foil. Hershey calls it a plume, and it exists because of a problem with the first Kisses.',
+        ],
+      },
+      {
+        heading: 'A name you could not see',
+        paragraphs: [
+          'Hershey introduced Kisses in 1907. Machines could already shape and cool the chocolate, but workers wrapped each piece in foil by hand. Inside the wrapper, under the chocolate, they tucked a small square of printed tissue that identified it as Hershey’s.',
+          'Once the foil was closed, all you saw was a silver cone. To find the Hershey mark, you had to unwrap it.',
+        ],
+      },
+      {
+        heading: 'Sold loose',
+        paragraphs: [
+          'That mattered because Hershey sold Kisses in bulk, by count or by weight. A shopper could tell they were Hershey’s from the display container or a sign nearby, but the wrapped piece itself carried no visible name. Hershey’s archives say that gave imitators selling similar chocolates in silver foil plenty of room.',
+        ],
+      },
+      {
+        heading: 'A wrapping machine that added a flag',
+        paragraphs: [
+          'In 1921, Hershey switched to wrapping machinery that could feed a thin strip of printed paper into the foil. One end stayed tucked inside, and the other stuck out of the top. The name moved from under the chocolate to the outside of the wrapper, so you could tell it was a Hershey’s Kiss while it was still wrapped.',
+          'Hershey advertised the strip, first calling it an identification tag, to show shoppers what to look for. In 1924 the company received a U.S. trademark registration covering the conical wrapper with the plume.',
+        ],
+      },
+      {
+        heading: 'From Hershey’s to Kisses',
+        paragraphs: [
+          'The first plumes said Hershey’s. Hershey says the word Kisses was added in the 1940s, and in 1994 the plume switched to Kisses alone. The wording changed over the decades, but the flag stayed where people had learned to look.',
+        ],
+      },
+      {
+        heading: 'Before you take a bite',
+        paragraphs: [
+          'Pour a handful into a bowl and take the bag away. A century ago, you had to open the wrapper to find out who made the chocolate. Now the wrapper tells you before you take a bite, even after the candy has left its package.',
+        ],
+      },
+    ],
+    takeaways: [
+      'Hershey introduced Kisses in 1907; early pieces were wrapped by hand, with a square of printed tissue under the chocolate inside the foil.',
+      'Because the tissue was hidden until the foil came off, a loose Kiss carried no visible brand, which left room for imitators in silver foil.',
+      'In 1921, new wrapping machinery added the paper plume, putting the Hershey’s name on the outside of the wrapper.',
+      'Hershey received a U.S. trademark registration covering the conical wrapper with the plume in 1924.',
+      'The plume first read Hershey’s; Hershey says Kisses was added in the 1940s and has appeared alone since 1994.',
+    ],
+    chapters: [
+      { time: '0:00', label: 'The tiny paper flag' },
+      { time: '0:10', label: 'Wrapped by hand' },
+      { time: '0:22', label: 'A name hidden under the candy' },
+      { time: '0:45', label: 'The 1921 wrapping machine' },
+      { time: '1:05', label: 'The plume and the trademark' },
+      { time: '1:19', label: 'Back on the production line' },
+      { time: '1:30', label: 'From Hershey’s to Kisses' },
+      { time: '1:39', label: 'Before you take a bite' },
+    ],
+    sources: [
+      {
+        label: 'Hershey’s Kisses Chocolates (Hershey Community Archives)',
+        date: 'March 9, 2011',
+        href: 'https://hersheyarchives.org/encyclopedia/hersheys-kisses-chocolates/',
+        note: 'The 1907 introduction, hand wrapping with tissue under the candy, the 1921 plume machinery and the 1924 trademark.',
+      },
+      {
+        label: 'HersheyArchives@30, Part 18: Only Hershey’s Kisses are Kisses (Hershey Community Archives)',
+        date: 'July 14, 2015',
+        href: 'https://hersheyarchives.org/encyclopedia/hersheyarchives30-18-only-hersheys-kisses-are-kisses/',
+        note: 'Bulk sales, the hidden tissue, competitors in silver foil and the 1921 identification tag advertising.',
+      },
+      {
+        label: 'About Hershey’s Kisses (Hershey)',
+        date: 'Checked December 8, 2026',
+        href: 'https://www.hersheyland.com/brands/kisses/about.html',
+        note: 'The word Kisses on the plume from the 1940s, and on its own from 1994.',
+      },
+    ],
+    sourcesNote:
+      'Dates and the trademark come from the Hershey Community Archives. The 1940s and 1994 plume wording comes from Hershey’s own brand page. The factory footage in the video shows the production process in general, not the 1921 machinery.',
+    related: [
+      {
+        href: '/videos/hershey-cocoa-halloween-candy-prices',
+        title: 'Why Cheaper Cocoa Hasn’t Made Halloween Candy Cheaper',
+        note: 'The same company, a century later: hedging, pricing and why candy prices lag the cost of cocoa.',
+      },
+      {
+        href: '/videos/five-guys-fry-bag',
+        title: 'Why Five Guys Ditched the Fry Cup',
+        note: 'Another packaging decision that shapes what the customer sees before the first bite.',
+      },
+    ],
+    credits:
+      'Factory excerpts: Food Factory, Cineflix Rights / Massive Food Makers. History and archival images: Hershey Community Archives. Product photo: frankieleon, CC BY 2.0. Tabletop reconstructions are labeled in the video. The thumbnail is an editorial composite. Narration uses Robert Hu’s authorized AI voice.',
+    feature: {
+      eyebrow: 'Featured Video',
+      title: 'Why Every Hershey’s Kiss Has That Little Paper Flag',
+      description:
+        'Early Kisses hid the Hershey name under the chocolate. How a 1921 wrapping machine put it on the outside, where every shopper could see it.',
+      cta: 'Watch the video',
+    },
+  },
+  {
     slug: 'rockefeller-center-christmas-tree-move',
     youtubeId: '4wUxgbvEDyg',
     youtubeTitle: 'How New York Moves a 76-Foot Christmas Tree Into Manhattan',
@@ -7682,7 +8076,7 @@ export const VIDEOS: VideoEntry[] = [
 ]
 
 /** Slug of the video shown in the homepage Featured Video slot, or null to hide it. */
-export const FEATURED_VIDEO_SLUG: string | null = 'rockefeller-center-christmas-tree-move'
+export const FEATURED_VIDEO_SLUG: string | null = 'dutch-bros-escape-lane'
 
 export function getVideo(slug: string): VideoEntry | undefined {
   return VIDEOS.find((v) => v.slug === slug)
@@ -7731,6 +8125,9 @@ export type ShortEntry = {
 }
 
 export const SHORTS: ShortEntry[] = [
+  { youtubeId: 'HcBfUvrWmIo', title: 'Dutch Bros Has an Escape Lane for Coffee', uploadDate: '2026-12-07T14:00:24-08:00', durationLabel: '0:34', thumbnail: '/images/shorts/HcBfUvrWmIo.jpg', related: ['dutch-bros-escape-lane'] },
+  { youtubeId: '7eRxnU0BVvM', title: 'Would You Trust a Used Samsung? Its 147-Check Promise', uploadDate: '2026-12-06T14:00:03-08:00', durationLabel: '0:52', thumbnail: '/images/shorts/7eRxnU0BVvM.jpg', related: ['samsung-certified-re-newed-phones'] },
+  { youtubeId: '_s4TjQxeM0I', title: 'Why Hershey’s Kisses Have That Tiny Paper Flag', uploadDate: '2026-12-05T14:00:26-08:00', durationLabel: '0:34', thumbnail: '/images/shorts/_s4TjQxeM0I.jpg', related: ['hersheys-kiss-paper-plume'] },
   { youtubeId: '3FCG5fYGbDM', title: 'How Rockefeller Center Moves an 11-Ton Christmas Tree', uploadDate: '2026-12-04T14:00:19-08:00', durationLabel: '0:32', thumbnail: '/images/shorts/3FCG5fYGbDM.jpg', related: ['rockefeller-center-christmas-tree-move'] },
   { youtubeId: 'w4uWGJJHl8Q', title: 'Walmart’s Robot Warehouse Has a Cold Problem', uploadDate: '2026-12-03T14:00:17-08:00', durationLabel: '0:51', thumbnail: '/images/shorts/w4uWGJJHl8Q.jpg', related: ['walmart-store-ready-grocery-pallets'] },
   { youtubeId: 'jyVpMdKKeNI', title: 'Why Amazon Sometimes Refunds You Without a Return', uploadDate: '2026-12-02T14:00:25-08:00', durationLabel: '0:48', thumbnail: '/images/shorts/jyVpMdKKeNI.jpg', related: ['amazon-returns-after-refund'] },
