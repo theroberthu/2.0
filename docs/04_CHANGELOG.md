@@ -49,6 +49,16 @@ thematic, not strict semver.
 written sources turn up for the left-off Dutch Bros details, they can be added
 with attribution.
 
+**Live check (2026-12-09).** Commit 30c636b deployed. All three pages,
+`/videos`, `/`, the six thumbnails, the six related pages, the Samsung page and
+the sitemap all 200. Title tags are the search titles; canonicals are the page
+URLs; VideoObject JSON-LD carries the upload dates, PT3M53S, PT3M23S and
+PT1M56S with 9, 10 and 8 chapters; 0 dashes on each page. The homepage
+features the Dutch Bros video, `/videos` shows the three new Shorts, the
+Samsung page shows its Short, and the sitemap lists all three pages. IndexNow
+200 for the three pages, `/videos` and `/`. Search Console indexing not
+requested.
+
 ---
 
 ## Release 2.28 - /videos mobile swipe row and play buttons (2026-12-07)
