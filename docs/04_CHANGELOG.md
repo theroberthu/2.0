@@ -56,8 +56,12 @@ URLs; VideoObject JSON-LD carries the upload dates, PT3M53S, PT3M23S and
 PT1M56S with 9, 10 and 8 chapters; 0 dashes on each page. The homepage
 features the Dutch Bros video, `/videos` shows the three new Shorts, the
 Samsung page shows its Short, and the sitemap lists all three pages. IndexNow
-200 for the three pages, `/videos` and `/`. Search Console indexing not
-requested.
+200 for the three pages, `/videos` and `/`.
+
+**Search Console (same day).** All three pages showed "URL is not on Google"
+(URL unknown). Test Live URL passed for each (page can be indexed, video
+detected, one valid breadcrumb and one valid video item), then indexing was
+requested for each.
 
 ---
 
