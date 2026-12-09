@@ -41,6 +41,16 @@ closing question, and the scale rule "without materially worsening time to
 live or the correction rate". AI Commerce 2027: no change. No sitemap code
 change (blog posts come from Supabase).
 
+**Live check (2026-12-09).** Commit 6f9fb26 deployed, then the post was
+inserted. The article, `/blog`, share card SVG and PNG, OG endpoint and the
+three linked articles all 200. Title tag is the search title; H1, canonical
+and Article JSON-LD headline match; 0 dashes and one question in the rendered
+body; the Fast Company source and three internal links present; the callout
+and table render. At 375 px the table scrolls inside its wrapper and the page
+does not scroll sideways. The sitemap is built at deploy time, so this commit's
+deploy adds the article to it. IndexNow submitted after that deploy. Search
+Console indexing not requested.
+
 ---
 
 ## Release 2.29 - Videos: Dutch Bros escape lanes, soda can stay-on tabs and Hershey's Kiss plumes (2026-12-09)
