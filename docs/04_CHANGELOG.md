@@ -6,6 +6,43 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.30 - AI product listings approval throughput article (2026-12-09)
+
+**What changed.** New operator article,
+`/blog/ai-product-listings-approval-throughput`. H1 "AI Can Write 1,000
+Product Listings. Can Your Team Approve Them?"; search title "AI Product
+Listings at Scale: How to Measure Approval Throughput". 1,188 words, three
+internal links (AI Won't Fix Broken Work, the six-dimension framework, the
+Google AI Mode product data article), one external source (Dan Schawbel in
+Fast Company, used as a one-sentence setup with no survey figures), one
+closing question. One table (four measures) in a `table-wrapper`, one
+"Illustrative example" callout. No Key findings box, no chart. Share card SVG
+and PNG added. Insert script
+`scripts/insert-ai-product-listings-throughput-post.mjs`.
+
+**Argument.** AI can raise copy output without raising the rate at which
+accurate, approved listings go live; the bottleneck moves to source
+verification, approval and channel publishing. The piece adds a way to
+measure that: matched SKU batches under one approval standard with the cutoff
+and tolerances set in advance; time to live, review and rework time, approved
+listings published per staff hour (blocked SKUs' hours included, live out of
+started reported) and corrections per 100 live listings over the same window;
+source-data conflicts tagged apart from draft-introduced errors in both
+workflows; and a scale-or-fix-first rule.
+
+**Boundaries.** The drill-kit SKU is labeled a composite. The 1,000 drafts
+and ten listings per reviewer hour are labeled hypothetical. No measured
+results, firsthand anecdotes or employer details. No platform rule claims.
+
+**Editorial.** Two senior-editor rounds. Round 2 edits: comparable batches
+(cutoff, tolerances, all batch hours, live out of started, correction rate per
+100), the same error tags in both workflows, "to clear the batch", the new
+closing question, and the scale rule "without materially worsening time to
+live or the correction rate". AI Commerce 2027: no change. No sitemap code
+change (blog posts come from Supabase).
+
+---
+
 ## Release 2.29 - Videos: Dutch Bros escape lanes, soda can stay-on tabs and Hershey's Kiss plumes (2026-12-09)
 
 **What changed.** In `src/lib/videos.ts`:
