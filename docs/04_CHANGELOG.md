@@ -30,6 +30,15 @@ Hammond's word). The machine sequence is labeled a reconstruction from the
 patent. The patent's half assignment to Robert E. McCormack is not mentioned in
 the video and was left off the page.
 
+**Live check (2026-12-09).** Commit 6f03fd0 deployed. The page, `/videos`,
+`/`, both thumbnails, the two related pages, the Target sortation page and the
+sitemap all 200. Title tag is the search title; canonical is the page URL;
+VideoObject JSON-LD carries the upload date, PT2M10S and nine chapters; 0
+dashes on the page. The homepage features the new video, `/videos` and the
+Target sortation page show the new Short, and the sitemap lists the page.
+IndexNow 200 for the page, `/videos` and `/`. Search Console indexing not
+requested.
+
 ---
 
 ## Release 2.30 - AI product listings approval throughput article (2026-12-09)
