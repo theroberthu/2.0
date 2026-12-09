@@ -33,7 +33,7 @@ thematic, not strict semver.
   the September 29 court-approved sale. The page uses the court-approved
   $123 million for 63 leases; some reports gave about $143 million for 73
   sites, noted in the sources note. Three narration details with no written
-  source were left off the page beyond the unsourced first franchise in 2000: the brothers
+  source were left off the page: the first franchise in 2000, the brothers
   leaving the dairy business, and the cart by the railroad tracks.
 - Soda can tabs: Reynolds Metals v. Continental Group, 525 F. Supp. 950
   (1981), read through the Caselaw Access Project, plus US 3,967,752 and
