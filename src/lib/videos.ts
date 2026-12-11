@@ -2948,8 +2948,8 @@ export const VIDEOS: VideoEntry[] = [
     h1: 'Why UNIQLO Doesn’t Make You Scan Every Shirt',
     seoTitle: 'UNIQLO RFID Checkout: Why You Don’t Scan Every Shirt',
     metaDescription:
-      'UNIQLO’s checkout reads a basket of RFID-tagged clothes at once. How the tags connect checkout to inventory, and which jobs still belong to shoppers and staff.',
-    dek: 'The basket removes the hunt for each barcode. The more useful idea is the question behind it: does this step need to exist in its current form?',
+      'How does UNIQLO self-checkout work? It reads the RFID tags on everything in the basket at once, so nobody scans a barcode. What shoppers and staff still do.',
+    dek: 'UNIQLO’s checkout reads the RFID tags on everything in the basket at once, so nobody hunts for a barcode. The more useful idea is the question behind it: does this step need to exist in its current form?',
     uploadDate: '2026-11-17T16:00:29-08:00',
     duration: 'PT1M42S',
     durationLabel: '1 min 42 sec',
@@ -3306,8 +3306,8 @@ export const VIDEOS: VideoEntry[] = [
     h1: 'Why Chipotle Built a Drive-Thru That Won’t Take Your Order',
     seoTitle: 'Chipotlane: Why Chipotle’s Drive-Thru Won’t Take Your Order',
     metaDescription:
-      'Chipotle’s pickup lane moves ordering and payment to the phone. Why the kitchen still sets the pace, and what $1.27 billion in digital revenue does not show.',
-    dek: 'Moving the order to the phone removes a conversation, not the cooking. The kitchen and the arriving car still have to meet at the window.',
+      'A Chipotlane is a Chipotle drive-thru lane for picking up digital orders placed and paid for ahead. Why the kitchen still sets the pace at the window.',
+    dek: 'A Chipotlane is a drive-thru lane for picking up digital orders. Moving the order to the phone removes a conversation, not the cooking. The kitchen and the arriving car still have to meet at the window.',
     uploadDate: '2026-11-14T16:00:18-08:00',
     duration: 'PT3M',
     durationLabel: '3 min',
@@ -7003,7 +7003,7 @@ export const VIDEOS: VideoEntry[] = [
     h1: 'How Intel Makes Chips: Why a Better Design Isn’t Enough',
     seoTitle: 'How Intel Makes Chips: Why a Better Design Isn’t Enough',
     metaDescription:
-      'Inside Intel’s fabs: wafers, overhead transport, measurement and advanced packaging, and why factory execution is part of what Intel sells to customers.',
+      'Intel makes chips in its own fabs in Arizona, Oregon and New Mexico. How wafers, overhead transport, measurement and packaging work there as one system.',
     dek: 'A chip design is only the beginning. Turning it into a dependable product takes wafers, clean rooms, overhead transport, measurement and packaging working as one system.',
     uploadDate: '2026-10-19T16:00:36-07:00',
     duration: 'PT5M38S',

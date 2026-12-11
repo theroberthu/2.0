@@ -11,11 +11,11 @@ const PUBLISHED = '2026-04-30T12:00:00-07:00'
 const MODIFIED = '2026-12-02T12:00:00-08:00'
 
 export const metadata: Metadata = {
-  title: 'Generative Engine Optimization (GEO) and AI Product Discovery',
+  title: 'GEO for Ecommerce: Generative Engine Optimization and AI Product Discovery',
   description: GEO_DESCRIPTION,
   alternates: { canonical: '/geo' },
   openGraph: {
-    title: 'Generative Engine Optimization (GEO) and AI Product Discovery | Robert Hu',
+    title: 'GEO for Ecommerce: Generative Engine Optimization and AI Product Discovery | Robert Hu',
     description: GEO_DESCRIPTION,
     url: `${SITE_URL}/geo`,
     type: 'article',
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     site: '@theroberthu',
     creator: '@theroberthu',
-    title: 'Generative Engine Optimization (GEO) and AI Product Discovery | Robert Hu',
+    title: 'GEO for Ecommerce: Generative Engine Optimization and AI Product Discovery | Robert Hu',
     description:
       'How AI shopping assistants like Alexa for Shopping, Walmart Sparky, ChatGPT and Google AI Mode choose which products to recommend.',
     images: ['/images/geo/geo.png'],

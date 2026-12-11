@@ -6,6 +6,29 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.32 - Search copy from the GSC review (2026-12-10)
+
+**What changed.**
+- `src/lib/videos.ts`: new meta descriptions for the Chipotlane, UNIQLO RFID
+  checkout and Intel chip manufacturing pages, each opening with a direct
+  answer. The Chipotlane and UNIQLO deks now open with the same definition.
+  Titles, H1s and body copy unchanged.
+- `src/app/geo/page.tsx`: title, Open Graph and Twitter titles now lead with
+  "GEO for Ecommerce". H1, description and body unchanged.
+
+**Why.** Search Console, September 9 to December 8. The Chipotlane page had
+10.1K impressions and 3 clicks at position 6.9, almost all from video results
+for definition searches ("chipotlane", "what is chipotlane", "chipotlane
+meaning"). UNIQLO had about 1,450 impressions and 0 clicks across 41
+"how does uniqlo self checkout work" variants; Intel had 420 impressions and
+0 clicks for "does intel make their own chips". /geo had 4,419 impressions and
+3 clicks at position 22; the "GEO for ecommerce" searches sit at positions 22
+to 38 and the old title did not mention ecommerce.
+
+**Expected impact.** Higher click-through on those searches. Compare the four
+pages' 28 days after the deploy against the 28 days before, page filter only.
+Video results click at a low rate by nature, so judge clicks, not just CTR.
+
 ## Release 2.31 - Videos: candy cane hook (2026-12-09)
 
 **What changed.** In `src/lib/videos.ts`:
