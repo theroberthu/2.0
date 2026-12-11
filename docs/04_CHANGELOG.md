@@ -6,6 +6,48 @@ thematic, not strict semver.
 
 ---
 
+## Legacy correction - UCP and Sparky ads posts (2026-12-11)
+
+**What changed.** Supabase content only, via
+`scripts/correct-ucp-and-sparky-ads-legacy.mjs` (approved by Robert,
+2026-12-11). No code deploy.
+- `/blog/amazon-joins-universal-commerce-protocol`: "Update, December 2026"
+  box at the top (Amazon blocked Meta's Muse on September 20; Walmart admitted
+  it on November 24; UCP kept shipping; no Amazon UCP checkout integration
+  found). Takeaway 3, the last paragraph of the walled garden section and the
+  first paragraph of The Bigger Picture rewritten. Related link label changed
+  to "Walmart Brings Sparky to ChatGPT and Gemini" (triage Tier 1, item 12).
+- `/blog/walmart-sparky-sponsored-prompts-ads`: "Correction and update,
+  December 2026" box at the top. Walmart has said only that it tested Sparky ad
+  formats in fall 2025 (Walmart Connect, January 6, 2026); Amazon's Sponsored
+  Products and Sponsored Brands prompts reached U.S. general availability on
+  March 25, 2026, before the post. Takeaways 1 to 4, the 81% figure (restated
+  as the August 2025 Walmart customer survey result, checked against the
+  Walmart Connect page), the Amazon and Walmart comparison paragraphs, the
+  "(and it will)" budget bullet and the Bigger Picture Amazon sentence
+  corrected. FAQ schema answers for "What are Walmart Sponsored Prompts" and
+  "Does Amazon Rufus have sponsored ads" corrected to match.
+
+**Why.** Search Console, September 9 to December 8 vs the prior three months:
+the UCP post fell from 45 to 21 clicks and the Sparky ads post from 40 to 19.
+Both carried claims that later events contradicted, and the Sparky post had two
+claims that were wrong on the day it was published.
+
+**Live check (2026-12-11).** Both pages 200 with self canonicals; boxes and
+corrected sentences render; old sentences gone; 0 dashes in page text and
+JSON-LD; dateModified updated. All internal links in the boxes 200, including
+both AI Commerce 2027 anchors. IndexNow 200 for both URLs.
+
+**Still open.**
+- Board calls: the RecoScope CTA on the UCP post; cutting the Sparky budget
+  section and reducing the mechanics sections; AI Commerce 2027 Shift 06 still
+  says "Walmart sells Sponsored Prompts inside Sparky" (suggested: "Walmart has
+  tested ad formats inside Sparky"). Protected page, not changed.
+- Search copy not changed: the UCP excerpt and meta description still say the
+  walled garden narrative "is over"; the Sparky title, excerpt and meta
+  description still describe the ads as launched. The Sparky post's "On
+  Amazon, pure GEO wins" paragraph also still assumes Amazon has no prompt ads.
+
 ## Release 2.32 - Search copy from the GSC review (2026-12-10)
 
 **What changed.**
