@@ -28,6 +28,14 @@ to 38 and the old title did not mention ecommerce.
 **Expected impact.** Higher click-through on those searches. Compare the four
 pages' 28 days after the deploy against the 28 days before, page filter only.
 Video results click at a low rate by nature, so judge clicks, not just CTR.
+First read due about 2027-01-08.
+
+**Live check (2026-12-11).** Commit 646b546 deployed. All four pages and
+`/videos` 200 with self canonicals. /geo title and Open Graph title lead with
+"GEO for Ecommerce"; the three video pages carry the new descriptions, and the
+Chipotlane and UNIQLO deks render the new opening sentence. 0 dashes on the
+pages. IndexNow sent for the four pages. Search Console indexing not yet
+requested.
 
 ## Release 2.31 - Videos: candy cane hook (2026-12-09)
 
