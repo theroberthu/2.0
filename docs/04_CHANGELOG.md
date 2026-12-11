@@ -34,8 +34,15 @@ First read due about 2027-01-08.
 `/videos` 200 with self canonicals. /geo title and Open Graph title lead with
 "GEO for Ecommerce"; the three video pages carry the new descriptions, and the
 Chipotlane and UNIQLO deks render the new opening sentence. 0 dashes on the
-pages. IndexNow sent for the four pages. Search Console indexing not yet
-requested.
+pages. IndexNow sent for the four pages. Search Console indexing not
+requested for the four pages.
+
+**Search Console follow-ups (2026-12-11).** `/videos` was "Crawled, currently
+not indexed" (last crawl October 14); Test Live URL passed and indexing was
+requested. `/videos/candy-cane-hook-machine` was already indexed with its
+video, so no request. Redirect error validation restarted for
+`/generative-search-optimization` and `http://theroberthu.com/geo`, both of
+which now reach `/geo` in one 308.
 
 ## Release 2.31 - Videos: candy cane hook (2026-12-09)
 
