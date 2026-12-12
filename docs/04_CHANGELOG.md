@@ -32,6 +32,14 @@ strategy for marketplace sellers" framing flagged in the legacy triage.
 than "best walmart advertising strategy 2026", so the searches it shows for may
 shift. Slug unchanged.
 
+**Live check (2026-12-12).** Commit 2fa02d2 deployed. Both pages 200 with self
+canonicals. Title, meta description, Open Graph and Twitter tags, H1 and
+JSON-LD headline carry the new copy; old phrases gone; 0 dashes. The Sparky
+share image (static PNG and `/api/og/` route) matches the new render. Note:
+neither post shows a dek on the page, because `showDek()` only renders the
+excerpt for posts published after the dek standard; the new excerpts are used
+on blog cards and as the fallback description. IndexNow 200 for both URLs.
+
 ## Legacy correction - UCP and Sparky ads posts (2026-12-11)
 
 **What changed.** Supabase content only, via
