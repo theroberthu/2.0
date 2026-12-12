@@ -6,6 +6,32 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.33 - Search snippets and share image for the corrected UCP and Sparky ads posts (2026-12-12)
+
+**What changed.**
+- Supabase, via `scripts/update-ucp-sparky-search-snippets.mjs` (approved by
+  Robert, 2026-12-12, with the new headline):
+  - `/blog/amazon-joins-universal-commerce-protocol`: new meta description
+    and excerpt. Title and meta title unchanged.
+  - `/blog/walmart-sparky-sponsored-prompts-ads`: headline now "Walmart Is
+    Testing Ads Inside Sparky. Amazon Already Sells Them."; meta title
+    "Walmart Sparky Ads: What Walmart Has Tested So Far"; new meta
+    description, excerpt and featured image alt text.
+- Repo: the Sparky share image (`public/images/blog/...svg` and
+  `public/images/blog-og/...png`) carries the new headline. Its stats now
+  read "2025 Sparky ad test" and "2026 Amazon prompts live", replacing "81%
+  check avail." (a misreading of the survey figure) and an unsourced "$4.4B ad
+  revenue".
+
+**Why.** After the December 11 correction, the search result, dek and share
+image still said the walled garden narrative "is over" (UCP) and that Sparky
+ads had launched (Sparky). The old Sparky title also carried the "best
+strategy for marketplace sellers" framing flagged in the legacy triage.
+
+**Expected impact.** The Sparky post now targets "walmart sparky ads" rather
+than "best walmart advertising strategy 2026", so the searches it shows for may
+shift. Slug unchanged.
+
 ## Legacy correction - UCP and Sparky ads posts (2026-12-11)
 
 **What changed.** Supabase content only, via
