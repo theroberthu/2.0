@@ -46,6 +46,18 @@ data limitation, made the audit diagnose what an assistant cites, and changed
 the conclusion's last clause. AI Commerce 2027: no change, and no tracker
 update. No sitemap code change (blog posts come from Supabase).
 
+**Live check (2026-12-13).** Commit 1888d2c deployed, then the post was
+inserted. The article, `/blog`, share card SVG and PNG, OG endpoint and the
+three linked articles all 200. Title tag is the search title; H1, canonical
+and Article JSON-LD headline match; 0 dashes and one question in the rendered
+body; both source links and all three internal links present; the cut round 3
+phrases are absent. At 375 px the table scrolls inside its wrapper and the page
+does not scroll sideways. The sitemap is built at deploy time, so this
+commit's deploy adds the article to it. IndexNow 200 for the article and
+`/blog`. Search Console: the URL was unknown to Google; Test Live URL passed
+(page can be indexed, breadcrumbs valid), then indexing was requested on
+Robert's instruction.
+
 ---
 
 ## Release 2.34 - Videos: Times Square ball, wooden pallets, Hallmark gift wrap, Chick-fil-A pressure fryer (2026-12-13)
