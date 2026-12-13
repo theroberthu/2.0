@@ -74,6 +74,508 @@ export function youtubeThumbnailUrl(id: string): string {
 
 export const VIDEOS: VideoEntry[] = [
   {
+    slug: 'times-square-ball-winch',
+    youtubeId: 'hfiKy_7nN48',
+    youtubeTitle: 'How Times Square Lowers a 12,350-Pound Ball in 60 Seconds',
+    h1: 'How Times Square Lowers a 12,350-Pound Ball in 60 Seconds',
+    seoTitle: 'How the Times Square Ball Is Lowered in 60 Seconds',
+    metaDescription:
+      'The Times Square ball weighs 12,350 pounds and gets 60 seconds to reach midnight. How a winch under the platform sets its pace, and the time ball behind it.',
+    dek: 'A six-ton ball gets sixty seconds to reach midnight. A winch under the roof sets the pace, and the idea started as a time signal for sailors.',
+    uploadDate: '2026-12-12T16:00:34-08:00',
+    duration: 'PT4M46S',
+    durationLabel: '5 min',
+    topic: 'Energy and infrastructure',
+    subject: 'Times Square ball',
+    thumbnail: '/images/videos/times-square-ball-winch.jpg',
+    thumbnailAlt: 'Video thumbnail: the Times Square ball, lit pink, blue and white, on its pole in front of a glass building, under the words Not a Free Fall.',
+    sections: [
+      {
+        paragraphs: [
+          'At 11:59 p.m. on New Year’s Eve, the ball above Times Square starts down its pole and has sixty seconds to reach the bottom. The current one, the Constellation Ball, weighs 12,350 pounds. Everyone calls it a drop, but the job is to arrive on time, not just to arrive.',
+        ],
+      },
+      {
+        heading: 'The elevator problem',
+        paragraphs: [
+          'The Constellation Ball is about twelve and a half feet across, far too big for a building’s doors. KCI, its structural designer, split it into 20 subsections small enough to pass through doorways and elevators. Then the pieces had to go back together accurately enough to read as one sphere from the street.',
+          'Its 5,280 Waterford crystals and LED lights help with that: from the sidewalk you see one object, not the joints. The brief also covered the other 364 days. KCI says the ball was engineered to rise and lower daily, so the public can see it up close and crews can replace crystals.',
+        ],
+      },
+      {
+        heading: 'The winch under the platform',
+        paragraphs: [
+          'The machinery that matters most is out of sight. Thern, the winch maker, describes an electric winch mounted upside down beneath the platform, with a 3/4-inch wire rope wound on a grooved drum. The mast guides the ball. The rope controls how fast it moves.',
+          'Thern says the winch is built for a line speed that keeps the descent in step with the 60-second countdown clock. If the rope paid out too fast, nothing would have to break for the moment to fail: the ball would reach the bottom, the crowd would reach midnight a few seconds later, and there would be two midnights.',
+        ],
+      },
+      {
+        heading: 'A clock you could see',
+        paragraphs: [
+          'The idea is older than the party. In 1833, the Royal Observatory at Greenwich began using a bright red time ball on its roof, visible to ships on the Thames. It rose halfway at 12:55, reached the top at 12:58 and fell at exactly 1 p.m.',
+          'The signal was the first instant it moved. Navigators used it to check the chronometers they carried to sea, where the difference between Greenwich time and local time told them how far east or west they were. Nobody on the river needed to hear a bell or read a clock face. They needed to see the ball start to fall.',
+        ],
+      },
+      {
+        heading: 'New York’s first ball',
+        paragraphs: [
+          'New York’s celebration outside the Times building had been marked with fireworks until the city banned the display. In their place, a young metalworker named Jacob Starr built a ball of iron and wood, five feet across and weighing 700 pounds, lit by one hundred 25-watt bulbs. Its first descent marked the end of 1907 and the start of 1908.',
+        ],
+      },
+      {
+        heading: 'Two ways to mark the moment',
+        paragraphs: [
+          'At Greenwich, the time signal was the instant the ball started moving. In Times Square, it is the instant the ball stops. Both work for the same reason: a crowd does not have to read a clock to share one moment. It only has to watch something move.',
+        ],
+      },
+    ],
+    takeaways: [
+      'The Constellation Ball weighs 12,350 pounds, measures about 12.5 feet across and starts its 60-second descent at 11:59 p.m.',
+      'KCI designed it in 20 subsections that fit through doorways and elevators, and to rise and lower daily for visitors and crystal replacement.',
+      'According to Thern, an electric winch mounted beneath the platform pays out a 3/4-inch wire rope at a line speed matched to the countdown clock.',
+      'The Greenwich time ball, first used in 1833, fell at exactly 1 p.m. so ships on the Thames could check their chronometers.',
+      'New York’s first ball, built by Jacob Starr and first lowered as 1907 ended, weighed 700 pounds and carried one hundred 25-watt bulbs.',
+    ],
+    chapters: [
+      { time: '0:00', label: 'Watch the ball' },
+      { time: '0:31', label: 'The elevator problem' },
+      { time: '1:40', label: 'The winch under the platform' },
+      { time: '2:46', label: 'A clock you can see' },
+      { time: '3:51', label: 'New York’s first ball' },
+      { time: '4:20', label: 'Two ways to mark the moment' },
+    ],
+    sources: [
+      {
+        label: 'NYE History and Times Square Ball (Times Square Alliance)',
+        date: 'Checked December 13, 2026',
+        href: 'https://www.timessquarenyc.org/nye/nye-history-times-square-ball',
+        note: 'The ball’s 12,350-pound weight, 12.5-foot diameter and 5,280 crystals, the 11:59 p.m. start, the fireworks ban and Jacob Starr’s 1907 ball.',
+      },
+      {
+        label: 'Times Square New Year’s Eve Ball: The Constellation Ball (2025) (KCI)',
+        date: 'Checked December 13, 2026',
+        href: 'https://www.kci.com/projects/times-square-new-years-eve-ball-the-constellation-ball-2025/',
+        note: 'The 20 subsections sized for doorways and elevators, the Waterford crystals and LEDs, and the design to rise and lower daily.',
+      },
+      {
+        label: 'Times Square Ball Drop Winch (Thern)',
+        date: 'Checked December 13, 2026',
+        href: 'https://thern.com/portfolio/times-square/',
+        note: 'The electric winch mounted beneath the platform, the 3/4-inch wire rope, the grooved drum and the line speed synchronized to the 60-second countdown.',
+      },
+      {
+        label: 'The Greenwich Time Ball (Royal Museums Greenwich)',
+        date: 'Checked December 13, 2026',
+        href: 'https://www.rmg.co.uk/royal-observatory/attractions/greenwich-time-ball',
+        note: 'First used in 1833; raised halfway at 12:55 and fully at 12:58, and dropped at 1 p.m. for ships on the Thames. The museum says it is temporarily out of service during restoration works.',
+      },
+      {
+        label: 'New Year’s Eve ball b-roll (One Times Square)',
+        date: 'December 31, 2025 footage',
+        href: 'https://onetimessquare.com/new-years-eve-ball/press/b-roll',
+        note: 'The descent and crowd footage excerpted in the video.',
+      },
+    ],
+    sourcesNote:
+      'The descent and crowd footage is from One Times Square’s December 31, 2025 b-roll, trimmed, reframed and muted. The winch and the time signal are explained with original graphics, not footage of the machinery.',
+    related: [
+      {
+        href: '/videos/rockefeller-center-christmas-tree-move',
+        title: 'How New York Moves a 76-Foot Christmas Tree Into Manhattan',
+        note: 'Another New York holiday ritual that depends on heavy equipment nobody comes to see.',
+      },
+      {
+        href: '/videos/candy-cane-hook-machine',
+        title: 'How a Candy Cane Gets Its Hook',
+        note: 'Another holiday object where timing decides whether the thing works.',
+      },
+    ],
+    credits:
+      'Times Square descent and crowd excerpts, December 31, 2025, courtesy One Times Square; trimmed, reframed and muted. Constellation Ball photo by User697755 (CC0). Greenwich Time Ball footage by JRennocks (CC BY-SA 4.0), trimmed, reframed and labeled; the Greenwich-derived visual edits are offered under the same license. 1906 Times Building photograph from the Library of Congress. Marine chronometer photograph by BabelStone (CC0). Illustrative street, river and clockwork footage via Pexels. Illustrative crowd sound by DigestContent and craigsmith (CC0). No broadcast audio. Explanatory graphics are original. Narration uses Robert Hu’s authorized AI voice.',
+    feature: {
+      eyebrow: 'Featured Video',
+      title: 'How Times Square Lowers a 12,350-Pound Ball in 60 Seconds',
+      description:
+        'A 12,350-pound ball gets sixty seconds to reach midnight. The winch under Times Square sets its pace, and the idea started as a time signal for sailors at Greenwich.',
+      cta: 'Watch the video',
+    },
+  },
+  {
+    slug: 'wooden-pallet-forklift-gaps',
+    youtubeId: 'enmyloevwmM',
+    youtubeTitle: 'The Wooden Pallet That Moves Your Groceries',
+    h1: 'The Wooden Pallet That Moves Your Groceries',
+    seoTitle: 'How a Wooden Pallet Moves Groceries, and Why 48 by 40 Fits',
+    metaDescription:
+      'Two gaps in a wooden pallet let a forklift move a whole stack at once. Why the 48 by 40 inch grocery pallet fits trailers and racks, and what 1944 showed.',
+    dek: 'Two gaps in a piece of wood let a forklift move a whole stack at once. The saving holds only if the crew at the other end can pick it up.',
+    uploadDate: '2026-12-11T16:00:26-08:00',
+    duration: 'PT5M27S',
+    durationLabel: '5 min',
+    topic: 'Delivery and logistics',
+    subject: 'Wooden pallets',
+    thumbnail: '/images/videos/wooden-pallet-forklift-gaps.jpg',
+    thumbnailAlt: 'Video thumbnail: Robert Hu leans on a warehouse rack beside a wooden pallet stacked with cardboard boxes, with forklift forks lined up with its gaps, under the words Why This Size? Editorial composite.',
+    sections: [
+      {
+        paragraphs: [
+          'Two gaps in a piece of wood let a forklift lift a whole stack of boxes without anyone touching a single box. That saving is the reason pallets exist. It comes with a condition: the crew at the other end needs equipment that fits.',
+        ],
+      },
+      {
+        heading: 'One move instead of many',
+        paragraphs: [
+          'Put a stack of boxes on the floor and the next shift has to carry them one at a time, or rebuild the stack on something that moves. Either way, someone handles the boxes again. Put a platform underneath with room for a pair of forks and the load leaves the ground in the shape it was packed. The boxes are no lighter. They just behave like one object.',
+          'Direction matters. On a two-way pallet, forks can enter from either end, but a solid side stops them, and a stack against a wall may be reachable only from the side that does not work.',
+        ],
+      },
+      {
+        heading: 'The board and the machine have to meet',
+        paragraphs: [
+          'In a patent filed in 1937 and granted in 1939, George G. Raymond and William C. House described a pallet made for use with a hand lift truck. The platform and the truck were designed to work together, and they have to meet wherever the load goes.',
+          'In 1944, Robert H. Braun filed a patent for a pallet with grooves cut into its underside, plus an optional second set at right angles so a lift truck could pick it up from any of four directions. It was no help to a dock without a lift truck. It solved the smaller problem of a dock that had one but could not reach the right side.',
+        ],
+      },
+      {
+        heading: 'The wartime handoff',
+        paragraphs: [
+          'The video draws on the U.S. Army’s official history of the Transportation Corps, which records that in 1944 the Army paused shipments of palletized freight to Britain because some ports could not handle them. Some loads had to be broken up at the port after they arrived. The cargo could cross the Atlantic. The trouble was picking it up.',
+          'The crew that loaded the ship had saved work only if the crew that unloaded it could keep the saving.',
+        ],
+      },
+      {
+        heading: 'Will two pallets fit?',
+        paragraphs: [
+          'A common North American grocery pallet measures 48 by 40 inches. Wabash lists an interior width of 101 inches, sidewall to sidewall, for its 53-foot DuraPlate dry van. Turn two pallets so the 48-inch edges run across and together they take 96 inches, leaving five inches on paper before any overhang or the clearance needed to load them.',
+          'If each load sticks out too far, the problem shows up at pallet number two, not when the truck is full. Trailers differ, and this one is an example, not a loading recommendation. The point of a shared footprint is that the second pallet can be planned before the first one arrives.',
+        ],
+      },
+      {
+        heading: 'Common, not universal',
+        paragraphs: [
+          'A shared size also lets a grocery warehouse plan rack space before it knows whether the next load is tomatoes or laundry detergent. The packaging on top can be completely different. The base underneath looks familiar to the warehouse on the other end.',
+          'In a study of U.S. production in 2016, published in BioResources, the 48 by 40 inch pallet was the dominant standardized size, about 35% of an estimated 513 million new wood pallets. That is a lot, and nowhere near all of them. A load on a base that does not fit the equipment still arrives, but it may have to be moved onto another base first: the work the pallet saved at the start, back at the receiving door.',
+        ],
+      },
+      {
+        heading: 'The part that goes back',
+        paragraphs: [
+          'Once the boxes are opened and their contents go onto shelves, the pallet can travel the other way. The same study estimated that 326 million pallets were recovered and sold as recycled, repaired or remanufactured pallets in 2016. A shared size is what lets a used platform go to work for a different operation after its first load is gone.',
+          'The important part of a pallet is the space it leaves empty. When the gaps and the forks match, a supplier can set a load down and a completely different crew can pick it back up.',
+        ],
+      },
+    ],
+    takeaways: [
+      'A pallet lets a forklift move a stack of boxes as one load, so nobody handles the boxes again, as long as the receiving crew’s equipment fits.',
+      'George G. Raymond and William C. House patented a pallet for hand lift trucks (filed 1937, granted 1939); Robert H. Braun’s 1944 filing added grooves so a lift truck could enter from four sides.',
+      'Two 48 by 40 inch pallets turned sideways take 96 inches of the 101-inch interior width Wabash lists for its 53-foot dry van.',
+      'About 35% of an estimated 513 million new wood pallets made in the U.S. in 2016 were 48 by 40 inches.',
+      'An estimated 326 million recovered pallets were sold as recycled, repaired or remanufactured in 2016.',
+    ],
+    chapters: [
+      { time: '0:00', label: 'One move, a whole stack' },
+      { time: '0:21', label: 'How the forks get in' },
+      { time: '1:10', label: 'The wartime handoff' },
+      { time: '2:03', label: 'Will two pallets fit?' },
+      { time: '3:03', label: 'From trailer to rack' },
+      { time: '3:55', label: 'The part that goes back' },
+      { time: '4:46', label: 'The payoff' },
+    ],
+    sources: [
+      {
+        label: 'The Transportation Corps: Movements, Training, and Supply (U.S. Army Center of Military History), p. 395',
+        date: 'Cited in the video',
+        href: 'https://history.army.mil/portals/143/Images/Publications/catalog/10-20.pdf#page=413',
+        note: 'The 1944 pause in palletized shipments to Britain. The online copy could not be loaded when this page was prepared.',
+      },
+      {
+        label: 'U.S. Patent 2,178,646: Raymond and House pallet (Google Patents)',
+        date: 'Filed September 18, 1937; granted November 7, 1939',
+        href: 'https://patents.google.com/patent/US2178646A/en',
+        note: 'A pallet designed for use with a hand lift truck.',
+      },
+      {
+        label: 'U.S. Patent 2,372,055: Braun pallet (Google Patents)',
+        date: 'Filed February 14, 1944; granted March 20, 1945',
+        href: 'https://patents.google.com/patent/US2372055A/en',
+        note: 'Grooves cut into the underside, with an optional second set at right angles so the pallet can be picked up from four directions.',
+      },
+      {
+        label: 'DuraPlate Dry Van with Cell Core Technology, product sheet (Wabash)',
+        date: 'Checked December 13, 2026',
+        href: 'https://onewabash.com/docs/default-source/wabash-trailer-downloads/van-trailers-product-sheets/Dry-van-duraplate-cell-core-tech.pdf',
+        note: 'Interior width of 101 inches, sidewall to sidewall, for the 53-foot trailer.',
+      },
+      {
+        label: 'Gerber, Horvath, Araman and Gething, “Investigation of new and recovered wood shipping platforms in the United States,” BioResources 15(2)',
+        date: '2020 (2016 data)',
+        href: 'https://bioresources.cnr.ncsu.edu/resources/investigation-of-new-and-recovered-wood-shipping-platforms-in-the-united-states/',
+        note: 'About 35% of an estimated 513 million new wood pallets were 48 by 40 inches; an estimated 326 million recovered pallets were sold as recycled, repaired or remanufactured.',
+      },
+    ],
+    sourcesNote:
+      'The 101-inch trailer is one specific example, not a loading recommendation. The warehouse footage illustrates different steps, not one tracked shipment.',
+    related: [
+      {
+        href: '/videos/walmart-store-ready-grocery-pallets',
+        title: 'Why Walmart Cares Which Groceries Go on Top',
+        note: 'What goes on top of the pallet: how Walmart builds grocery loads that are ready for the store.',
+      },
+      {
+        href: '/videos/ups-worldport-holiday-package-connections',
+        title: 'The Deadline Your Holiday Package Has to Beat',
+        note: 'Another system built around handoffs, where the next crew decides whether the first crew’s work pays off.',
+      },
+    ],
+    credits:
+      'London dock still: IWM D 1222 via Wikimedia Commons (public domain). Warehouse footage via Pexels by Raquel Tinoco, Tomas Gutierrez Duport, Tom Fisk, Michael Rocha Mendez, Erkan Avanoğlu, Andi Farruku, Amar Preciado, Mahadi Hassan Molla, Kampus Production and TwoSix ZeroFive. Original score and sound design. The thumbnail is an editorial composite. Narration uses Robert Hu’s authorized AI voice.',
+    feature: {
+      eyebrow: 'Featured Video',
+      title: 'The Wooden Pallet That Moves Your Groceries',
+      description:
+        'Two gaps in a piece of wood let a forklift move a whole stack at once. Why the grocery pallet’s size matters at the trailer, the rack and the receiving dock.',
+      cta: 'Watch the video',
+    },
+  },
+  {
+    slug: 'hallmark-envelope-liner-gift-wrap',
+    youtubeId: 'IGEqCHeW5vo',
+    youtubeTitle: 'How Hallmark Turned an Envelope Into Christmas Wrapping Paper',
+    h1: 'How Hallmark Turned an Envelope Into Christmas Wrapping Paper',
+    seoTitle: 'How Hallmark Started Selling Gift Wrap in 1917',
+    metaDescription:
+      'In 1917, the Hall brothers’ Kansas City store ran out of tissue and sold French envelope liners instead. How a shortage became a product in two Christmases.',
+    dek: 'The first Christmas, the Hall brothers had a shortage. The second, they knew they had a product.',
+    uploadDate: '2026-12-10T16:00:13-08:00',
+    duration: 'PT2M8S',
+    durationLabel: '2 min',
+    topic: 'Retail strategy',
+    subject: 'Hallmark gift wrap',
+    thumbnail: '/images/videos/hallmark-envelope-liner-gift-wrap.jpg',
+    thumbnailAlt: 'Video thumbnail: Robert Hu sits beside an open envelope lined with a Christmas tree pattern and a gift wrapped in the same paper, under the words It Was an Envelope? AI-assisted editorial illustration.',
+    sections: [
+      {
+        paragraphs: [
+          'In 1917, a shop in Kansas City ran out of the tissue paper people used to wrap Christmas gifts. What it sold instead was meant to go inside an envelope. Two Christmases later, the substitute had become a product of its own.',
+        ],
+      },
+      {
+        heading: 'The paper ran out',
+        paragraphs: [
+          'The shop belonged to the Hall brothers, whose business became Hallmark. It sold Christmas cards and sheets of red, green and white tissue for dressing up a gift. People had been wrapping presents for a long time. What ran out that year was the store’s usual paper, and the Halls were the people customers came to when they ran out.',
+        ],
+      },
+      {
+        heading: 'A pattern meant to stay hidden',
+        paragraphs: [
+          'J.C. Hall asked his older brother Rollie to find a substitute. At the company’s manufacturing plant, Rollie found decorative lining papers from France, made to line the inside of greeting card envelopes. In an envelope, the pattern shows for a moment when it is opened and disappears when it is closed.',
+          'The brothers put the sheets on top of a showcase for 10 cents each. According to Hallmark, they sold quickly.',
+        ],
+      },
+      {
+        heading: 'The second Christmas',
+        paragraphs: [
+          'One Christmas did not prove much. The store was out of its usual paper, and a customer with a gift to wrap was not going to be picky. The test came the next year, when the sheets were offered again at three for 25 cents and sold out again.',
+          'Two years after that first sale, the company started designing and manufacturing its own gift wrap.',
+        ],
+      },
+      {
+        heading: 'Inside to outside',
+        paragraphs: [
+          'In two Christmases, a paper the business already bought for one product became something customers would pay for on its own. The Halls did not invent wrapping a present. They moved a pattern from the inside of an envelope to the outside of a gift, where the surprise starts before the box is opened.',
+        ],
+      },
+    ],
+    takeaways: [
+      'In 1917, the Hall brothers’ Kansas City store ran out of the tissue paper customers used to wrap Christmas gifts.',
+      'Rollie Hall found decorative envelope lining papers from France at the company’s plant, and the store sold them for 10 cents a sheet.',
+      'The next Christmas, the sheets sold three for 25 cents and sold out again.',
+      'Two years after the first sale, the company was designing and manufacturing its own gift wrap.',
+      'A sellout during a shortage proved little; selling out again the next year showed the paper was a product.',
+    ],
+    chapters: [
+      { time: '0:00', label: 'Out of wrapping tissue' },
+      { time: '0:09', label: 'The Hall brothers’ shop' },
+      { time: '0:35', label: 'Rollie’s substitute' },
+      { time: '0:51', label: '10 cents a sheet' },
+      { time: '1:05', label: 'Why one Christmas proved little' },
+      { time: '1:15', label: 'Three sheets for a quarter' },
+      { time: '1:24', label: 'Making its own gift wrap' },
+      { time: '1:43', label: 'From the envelope to the gift' },
+    ],
+    sources: [
+      {
+        label: 'Hallmark Proudly Celebrates 100 Years in Gift Wrap (Hallmark Corporate)',
+        date: 'Checked December 13, 2026',
+        href: 'https://corporate.hallmark.com/hallmark-news/100-years-in-gift-wrap/',
+        note: 'The 1917 tissue shortage at the Hall Brothers’ Kansas City store, the French envelope lining papers from the plant, 10 cents a sheet, and three for 25 cents the next year.',
+      },
+      {
+        label: 'Laura Spencer, “100 years ago, holiday presents didn’t always look great, but Kansas City’s Hallmark fixed that” (KCUR)',
+        date: 'December 15, 2017',
+        href: 'https://www.kcur.org/arts-life/2017-12-15/100-years-ago-holiday-presents-didnt-always-look-great-but-kansas-citys-hallmark-fixed-that',
+        note: 'J.C. Hall asking his older brother Rollie for a substitute, and the company designing and manufacturing its own gift wrap two years later.',
+      },
+    ],
+    sourcesNote:
+      'The envelope liner is illustrated, and the modern footage is illustrative, not Hallmark’s store or plant. The historic Kansas City photograph is from the Harry S. Truman Library & Museum.',
+    related: [
+      {
+        href: '/videos/cyber-monday-press-release-origin',
+        title: 'The Press Release Behind Cyber Monday',
+        note: 'Another holiday shopping habit that started with a small business decision.',
+      },
+      {
+        href: '/videos/hersheys-kiss-paper-plume',
+        title: 'Why Every Hershey’s Kiss Has That Little Paper Flag',
+        note: 'Another piece of paper that turned out to be part of the product.',
+      },
+    ],
+    credits:
+      'Historic Kansas City photograph from the Harry S. Truman Library & Museum (64-540, public domain). Modern illustrative footage by Roman Odintsov, whiterecord, Tima Miroshnichenko, Gustavo Fring and Ron Lach via Pexels. The envelope liner is illustrated. Music: “Oh, Christmas Tree” by Kevin MacLeod (incompetech.com), CC BY 4.0, trimmed and mixed. Paper sound: Joseph Sardin / BigSoundBank (CC0). The AI-assisted thumbnail is a modern editorial illustration. Narration uses Robert Hu’s authorized AI voice.',
+    feature: {
+      eyebrow: 'Featured Video',
+      title: 'How Hallmark Turned an Envelope Into Christmas Wrapping Paper',
+      description:
+        'In 1917, a Kansas City shop ran out of wrapping tissue and sold envelope liners instead. Why the second Christmas, not the first, told the Hall brothers they had a product.',
+      cta: 'Watch the video',
+    },
+  },
+  {
+    slug: 'chick-fil-a-pressure-fryer',
+    youtubeId: 'DX_J0v9YqMc',
+    youtubeTitle: 'How Chick-fil-A Made Fried Chicken as Fast as a Burger',
+    h1: 'How Chick-fil-A Made Fried Chicken as Fast as a Burger',
+    seoTitle: 'How a Pressure Fryer Made Chick-fil-A’s Sandwich Fast',
+    metaDescription:
+      'Truett Cathy put fried chicken on a burger’s clock with a pressure fryer. How Chick-fil-A went from a 10-stool diner to a 384-square-foot mall counter.',
+    dek: 'A pressure fryer put fried chicken on a burger’s clock. The harder problem was making the same sandwich when someone else was cooking.',
+    uploadDate: '2026-12-09T16:00:31-08:00',
+    duration: 'PT2M9S',
+    durationLabel: '2 min',
+    topic: 'Retail strategy',
+    subject: 'Chick-fil-A pressure fryer',
+    thumbnail: '/images/videos/chick-fil-a-pressure-fryer.jpg',
+    thumbnailAlt: 'Video thumbnail: Robert Hu leans on a diner counter behind a steel pressure fryer, with a chicken sandwich on a Chick-fil-A wrapper in front, under the words 4 Minutes?',
+    sections: [
+      {
+        paragraphs: [
+          'Before Chick-fil-A had a restaurant of its own, it had a diner with ten stools and four booths. A pressure fryer put its fried chicken on a burger’s clock. The harder problem came later: making the same sandwich when someone else was behind the counter.',
+        ],
+      },
+      {
+        heading: 'Ten stools and four booths',
+        paragraphs: [
+          'In 1946, Truett Cathy and his brother Ben opened the Dwarf Grill, later renamed the Dwarf House, in Hapeville, Georgia, across from the Ford assembly plant and near the Atlanta airport. The 1946 building had 10 stools and 4 booths. It stayed open 24 hours a day, six days a week, to serve Ford workers coming off different shifts.',
+          'That kitchen had to get good at feeding people who did not have all day.',
+        ],
+      },
+      {
+        heading: 'Too big for the tray',
+        paragraphs: [
+          'Years later, according to Chick-fil-A, a local poultry supplier that an airline had asked for boneless, skinless chicken breasts sized for in-flight meal trays ended up with pieces that missed the airline’s size requirements. It asked Cathy whether he could use them. Too big for a tray, they were about right for a bun.',
+        ],
+      },
+      {
+        heading: 'What the pressure fryer changed',
+        paragraphs: [
+          'A good sandwich still had to keep up with a burger at lunch. Cathy remembered his mother covering her frying pan with a heavy lid to trap heat and moisture, and tried cooking the boneless breasts under pressure. A regular fryer is open. A pressure fryer seals, so steam builds pressure as the chicken cooks.',
+          'Chick-fil-A says his commercial pressure cooker could cook the breast in four minutes, and the Atlanta History Center describes it as matching the time it took to cook a fast-food hamburger. That is time in the fryer, not time from the register to the customer. It was fast enough to cook each piece to order instead of a batch ahead of time. Cathy settled on his recipe in 1964.',
+        ],
+      },
+      {
+        heading: 'Why licensing was not enough',
+        paragraphs: [
+          'Before there was a Chick-fil-A restaurant, Cathy sold the sandwich as a licensed product through other restaurants. A local poultry supplier provided the meat and Cathy provided the recipe. But he could not make sure every kitchen cooked it the way the Dwarf House did.',
+        ],
+      },
+      {
+        heading: 'The first mall counter',
+        paragraphs: [
+          'In November 1967, he opened the first Chick-fil-A restaurant at Atlanta’s Greenbriar Mall. It was 384 square feet. To run it, he chose Doris Williams, who had been running a school cafeteria. She became the chain’s first Operator.',
+          'Cathy did not need to cook every sandwich himself. He needed a kitchen that would make it the same way when he was not there.',
+        ],
+      },
+      {
+        heading: 'Back to the lid',
+        paragraphs: [
+          'The pressure fryer did not invent the chicken sandwich. It put fried chicken on the same clock as a burger, and a piece of chicken too big for an airline tray became something a whole restaurant could be built around.',
+        ],
+      },
+    ],
+    takeaways: [
+      'Truett and Ben Cathy opened the Dwarf Grill in Hapeville, Georgia, in 1946: 10 stools and 4 booths, open 24 hours a day, six days a week, for Ford plant shifts.',
+      'An airline’s poultry supplier had boneless breasts that missed the in-flight tray size requirements, and Cathy took them.',
+      'A commercial pressure cooker cooked the boneless breast in about four minutes, roughly the time a fast-food hamburger took.',
+      'Licensing the sandwich to other restaurants could not guarantee they cooked it the same way.',
+      'The first Chick-fil-A opened in November 1967 at Greenbriar Mall: 384 square feet, run by Doris Williams, who had been running a school cafeteria.',
+    ],
+    chapters: [
+      { time: '0:00', label: 'The lid' },
+      { time: '0:11', label: 'Ten stools and four booths' },
+      { time: '0:37', label: 'From airline tray to bun' },
+      { time: '0:55', label: 'What the pressure fryer changed' },
+      { time: '1:15', label: 'Why licensing the sandwich wasn’t enough' },
+      { time: '1:30', label: 'The first mall counter and Doris Williams' },
+      { time: '1:50', label: 'Back to the lid' },
+    ],
+    sources: [
+      {
+        label: 'Chick-fil-A (Atlanta History Center, Atlanta in 50 Objects)',
+        date: 'Checked December 13, 2026',
+        href: 'https://www.atlantahistorycenter.com/exhibitions/atlanta-in-50-objects/chick-fil-a/',
+        note: 'The 1946 Hapeville diner, its 24-hour, six-day schedule for Ford shifts, the pressure fryer matching a hamburger’s cook time, and the 1967 Greenbriar Mall opening.',
+      },
+      {
+        label: 'Chick-fil-A: A Profile in Georgia’s Business History (Georgia Historical Society)',
+        date: '2023',
+        href: 'https://www.georgiahistory.com/wp-content/uploads/2023/10/Chick-fil-A-Profile-Case-Study-6-29-23-1.pdf#page=3',
+        note: 'Ben Cathy as co-founder, the 1964 recipe, licensing the sandwich through other restaurants, and Doris Williams as the first Operator.',
+      },
+      {
+        label: 'The birth of the Chick-fil-A Chicken Sandwich (Chick-fil-A)',
+        date: 'Checked December 13, 2026',
+        href: 'https://www.chick-fil-a.com/stories/inside-chick-fil-a/the-original-chick-fil-a-chicken-sandwich',
+        note: 'The airline supplier’s oversized breasts and the commercial pressure cooker that cooked one in four minutes.',
+      },
+      {
+        label: 'The Dwarf House (Chick-fil-A)',
+        date: 'Checked December 13, 2026',
+        href: 'https://www.chick-fil-a.com/about/s-truett-cathy-brand-restaurants/dwarf-grill',
+        note: 'The 1946 building’s 10 stools and 4 booths.',
+      },
+      {
+        label: 'Where was Chick-fil-A’s first restaurant? (Chick-fil-A)',
+        date: 'Checked December 13, 2026',
+        href: 'https://www.chick-fil-a.com/customer-support/who-we-are/our-restaurants/where-was-chick-fil-as-first-restaurant',
+        note: 'The 384-square-foot Greenbriar Mall restaurant.',
+      },
+    ],
+    sourcesNote:
+      'The four-minute figure is fryer cook time as Cathy recalled it, not a current order time. Kitchen and airport footage is illustrative, not archival Chick-fil-A footage, and the pressure seal is shown with an original diagram.',
+    related: [
+      {
+        href: '/videos/five-guys-fry-bag',
+        title: 'Why Five Guys Ditched the Fry Cup',
+        note: 'Another fast-food detail that changed how the food is cooked and served.',
+      },
+      {
+        href: '/videos/dutch-bros-escape-lane',
+        title: 'Why Dutch Bros Built an Escape Lane for Coffee',
+        note: 'Another restaurant built around how fast an order can move.',
+      },
+    ],
+    credits:
+      'Chick-fil-A chicken sandwich photo by J. Reed, cropped, CC BY-SA 2.0. Hapeville Dwarf House, 2015, by Nicolas Henderson, cropped, CC BY 2.0. Greenbriar Mall, 2009, by Clinton Steeds, cropped and color adjusted, CC BY 2.0. Ford Atlanta Assembly, 2007, by Bull-Doser, public domain. Additional illustrative footage from Pexels. Original score, foley and illustrations. Narration uses Robert Hu’s own saved voice model.',
+    feature: {
+      eyebrow: 'Featured Video',
+      title: 'How Chick-fil-A Made Fried Chicken as Fast as a Burger',
+      description:
+        'A pressure fryer put fried chicken on a burger’s clock. Why the harder problem for Chick-fil-A was making the same sandwich when someone else was cooking.',
+      cta: 'Watch the video',
+    },
+  },
+  {
     slug: 'candy-cane-hook-machine',
     youtubeId: 'wXSbxpbyrNI',
     youtubeTitle: 'How a Candy Cane Gets Its Hook',
@@ -8194,7 +8696,7 @@ export const VIDEOS: VideoEntry[] = [
 ]
 
 /** Slug of the video shown in the homepage Featured Video slot, or null to hide it. */
-export const FEATURED_VIDEO_SLUG: string | null = 'candy-cane-hook-machine'
+export const FEATURED_VIDEO_SLUG: string | null = 'times-square-ball-winch'
 
 export function getVideo(slug: string): VideoEntry | undefined {
   return VIDEOS.find((v) => v.slug === slug)
@@ -8243,6 +8745,10 @@ export type ShortEntry = {
 }
 
 export const SHORTS: ShortEntry[] = [
+  { youtubeId: 'ZGjUeqrpX3Q', title: 'Why Airlines Can Pay GE by the Flight Hour', uploadDate: '2026-12-12T14:00:06-08:00', durationLabel: '0:44', thumbnail: '/images/shorts/ZGjUeqrpX3Q.jpg', related: ['ge-aerospace-engine-services-after-sale'] },
+  { youtubeId: 'lCSywlV25fs', title: 'The Shipping Container That Barked', uploadDate: '2026-12-11T14:00:37-08:00', durationLabel: '1:04', thumbnail: '/images/shorts/lCSywlV25fs.jpg' },
+  { youtubeId: 'AbU_CiCzisQ', title: 'Your Next Beauty Counter Could Be ChatGPT', uploadDate: '2026-12-10T14:00:34-08:00', durationLabel: '0:52', thumbnail: '/images/shorts/AbU_CiCzisQ.jpg', related: ['loreal-chatgpt-beauty-counter'] },
+  { youtubeId: 'rv5xvzrzuJE', title: 'The Fryer That Made Chick-fil-A Fast', uploadDate: '2026-12-09T14:00:14-08:00', durationLabel: '0:32', thumbnail: '/images/shorts/rv5xvzrzuJE.jpg', related: ['chick-fil-a-pressure-fryer'] },
   { youtubeId: 'BwTUJlcrJmw', title: 'Why Target Moved Shipping Out of 18 Chicago Stores', uploadDate: '2026-12-08T14:00:38-08:00', durationLabel: '0:43', thumbnail: '/images/shorts/BwTUJlcrJmw.jpg', related: ['target-sortation-center-extra-stop'] },
   { youtubeId: 'HcBfUvrWmIo', title: 'Dutch Bros Has an Escape Lane for Coffee', uploadDate: '2026-12-07T14:00:24-08:00', durationLabel: '0:34', thumbnail: '/images/shorts/HcBfUvrWmIo.jpg', related: ['dutch-bros-escape-lane'] },
   { youtubeId: '7eRxnU0BVvM', title: 'Would You Trust a Used Samsung? Its 147-Check Promise', uploadDate: '2026-12-06T14:00:03-08:00', durationLabel: '0:52', thumbnail: '/images/shorts/7eRxnU0BVvM.jpg', related: ['samsung-certified-re-newed-phones'] },

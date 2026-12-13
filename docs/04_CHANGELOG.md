@@ -6,6 +6,52 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.34 - Videos: Times Square ball, wooden pallets, Hallmark gift wrap, Chick-fil-A pressure fryer (2026-12-13)
+
+**What changed.** In `src/lib/videos.ts`:
+- `/videos/times-square-ball-winch` ("How Times Square Lowers a 12,350-Pound
+  Ball in 60 Seconds", 4:46, Energy and infrastructure). Now the homepage
+  featured video (`FEATURED_VIDEO_SLUG`, was the candy cane page). Related:
+  Rockefeller Center tree and candy cane pages.
+- `/videos/wooden-pallet-forklift-gaps` ("The Wooden Pallet That Moves Your
+  Groceries", 5:27, Delivery and logistics). Related: Walmart store-ready
+  pallets and UPS Worldport pages.
+- `/videos/hallmark-envelope-liner-gift-wrap` ("How Hallmark Turned an
+  Envelope Into Christmas Wrapping Paper", 2:08, Retail strategy). No YouTube
+  chapters, so the eight chapters come from the transcript. Related: Cyber
+  Monday and Hershey's Kiss pages.
+- `/videos/chick-fil-a-pressure-fryer` ("How Chick-fil-A Made Fried Chicken as
+  Fast as a Burger", 2:09, Retail strategy). Related: Five Guys and Dutch Bros
+  pages.
+- Four Shorts added to the top of the row: "Why Airlines Can Pay GE by the
+  Flight Hour" (GE Aerospace page), "The Shipping Container That Barked" (no
+  related page), "Your Next Beauty Counter Could Be ChatGPT" (L'Oreal page) and
+  "The Fryer That Made Chick-fil-A Fast" (new Chick-fil-A page).
+- Eight thumbnails under `public/images/videos/` and `public/images/shorts/`.
+
+**Why.** Eight new uploads on the channel (December 9 to 12). Checks:
+Times Square Alliance (12,350 pounds, 12.5 feet, 5,280 crystals, 11:59 p.m.
+start, Jacob Starr's 1907 ball); KCI (20 subsections, daily raise and lower;
+KCI gives the diameter as 12 feet 5 inches, so the page says "about"); Thern
+(winch beneath the platform, 3/4-inch wire rope, grooved drum, line speed
+synced to the countdown); Royal Museums Greenwich (1833, 12:55, 12:58, 1 p.m.;
+currently out of service, so past tense). Raymond and House and Braun patents;
+Wabash DuraPlate dry van sheet (101-inch interior width); BioResources 2020
+study (35% of 513 million new pallets in 2016 were 48 by 40; 326 million
+recovered pallets). Hallmark corporate and KCUR (1917 shortage, Rollie Hall,
+French envelope linings, 10 cents, three for 25 cents, own gift wrap two years
+later). Atlanta History Center, Georgia Historical Society profile, and
+Chick-fil-A's sandwich, Dwarf House and first-restaurant pages (10 stools and
+4 booths, 24 hours six days, airline supplier, four minutes, 1964 recipe,
+licensing, Greenbriar Mall 384 square feet, Doris Williams).
+
+**Not verified.** The pallet video's 1944 pause in palletized shipments to
+Britain (Army CMH Pub 10-20, p. 395): the PDF returns 403 and no other copy was
+found. The page attributes it to the Army history and says the online copy
+could not be loaded. Approved by Robert as is. The video names Henny Penny as
+the fryer maker; Chick-fil-A's history says only "commercial pressure cooker",
+so the page names no brand.
+
 ## Release 2.33 - Search snippets and share image for the corrected UCP and Sparky ads posts (2026-12-12)
 
 **What changed.**
