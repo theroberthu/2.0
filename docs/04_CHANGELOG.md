@@ -58,7 +58,12 @@ Title tags are the search titles; canonicals are the page URLs; VideoObject
 JSON-LD carries 6, 7, 8 and 7 chapters; 0 dashes on the pages. The homepage
 features the Times Square page, `/videos` shows the four new Shorts, and the
 sitemap lists all four pages. IndexNow 200 for the four pages, `/videos` and
-`/`. Search Console indexing not requested.
+`/`. Search Console indexing not requested at deploy.
+
+**Search Console (2026-12-13).** All four pages were "URL is unknown to
+Google". Test Live URL passed for each (page can be indexed, video detected,
+breadcrumbs and video items valid), then indexing was requested for all four.
+`/videos` and `/` not requested.
 
 ## Release 2.33 - Search snippets and share image for the corrected UCP and Sparky ads posts (2026-12-12)
 
