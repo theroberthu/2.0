@@ -52,6 +52,14 @@ could not be loaded. Approved by Robert as is. The video names Henny Penny as
 the fryer maker; Chick-fil-A's history says only "commercial pressure cooker",
 so the page names no brand.
 
+**Live check (2026-12-13).** Commit 59d9d35 deployed. All four pages, `/videos`,
+`/`, the sitemap, the eight thumbnails and the ten related video pages 200.
+Title tags are the search titles; canonicals are the page URLs; VideoObject
+JSON-LD carries 6, 7, 8 and 7 chapters; 0 dashes on the pages. The homepage
+features the Times Square page, `/videos` shows the four new Shorts, and the
+sitemap lists all four pages. IndexNow 200 for the four pages, `/videos` and
+`/`. Search Console indexing not requested.
+
 ## Release 2.33 - Search snippets and share image for the corrected UCP and Sparky ads posts (2026-12-12)
 
 **What changed.**
