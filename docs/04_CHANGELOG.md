@@ -6,6 +6,48 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.35 - Lovesac AI wait advice and promo calendar article (2026-12-13)
+
+**What changed.** New operator article,
+`/blog/lovesac-ai-shoppers-wait-promo-calendar`. H1 "Lovesac Says AI Told
+Shoppers to Wait. What Has Your Promo Calendar Taught Them?"; search title
+"Lovesac Says AI Assistants Told Shoppers to Wait for 40% Off". Category GEO &
+SEO. 1,145 words, three internal links (the six-dimension framework, the Alexa
+for Shopping guide, Google Universal Cart), two external source links (the
+StockAnalysis call transcript and the Lovesac Q3 fiscal 2027 earnings release),
+one closing question. One eight-row audit table in a `table-wrapper`. No Key
+findings box, no chart. Share card SVG and PNG added. Insert script
+`scripts/insert-lovesac-ai-wait-promo-post.mjs`; draft record
+`Content/blog/lovesac-ai-shoppers-wait-promo-calendar.md`.
+
+**Argument.** On its December 10, 2026 call, Lovesac management said search
+tools and AI assistants advised shoppers to wait for its historical 40% off
+events after it cut entry prices and pulled back site-wide promotions. The
+piece treats that as management's explanation, not a measurement, and keeps
+the other cited factors in view. It separates an expected sale from an
+advertised offer and a delayed purchase from a lost one. It extends the GEO
+corpus: when a product is useful (the framework's WHEN) is not when it is worth
+buying, which past promotions answer. The buy, wait or switch audit logs the
+verdict, the evidence cited, the offer's date, scope and status, and whether
+the answer holds after the promotion changes, with a section on what it cannot
+measure.
+
+**Boundaries.** All call statements are paraphrased and attributed; no direct
+quotes, so no replay check was needed. AI is not said to have caused the
+decline, and the "75% of the decline" order value figure is not used. The
+prompts are labeled illustrative; no results are reported. No employer
+references.
+
+**Editorial.** Three senior-editor rounds. Round 2: the CFO's "delayed purchase"
+line was dropped as evidence (it referred to Q1 and Q2 events), the prompts
+became instructions with the switch prompt kept, and quotes became attributed
+paraphrase. Round 3: cut "though not at 40% off site-wide", replaced the order
+data limitation, made the audit diagnose what an assistant cites, and changed
+the conclusion's last clause. AI Commerce 2027: no change, and no tracker
+update. No sitemap code change (blog posts come from Supabase).
+
+---
+
 ## Release 2.34 - Videos: Times Square ball, wooden pallets, Hallmark gift wrap, Chick-fil-A pressure fryer (2026-12-13)
 
 **What changed.** In `src/lib/videos.ts`:
