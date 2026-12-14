@@ -51,6 +51,17 @@ release named three inputs." The reorder test's limits were made explicit. The
 Noibu link was skipped. AI Commerce 2027: no change. No sitemap code change
 (blog posts come from Supabase).
 
+**Live check (2026-12-14).** Commit 8731eba deployed, then the post was
+inserted (id 71463e23). The article, `/blog`, share card SVG and PNG, OG
+endpoint and the three linked articles all 200. Title tag and og:title are the
+search title; H1, canonical and Article JSON-LD headline match. 0 dashes and
+one question in the rendered body. All three source links and all three
+internal links are present. The round 2 timeline and reorder test wording is
+live, and "for the first time" is absent. At 375 px the page does not scroll
+sideways, and the long H1 wraps cleanly. The sitemap is built at deploy time, so
+this changelog commit's deploy adds the article to it. IndexNow 200 for the
+article and `/blog`. Search Console not requested (no instruction yet).
+
 ---
 
 ## Release 2.35 - Lovesac AI wait advice and promo calendar article (2026-12-13)
