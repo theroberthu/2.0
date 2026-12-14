@@ -6,6 +6,53 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.36 - Chipotle Cook to Needs and AI prep forecasting article (2026-12-14)
+
+**What changed.** New operator article,
+`/blog/chipotle-cook-to-needs-ai-prep-forecasting`. H1 "Chipotle Hired Its
+First VP of AI. The Bigger Story Is What Its Kitchens Do With a Forecast.";
+search title "Chipotle Cook to Needs: How Its AI Prep Forecast Reaches Crews",
+which is also the social title (the editor's choice). Category Digital
+Transformation. 1,189 words in the rendered body, three internal links (AI
+Won't Fix Broken Work, the Uber adoption article, approval throughput), three
+external source links (Chipotle's December 14, 2026 release, its September 27,
+2022 pilot release, and the Motley Fool transcript of the October 28, 2026
+earnings call), one closing question. No table, no Key findings box, no chart.
+Share card SVG and PNG added. Insert script
+`scripts/insert-chipotle-cook-to-needs-post.mjs`; draft record
+`Content/blog/chipotle-cook-to-needs-ai-prep-forecasting.md`.
+
+**Argument.** A forecast becomes useful when it changes a specific decision in
+an existing workflow. The piece breaks Cook to Needs into signals in (past
+restaurant demand, catering orders, same-day sales), guidance out (a quantity
+per ingredient) and the decision it changes (how much the crew preps). It lists
+what Chipotle has not disclosed about exceptions, overrides and outcomes. It
+maps the same structure onto a weekly ecommerce reorder and adds an eight-week
+reorder log, labeled as TRH's recommendation, not Chipotle's practice.
+
+**Boundaries.** The article does not say Ganssle led the rollout or that the
+tool is an agent. The comparison of high-adoption and low-adoption restaurants
+is reported as Chipotle's observation and called an association, not proof of
+causation, waste savings or ROI. The timeline keeps three things apart: the
+2022 PreciTaste pilot, the 2026 pilot (Q3, more than 500 restaurants by the
+October 28 call, national rollout then planned for early 2027), and the
+accelerated national rollout in December. The sources do not establish that
+2022 and 2026 were one implementation. The reorder log is presented as a way to
+review decisions, not proof that the forecast improved results, and stockout
+weeks are scored separately. Ganssle's prior employer is omitted under the no employer
+references rule.
+
+**Editorial.** Two senior-editor rounds. Round 1 left out the earnings call
+detail because it was then sourced only through Nation's Restaurant News. In
+round 2 the editor confirmed it. The call sentence was added as written,
+checked against the Motley Fool and Equibles transcripts, and linked to the
+Motley Fool copy. "Named for the first time" was softened to "the December
+release named three inputs." The reorder test's limits were made explicit. The
+Noibu link was skipped. AI Commerce 2027: no change. No sitemap code change
+(blog posts come from Supabase).
+
+---
+
 ## Release 2.35 - Lovesac AI wait advice and promo calendar article (2026-12-13)
 
 **What changed.** New operator article,
