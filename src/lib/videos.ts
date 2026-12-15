@@ -74,6 +74,266 @@ export function youtubeThumbnailUrl(id: string): string {
 
 export const VIDEOS: VideoEntry[] = [
   {
+    slug: 'golden-gate-bridge-zipper-truck',
+    youtubeId: 'fFudsinjwjo',
+    youtubeTitle: 'Why the Golden Gate Bridge Moves Its Lanes',
+    h1: 'Why the Golden Gate Bridge Moves Its Lanes',
+    seoTitle: 'Golden Gate Bridge Zipper Truck: How the Lanes Move',
+    metaDescription:
+      'The Golden Gate Bridge has six lanes and two rush hours. How a zipper truck shifts its concrete median about ten feet so four lanes can follow the commute.',
+    dek: 'Six lanes, two rush hours. A yellow truck lifts the concrete median, slides it about ten feet and sets it down, so the busier commute gets the extra lane.',
+    uploadDate: '2026-12-14T16:00:30-08:00',
+    duration: 'PT4M48S',
+    durationLabel: '5 min',
+    topic: 'Energy and infrastructure',
+    subject: 'Golden Gate Bridge lanes',
+    thumbnail: '/images/videos/golden-gate-bridge-zipper-truck.jpg',
+    thumbnailAlt: 'Video thumbnail: a yellow zipper truck straddling the concrete median on the Golden Gate Bridge, under the words 4 In. 2 Out.',
+    sections: [
+      {
+        paragraphs: [
+          'Watch the divider as a yellow truck drives along the Golden Gate Bridge. The concrete wall goes into the machine on one line and comes out on another, about ten feet over. The towers don’t move and the roadway doesn’t get wider. There are still six lanes. What changes is which direction two of them belong to.',
+        ],
+      },
+      {
+        heading: 'One bridge, two rush hours',
+        paragraphs: [
+          'San Francisco sits at the south end of the bridge and Marin County at the north. On a weekday morning, the heavier traffic heads south into the city. In the evening, it heads north. A fixed median would split the six lanes three and three, which is fair until your side is jammed and the other side is moving.',
+          'The bridge started reversing lanes on October 29, 1963. Lending a lane to the busier direction solved the capacity problem. It left a different one: what separates the cars once the lane has been lent.',
+        ],
+      },
+      {
+        heading: 'Before the concrete divider',
+        paragraphs: [
+          'For decades, the line between opposing traffic was a row of yellow plastic tubes, 19 inches tall and 4 inches wide, set by hand every 25 feet into sockets in the roadway. Crews moved the line several times a day by pulling the tubes and resetting them in another row of sockets.',
+          'The tubes showed drivers where to stay. They couldn’t stop a car from crossing into oncoming traffic. The bridge needed a divider that a car couldn’t easily cross and a crew could still move.',
+        ],
+      },
+      {
+        heading: 'The January 2015 installation',
+        paragraphs: [
+          'Over the weekend of January 10, 2015, the bridge closed to cars so crews could install a moveable median barrier. The Golden Gate Bridge District says it cost $30 million to design and install, with $20 million from state funds through the Metropolitan Transportation Commission.',
+          'The barrier is concrete and steel, but it isn’t one long piece. The district describes 3,517 interlocking units, each 32 inches tall and weighing 1,500 pounds, built just 12 inches wide to fit the bridge’s narrow lanes. The joints between them let the wall bend a little, like links in a heavy chain.',
+        ],
+      },
+      {
+        heading: 'How the zipper moves one section',
+        paragraphs: [
+          'Lindsay Corporation, which makes the system, describes it in its 2014 annual report as T-shaped concrete barriers joined by heavy-duty steel hinges, moved by a transfer machine with an inverted S-shaped conveyor. The conveyor lifts the barrier, carries it sideways and sets it back on the road. Lindsay’s order backlog that year included a $12.7 million order from the bridge district.',
+          'Follow one section. In front of the truck, it sits on the old line. For a moment it’s up inside the machine. Behind the truck, it’s back on the road about ten feet over. Section by section, the whole divider moves without anyone unpinning a block or lifting the wall at once. The district says a team of two bridge workers drives the truck, and a lane change typically takes about thirty minutes.',
+        ],
+      },
+      {
+        heading: 'The morning and evening lane flip',
+        paragraphs: [
+          'On weekday mornings, the barrier gives four lanes to traffic heading south into San Francisco and two to traffic heading north. During the day and on weekends, it usually sits at three each way. For the evening commute, it shifts to four lanes northbound.',
+          'Two lanes in the middle do the switching. In the morning, both can take you toward San Francisco. By the evening rush, both can take you toward Marin. Nothing was built between breakfast and dinner. The crew moved the line that decides which way those lanes run.',
+        ],
+      },
+      {
+        heading: 'What changes your drive',
+        paragraphs: [
+          'The towers are what everyone photographs. If you cross the bridge twice in one day, the part that shaped your trip may be a wall that moved ten feet.',
+        ],
+      },
+    ],
+    takeaways: [
+      'The Golden Gate Bridge has six lanes. On weekday mornings four carry traffic into San Francisco, and in the evening four carry traffic out.',
+      'Reversible lanes began on October 29, 1963. Until 2015, yellow plastic tubes set into roadway sockets separated the two directions.',
+      'The moveable median barrier, installed over the weekend of January 10, 2015, cost $30 million to design and install.',
+      'A zipper truck with an inverted S-shaped conveyor lifts the hinged barrier and sets it down about ten feet over.',
+      'Two bridge workers run the truck, and a lane change typically takes about thirty minutes.',
+    ],
+    chapters: [
+      { time: '0:00', label: 'The truck that moves a wall' },
+      { time: '0:41', label: 'One bridge, two rush hours' },
+      { time: '1:26', label: 'Before the concrete divider' },
+      { time: '2:18', label: 'The January 2015 installation' },
+      { time: '2:49', label: 'How the zipper moves one section' },
+      { time: '3:41', label: 'The morning and evening lane flip' },
+      { time: '4:23', label: 'What changes your drive' },
+    ],
+    sources: [
+      {
+        label: 'Moveable Median Barrier (Golden Gate Bridge District)',
+        date: 'Checked December 15, 2026',
+        href: 'https://www.goldengate.org/bridge/bridge-operations/moveable-median-barrier/',
+        note: 'The plastic tubes it replaced, the January 2015 installation and $30 million cost, the two-person zipper truck crew, the ten-foot offset, the thirty-minute lane change and the weekday lane configurations.',
+      },
+      {
+        label: 'Key Dates (Golden Gate Bridge District)',
+        date: 'Checked December 15, 2026',
+        href: 'https://www.goldengate.org/bridge/history-research/moments-events/key-dates/',
+        note: 'Reversible lanes from October 29, 1963, and the barrier’s 3,517 units, 32-inch height, 1,500-pound weight and 12-inch width.',
+      },
+      {
+        label: 'Lindsay Corporation Form 10-K for fiscal 2014 (SEC)',
+        date: 'Fiscal year ended August 31, 2014',
+        href: 'https://www.sec.gov/Archives/edgar/data/836157/000119312514372388/d805120d10k.htm',
+        note: 'The Road Zipper System’s hinged T-shaped barriers, the inverted S-shaped conveyor and the $12.7 million order from the bridge district.',
+      },
+    ],
+    sourcesNote:
+      'The zipper footage is a 2015 test recording and the installation footage is from January 10, 2015, both from Wikimedia Commons. The lane graphics explain a typical weekday pattern, not a recorded commute.',
+    related: [
+      {
+        href: '/videos/las-vegas-f1-temporary-bridge',
+        title: 'Why Las Vegas Builds This F1 Bridge, Then Takes It Apart',
+        note: 'Another piece of road infrastructure designed to change with the calendar.',
+      },
+      {
+        href: '/videos/dutch-bros-escape-lane',
+        title: 'Why Dutch Bros Built an Escape Lane for Coffee',
+        note: 'Another lane designed around which way the traffic needs to go.',
+      },
+    ],
+    credits:
+      'Zipper test footage and sound, 2015, by Eekim (CC0 1.0). Installation footage, January 10, 2015, by Frank Schulenburg (CC BY-SA 4.0), excerpted and labeled. 2012 traffic photo by Jerry Stratton / Capvideo (CC BY-SA 4.0), reframed and labeled; the adapted archive material is offered under CC BY-SA 4.0. Bridge context footage by ArtHouse Studio, Dimitri Baret and Tyler Francis via Pexels. The lane graphics explain a typical weekday pattern and are not an actual recorded commute. Original score and sound accents. Narration uses Robert Hu’s authorized AI voice. The thumbnail uses a real archival frame of the truck.',
+    feature: {
+      eyebrow: 'Featured Video',
+      title: 'Why the Golden Gate Bridge Moves Its Lanes',
+      description:
+        'Six lanes, two rush hours. A yellow truck lifts the Golden Gate Bridge’s concrete median and sets it down ten feet over, so the extra lane follows the commute.',
+      cta: 'Watch the video',
+    },
+  },
+  {
+    slug: 'penny-production-end-omega-auction',
+    youtubeId: 'LljES57Xy2o',
+    youtubeTitle: 'Why America Stopped Making Pennies',
+    h1: 'Why America Stopped Making Pennies',
+    seoTitle: 'Why the U.S. Stopped Making Pennies: 3 Cents to Make One',
+    metaDescription:
+      'A penny cost the U.S. Mint 3.02 cents in fiscal 2025. Why production stopped, how cash rounding works at the register, and why the last set sold for $800,000.',
+    dek: 'A penny is worth one cent. In 2025 it cost the Mint about three. Then the very last set sold for $800,000.',
+    uploadDate: '2026-12-13T16:00:00-08:00',
+    duration: 'PT4M56S',
+    durationLabel: '5 min',
+    topic: 'Manufacturing',
+    subject: 'The penny',
+    thumbnail: '/images/videos/penny-production-end-omega-auction.jpg',
+    thumbnailAlt: 'Video thumbnail: a 2025 Lincoln penny standing on a dark table beside the words 3¢ to make.',
+    sections: [
+      {
+        paragraphs: [
+          'A penny has three prices. The one on its back says one cent. The one at the factory, in the U.S. Mint’s fiscal 2025 annual report, was 3.02 cents. And at the end of the run, one auction lot of pennies sold for $800,000. All three numbers are right.',
+        ],
+      },
+      {
+        heading: 'What a penny is made of',
+        paragraphs: [
+          'Before it’s a penny, it’s a plain metal disk with no Lincoln, no shield and nothing to say it’s worth a cent. A press adds that later. The first American cents, made in 1793, were larger than today’s coin and made of pure copper, and the Mint changed the recipe more than once after that.',
+          'In 1982, rising copper prices forced another change. The Mint kept the copper color and swapped most of what was underneath for zinc. It now lists the penny as copper-plated zinc: 2.5 percent copper, the rest zinc. The coin still looked like a penny at the register, and the metal got cheaper.',
+        ],
+      },
+      {
+        heading: 'The factory’s math',
+        paragraphs: [
+          'Cheaper metal didn’t change what the Mint could charge for the finished coin. A blank still has to be rimmed, struck, counted and shipped, and every step costs money. A bakery can raise the price of bread when flour gets expensive. The Mint can’t decide that a penny is now worth two cents. One cent isn’t a suggested price. It’s the job.',
+          'In fiscal 2025, the Mint says, a penny cost 3.02 cents to produce and distribute, down from 3.69 cents the year before. Its annual report says the unit cost was above face value for the 20th consecutive fiscal year. That year the Mint shipped about 4.8 billion pennies worth $48.3 million, at a gross cost of $143.9 million.',
+        ],
+      },
+      {
+        heading: 'The last circulating strike',
+        paragraphs: [
+          'On November 12, 2025, at the Mint’s Philadelphia facility, U.S. Treasurer Brandon Beach struck the final penny for general circulation, ending a 232-year production run. Nobody had to empty a cash drawer. The Mint said the pennies already in circulation, an estimated 300 billion, remain legal tender, and that it would keep making pennies in limited numbers for collectors.',
+          'A year later, the Common Cents Act, enacted on November 20, 2026, put the stop into law. It directs the Treasury to stop producing pennies for general circulation, still allows pennies made for collectors, and keeps every penny already issued as legal tender.',
+        ],
+      },
+      {
+        heading: 'The checkout without exact change',
+        paragraphs: [
+          'The law also covers the register. If exact change can’t be given in a cash sale, the seller may round the total, including tax, to the nearest five cents: totals ending in 1, 2, 6 or 7 cents round down, and totals ending in 3, 4, 8 or 9 round up. A $10.03 cash total can become $10.05, and $10.02 can become $10.00. Card, check and electronic payments aren’t rounded.',
+          'The rounding applies to the final total, not to each price on the shelf, so nobody has to relabel every 99-cent item. The law also says no one is required to round.',
+        ],
+      },
+      {
+        heading: 'The final auction lot',
+        paragraphs: [
+          'To mark the end of circulating production, the Mint offered 232 three-coin sets through Stack’s Bowers Galleries. Each held a 2025 penny from Philadelphia, a 2025-D penny from Denver and a penny struck in 24-karat gold, all with a small omega mark, the last letter of the Greek alphabet. The Mint didn’t need to write “last” on the coin.',
+          'The December 2025 sale totaled more than $16.76 million. Set #232, the final lot, held the last circulating pennies struck at Philadelphia and Denver, the final gold omega penny and the three sets of canceled dies used for the series. It sold for $800,000, which the auction house says is a record for a modern U.S. numismatic item.',
+        ],
+      },
+      {
+        heading: 'What makes the last one valuable',
+        paragraphs: [
+          'The penny in your junk drawer is still worth exactly what it says. The one in the auction case came with something yours didn’t: a place in line. For more than two centuries, the Mint’s job was to make each penny as ordinary as the last. Once it stopped, being last was the valuable part.',
+        ],
+      },
+    ],
+    takeaways: [
+      'The U.S. Mint’s fiscal 2025 annual report puts the cost to produce and distribute a penny at 3.02 cents, down from 3.69 cents in fiscal 2024.',
+      'Fiscal 2025 was the 20th consecutive fiscal year the penny’s unit cost exceeded its face value.',
+      'The final circulating penny was struck in Philadelphia on November 12, 2025. Pennies already issued remain legal tender.',
+      'The Common Cents Act, enacted November 20, 2026, lets sellers round cash totals to the nearest five cents when exact change isn’t available. Card payments aren’t rounded.',
+      'Set #232 of the omega pennies, with the canceled dies, sold for $800,000 in a Stack’s Bowers auction that totaled more than $16.76 million.',
+    ],
+    chapters: [
+      { time: '0:00', label: 'One coin, three prices' },
+      { time: '0:29', label: 'What a penny is made of' },
+      { time: '1:19', label: 'The factory’s math' },
+      { time: '2:22', label: 'The last circulating strike' },
+      { time: '2:51', label: 'The checkout without exact change' },
+      { time: '3:25', label: 'The final auction lot' },
+      { time: '4:18', label: 'What makes the last one valuable' },
+    ],
+    sources: [
+      {
+        label: 'Fiscal Year 2025 Annual Report (U.S. Mint)',
+        date: 'Fiscal year 2025',
+        href: 'https://www.usmint.gov/content/dam/usmint/reports/2025-annual-report.pdf',
+        note: 'The 3.02-cent unit cost and the 20th consecutive year above face value (report page 10), and penny shipments, value and gross cost for 2025 and 2024.',
+      },
+      {
+        label: 'Penny (U.S. Mint)',
+        date: 'Checked December 15, 2026',
+        href: 'https://www.usmint.gov/learn/coins-and-medals/circulating-coins/penny',
+        note: 'The 1793 pure copper cent, today’s copper-plated zinc composition and the 232 omega sets.',
+      },
+      {
+        label: 'Ceremonial strike for the final circulating one-cent coin (U.S. Mint)',
+        date: 'November 12, 2025',
+        href: 'https://www.usmint.gov/news/press-releases/united-states-mint-hosts-historic-ceremonial-strike-for-final-production-of-the-circulating-one-cent-coin',
+        note: 'The Philadelphia strike, the 232-year run, legal tender status, the 300 billion pennies in circulation and continued collector production.',
+      },
+      {
+        label: 'Common Cents Act, Public Law 119-143 (GovInfo)',
+        date: 'November 20, 2026',
+        href: 'https://www.govinfo.gov/content/pkg/PLAW-119publ143/pdf/PLAW-119publ143.pdf',
+        note: 'Ending circulating production, legal tender status and the cash rounding rules.',
+      },
+      {
+        label: 'Last Omega Pennies Sell for Over $16.76 Million (Stack’s Bowers Galleries)',
+        date: 'December 12, 2025',
+        href: 'https://stacksbowers.com/sbpressreleases/last-omega-pennies-sell-for-over-16-76-million-in-stacks-bowers-galleries-auction/',
+        note: 'The 232 three-coin sets, the omega mark, the canceled dies and set #232’s $800,000 price.',
+      },
+    ],
+    sourcesNote:
+      'The production footage is U.S. Mint archival video of quarter production, not the final penny strike. Checkout, counting and coin footage is illustrative.',
+    related: [
+      {
+        href: '/videos/costco-membership-fee-hot-dog',
+        title: 'Why Costco Wants You to Remember $1.50',
+        note: 'Another price that stays fixed while the cost behind it moves.',
+      },
+      {
+        href: '/videos/soda-can-stay-on-tab',
+        title: 'Why Soda Can Tabs Stay On',
+        note: 'Another small piece of everyday metal shaped by a decision most people never see.',
+      },
+    ],
+    credits:
+      'U.S. Mint archival video shows quarter production, not the final penny strike. 1793 cent photograph by Jaclyn Nash, National Numismatic Collection, National Museum of American History. Modern cent and omega detail images from the U.S. Mint. Tabletop and macro video by Tima Miroshnichenko, counting video by Dziana Hasanbekava and checkout footage via Pexels. Coin sounds by Breviceps and cash register by cognito perceptu, both CC0. Original score and sound mix. Narration uses Robert Hu’s authorized AI voice. The thumbnail uses a real U.S. Mint penny photograph in an editorial composite.',
+    feature: {
+      eyebrow: 'Featured Video',
+      title: 'Why America Stopped Making Pennies',
+      description:
+        'A penny cost the Mint 3.02 cents to make in 2025. Follow it from the factory to the checkout to the auction where the last set sold for $800,000.',
+      cta: 'Watch the video',
+    },
+  },
+  {
     slug: 'times-square-ball-winch',
     youtubeId: 'hfiKy_7nN48',
     youtubeTitle: 'How Times Square Lowers a 12,350-Pound Ball in 60 Seconds',
@@ -8696,7 +8956,7 @@ export const VIDEOS: VideoEntry[] = [
 ]
 
 /** Slug of the video shown in the homepage Featured Video slot, or null to hide it. */
-export const FEATURED_VIDEO_SLUG: string | null = 'times-square-ball-winch'
+export const FEATURED_VIDEO_SLUG: string | null = 'golden-gate-bridge-zipper-truck'
 
 export function getVideo(slug: string): VideoEntry | undefined {
   return VIDEOS.find((v) => v.slug === slug)
@@ -8745,6 +9005,8 @@ export type ShortEntry = {
 }
 
 export const SHORTS: ShortEntry[] = [
+  { youtubeId: 'Ljsw_Acclp8', title: 'Samsung’s $489 Starting Price Isn’t Profit', uploadDate: '2026-12-14T14:00:15-08:00', durationLabel: '0:57', thumbnail: '/images/shorts/Ljsw_Acclp8.jpg', related: ['samsung-certified-re-newed-phones'] },
+  { youtubeId: '-fER-_732GQ', title: 'Instacart’s $55M to $80M AI Cart Exit Estimate', uploadDate: '2026-12-13T14:00:39-08:00', durationLabel: '0:50', thumbnail: '/images/shorts/-fER-_732GQ.jpg', related: ['instacart-caper-cart-wind-down'] },
   { youtubeId: 'ZGjUeqrpX3Q', title: 'Why Airlines Can Pay GE by the Flight Hour', uploadDate: '2026-12-12T14:00:06-08:00', durationLabel: '0:44', thumbnail: '/images/shorts/ZGjUeqrpX3Q.jpg', related: ['ge-aerospace-engine-services-after-sale'] },
   { youtubeId: 'lCSywlV25fs', title: 'The Shipping Container That Barked', uploadDate: '2026-12-11T14:00:37-08:00', durationLabel: '1:04', thumbnail: '/images/shorts/lCSywlV25fs.jpg' },
   { youtubeId: 'AbU_CiCzisQ', title: 'Your Next Beauty Counter Could Be ChatGPT', uploadDate: '2026-12-10T14:00:34-08:00', durationLabel: '0:52', thumbnail: '/images/shorts/AbU_CiCzisQ.jpg', related: ['loreal-chatgpt-beauty-counter'] },

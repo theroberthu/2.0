@@ -6,6 +6,41 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.37 - Videos: Golden Gate Bridge zipper truck, the end of the penny (2026-12-15)
+
+**What changed.** In `src/lib/videos.ts`:
+- `/videos/golden-gate-bridge-zipper-truck` ("Why the Golden Gate Bridge Moves
+  Its Lanes", 4:48, Energy and infrastructure). Now the homepage featured video
+  (`FEATURED_VIDEO_SLUG`, was the Times Square page). Related: Las Vegas F1
+  bridge and Dutch Bros escape lane pages.
+- `/videos/penny-production-end-omega-auction` ("Why America Stopped Making
+  Pennies", 4:56, Manufacturing). Related: Costco $1.50 and soda can tab pages.
+- Two Shorts added to the top of the row: "Samsung's $489 Starting Price Isn't
+  Profit" (Samsung page) and "Instacart's $55M to $80M AI Cart Exit Estimate"
+  (Instacart Caper Cart page).
+- Four thumbnails under `public/images/videos/` and `public/images/shorts/`.
+
+**Why.** Four new uploads on the channel (December 13 and 14). Checks: Golden
+Gate Bridge District moveable median barrier page (19-inch plastic tubes every
+25 feet, January 10, 2015 installation, $30 million with $20 million in state
+funds, two-person zipper truck, about ten feet, about thirty minutes, 4/2
+morning, 3/3 midday and weekends, 4/2 evening) and key dates (reversible lanes
+October 29, 1963; 3,517 units, 32 inches tall, 1,500 pounds, 12 inches wide);
+Lindsay Corporation fiscal 2014 10-K (hinged T-shaped barriers, inverted
+S-shaped conveyor, $12.7 million Golden Gate order). U.S. Mint FY2025 annual
+report (3.02 cents unit cost and 20th consecutive fiscal year above face value
+on report page 10; 4,765 million pennies shipped, $48.3 million value, $143.9
+million gross cost; FY2024 3.69 cents); Mint penny page (1793 pure copper,
+copper-plated zinc, 232 sets); Mint November 12, 2025 final strike release;
+Common Cents Act, Public Law 119-143, November 20, 2026 (rounding rules, no
+rounding for card payments, legal tender); Stack's Bowers December 12, 2025
+release (232 three-coin sets, omega mark, set #232 with canceled dies at
+$800,000, sale over $16.76 million).
+
+**Not in the cited sources.** The penny video's 1982 switch to zinc because of
+copper prices. Coin references agree on 1982; the page states it plainly.
+Shipped as is after Robert's review.
+
 ## Release 2.36 - Chipotle Cook to Needs and AI prep forecasting article (2026-12-14)
 
 **What changed.** New operator article,
