@@ -41,6 +41,14 @@ $800,000, sale over $16.76 million).
 copper prices. Coin references agree on 1982; the page states it plainly.
 Shipped as is after Robert's review.
 
+**Live check (2026-12-15).** Commit d6ee9c2 deployed in about 50 seconds. Both
+pages, `/videos`, `/`, the sitemap, the four thumbnails and the six related
+video pages 200. Title tags are the search titles; canonicals are the page
+URLs; VideoObject JSON-LD carries 7 chapters on each page; 0 dashes on the
+pages. The homepage features the Golden Gate page, `/videos` shows the two new
+Shorts, and the sitemap lists both pages. IndexNow 200 for both pages,
+`/videos` and `/`. Search Console indexing not requested at deploy.
+
 ## Release 2.36 - Chipotle Cook to Needs and AI prep forecasting article (2026-12-14)
 
 **What changed.** New operator article,
