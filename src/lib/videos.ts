@@ -4075,8 +4075,8 @@ export const VIDEOS: VideoEntry[] = [
     durationLabel: '3 min',
     topic: 'Retail strategy',
     subject: 'Chipotle Chipotlane',
-    thumbnail: '/images/videos/chipotle-chipotlane-pickup-lane.jpg',
-    thumbnailAlt: 'Video thumbnail: Robert Hu beside a pickup window where a hand passes out a paper bag with a Chipotle logo, under the words No Orders. Just Pickup. An editorial composite; the handoff is illustrative.',
+    thumbnail: '/images/videos/chipotle-chipotlane-pickup-lane-v2.jpg',
+    thumbnailAlt: 'Illustrated Chipotle drive-thru pickup: a branded paper bag is handed through a car window as the customer holds a phone, with the words No Ordering?',
     sections: [
       {
         paragraphs: [
@@ -4189,7 +4189,7 @@ export const VIDEOS: VideoEntry[] = [
       },
     ],
     credits:
-      'Written by Robert Hu; narration uses his authorized AI voice clone. Chipotle press photos of Olathe, Kansas (2024) and the Cuyahoga Falls, Ohio Digital Kitchen prototype (2021) appear briefly, annotated, during direct design analysis. Preparation and phone footage are licensed Pexels illustrations, not Chipotle kitchens, staff, products or app. Workflow graphics are conceptual, not measured wait-time data. Restaurant photos by Rick Obst (Albany, Oregon, July 2026), CC BY 4.0, cropped, darkened and annotated, are general brand context, not a verified Chipotlane. The thumbnail is an editorial composite with Robert’s portrait; the pickup handoff is illustrative. Music: “Filaments” by Scott Buckley, CC BY 4.0. Independent commentary; no sponsorship or endorsement implied.',
+      'Written by Robert Hu; narration uses his authorized AI voice clone. Chipotle press photos of Olathe, Kansas (2024) and the Cuyahoga Falls, Ohio Digital Kitchen prototype (2021) appear briefly, annotated, during direct design analysis. Preparation and phone footage are licensed Pexels illustrations, not Chipotle kitchens, staff, products or app. Workflow graphics are conceptual, not measured wait-time data. Restaurant photos by Rick Obst (Albany, Oregon, July 2026), CC BY 4.0, cropped, darkened and annotated, are general brand context, not a verified Chipotlane. The thumbnail is an AI-assisted editorial illustration of a Chipotlane pickup handoff. Music: “Filaments” by Scott Buckley, CC BY 4.0. Independent commentary; no sponsorship or endorsement implied.',
     feature: {
       eyebrow: 'Featured Video',
       title: 'Why Chipotle Built a Drive-Thru That Won’t Take Your Order',
