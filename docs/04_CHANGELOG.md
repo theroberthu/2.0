@@ -6,6 +6,37 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.38 - Personal Agent Protocol corrections and the Adobe agent tools article (2026-12-16)
+
+**What changed.**
+- New article: `/blog/adobe-personal-agent-optimization-business-agent` ("Adobe's
+  New AI Commerce Tools Show Why Being Recommended Is Not Enough"), with cover.
+- `/blog/personal-agent-protocol-ai-commerce`: dated version 1.0 update and eight
+  corrected passages, plus excerpt and meta description. H1, search title, slug
+  and original publication date unchanged.
+- `/ai-commerce-2027`: five outdated protocol references corrected (Shift 03,
+  Shift 05 evidence and limits, watchlist note, Sierra tracker entry), a visible
+  correction note, one Adobe tracker entry, two Shift 05 sources. Page date and
+  sitemap date moved to 2026-12-16. Protected sentence, thesis, shift titles and
+  the watchlist status (Partly) unchanged.
+
+**Why.** The page and the October article still described the protocol as
+unpublished or not in production. Sierra announced 1.0 on November 13 and
+Shopify staff confirmed the same day that its online stores serve the protocol
+file. The corrections separate available, implemented and used: live 1.0 files
+were found on adobe.com, Allbirds, SKIMS and Kith on December 16 (Mercury was on
+0.4), and no published sessions, orders or sales through the protocol were found.
+
+**Limits.** The Shopify evidence is a staff forum thread, not documentation.
+Adobe availability rests on TechTarget; Adobe's own release notes (December 11)
+still mark agent features as early access. Adobe's error figures are not used as
+evidence for any shift. BrightEdge figures were removed at editorial review.
+
+**Follow-ups.** Update the watchlist if Shopify ships protocol order attribution
+or anyone publishes usage. Search Console indexing requests not made.
+
+---
+
 ## Release 2.37 - Videos: Golden Gate Bridge zipper truck, the end of the penny (2026-12-15)
 
 **What changed.** In `src/lib/videos.ts`:

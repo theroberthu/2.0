@@ -10,7 +10,7 @@
  */
 
 export const PUBLISHED = '2026-09-21'
-export const LAST_UPDATED = '2026-12-04'
+export const LAST_UPDATED = '2026-12-16'
 export const READING_MINUTES = 25
 
 export const HEADLINE = 'AI Commerce 2027'
@@ -53,6 +53,7 @@ export const UPDATE_NOTES: string[] = [
   "Agent trust rules started being enforced. Amazon blocked Meta's Muse agent in September, saying the agent did not identify itself. Meta and Sierra announced Personal Agent Protocol, which separates what a customer lets an agent do from what a business allows. Mastercard began testing a score for whether a transaction was initiated by an agent. In November, Walmart let the same Muse agent shop under limits the customer sets in a Walmart account. The questions this report asked in September are now being answered in production, often by turning agents away.",
   "Measurement covers only half the journey. Google shipped transaction reporting for UCP checkout that starts at the Buy click, alongside Search Console reporting that shows impressions in AI surfaces with no queries or clicks. Purchases are starting to be measured. What the AI looked at and rejected is not.",
   "One correction: the original edition described WebMCP as a draft standard behind a browser flag. Shopify had already shipped WebMCP tools across every Liquid storefront six weeks earlier.",
+  "A second correction: the November 24 update said Personal Agent Protocol was not yet in production and that I could not find an implementation. Shopify had already switched it on for its online stores on November 13. The protocol is available. I have found no published figures on its use.",
   "The opening line still holds. Infrastructure exists. Adoption evidence does not. Usage of AI shopping assistants is large and published. The share of orders placed by agents is still not. The only count so far came from DoorDash in October: \"several hundred orders in total\" from third-party agents, which its chief executive called \"a fairly low use case.\""
 ]
 
@@ -366,7 +367,7 @@ export const SHIFTS: Shift[] = [
       "UCP and OpenAI's Agentic Commerce Protocol define the transaction layer between agent platforms and merchants."
     ],
     "why": [
-      "A storefront now has two interfaces: rendered pages for people, and declared tools, structured catalog and transaction calls for software. The visual site stays. Shopify's design shows the key choice: the agent's tools \"use the same state as the checkout UI,\" so the person and the software see the same cart, the same totals and the same validation. These interfaces work at different layers. WebMCP operates a page. MCP exposes a vendor's tools. UCP and ACP structure a transaction. Personal Agent Protocol, published in November but not yet in production, would structure the session around all of them."
+      "A storefront now has two interfaces: rendered pages for people, and declared tools, structured catalog and transaction calls for software. The visual site stays. Shopify's design shows the key choice: the agent's tools \"use the same state as the checkout UI,\" so the person and the software see the same cart, the same totals and the same validation. These interfaces work at different layers. WebMCP operates a page. MCP exposes a vendor's tools. UCP and ACP structure a transaction. Personal Agent Protocol, released as version 1.0 in November and switched on by Shopify for its online stores that month, covers the session around them: how an agent finds a company, identifies itself and gets a customer's permission. I found no published figures on how often agents use it."
     ],
     "consequence": "Agent readiness may already exist in your stack without anyone having decided it should. Audit what your platform exposes to software today, and name an owner for what that interface says. A price, a shipping rule or an availability answer now has two readers.",
     "unproven": "No WebMCP order volume, conversion rate or error rate has been published. Agent support is limited to Chromium-based browsers, and Shopify's checkout tools exclude several common checkout types. Nobody has published what it costs to keep two interfaces accurate.",
@@ -459,7 +460,7 @@ export const SHIFTS: Shift[] = [
     "evidence": [
       "On September 20, Amazon blocked Meta's Muse agent from its store, saying the agent \"does not identify itself.\"",
       "On October 6, Meta and Sierra announced Personal Agent Protocol, in which \"consumers decide what access to give their personal agents, and companies set parameters for what those agents can do.\"",
-      "Personal Agent Protocol 1.0 was published on November 14 with 102 named design partners; I could not find a production implementation.",
+      "Sierra announced Personal Agent Protocol 1.0 on November 13. Shopify staff confirmed the same day that its online stores now serve the protocol's discovery file, and Sierra says Meta's Muse looks for that file first on every site it visits. On December 16, I found live version 1.0 files on adobe.com and three Shopify stores.",
       "On November 24, the agent Amazon had blocked began shopping Walmart through Walmart's Agent Gateway, on Walmart's terms: the customer signs in to Walmart, sets up an Agent Profile with a spending limit, can approve purchases and see which orders the agent placed, and pays with a card saved in the Walmart account.",
       "Ant International, Mastercard and Visa began Know Your Agent interoperability work in September while keeping each network's own decisioning.",
       "Mastercard began United States testing of a score estimating how likely a transaction was initiated by an AI agent.",
@@ -471,7 +472,7 @@ export const SHIFTS: Shift[] = [
       "There is a seventh question upstream of all six. Anthropic's Project Swap, a controlled 201-person agent market, found its agents' rankings agreed with participants' own pairwise preferences 61% of the time, and attributed 85% of the market's shortfall to imperfect models of what people wanted rather than to negotiation. An agent can be fully authorized and still buy the wrong thing. In Visa's November benchmark, 54% of failed simulated shopping runs still ended in a purchase decision, before any checkout or payment."
     ],
     "consequence": "Decide now what your business will allow an identified agent to do, by action: read a policy, check stock, build a cart, place an order, change an address. Retain evidence of what was authorized and what was executed, because disputes will turn on it.",
-    "unproven": "Nothing published shows one network accepting another's agent verification without its own check. There is no published dispute or liability framework for an authorized agent's mistake, and no data on false declines of legitimate agent transactions. Personal Agent Protocol 1.0 is a published specification, not a deployed standard.",
+    "unproven": "Nothing published shows one network accepting another's agent verification without its own check. There is no published dispute or liability framework for an authorized agent's mistake, and no data on false declines of legitimate agent transactions. Personal Agent Protocol is now deployed, but a live file shows that an agent can reach a store, not that any agent has. I found no count of sessions or orders that came through it, and Shopify staff said in November that nothing documented marks an order as coming from a protocol session.",
     "updatedView": "Strengthened. In September, consumer and merchant authorization were \"being built by different parties on different timelines.\" Personal Agent Protocol proposes putting both grants in one session, and the Muse dispute showed what happens without either. Two months later, Walmart admitted the same agent under limits the customer sets inside a Walmart account.",
     "notes": [
       {
@@ -515,6 +516,14 @@ export const SHIFTS: Shift[] = [
       {
         "label": "Personal Agent Protocol 1.0",
         "href": "https://personalagentprotocol.org/"
+      },
+      {
+        "label": "Sierra, Releasing Personal Agent Protocol 1.0",
+        "href": "https://sierra.ai/blog/releasing-poppy"
+      },
+      {
+        "label": "Shopify staff on protocol support and order attribution",
+        "href": "https://community.shopify.dev/t/how-will-personal-agent-protocol-sessions-surface-to-apps/38467"
       },
       {
         "label": "Walmart, Meta's Muse can now shop Walmart",
@@ -826,7 +835,7 @@ export const SIGNALS: Signal[] = [
     "why": "First attempt to join customer and merchant grants in one session",
     "changes": "Would show whether Shift 05's two-grant model reaches production",
     "status": "Partly",
-    "statusNote": "Version 1.0 published November 14; no production implementation found"
+    "statusNote": "Available: Shopify serves the file on its online stores, and Sierra says Muse checks for it. Implemented: live version 1.0 files on adobe.com and three Shopify stores, checked December 16. Used: no session or order figures found"
   },
   {
     "signal": "Cross-network acceptance of agent verification",
@@ -901,6 +910,15 @@ export type TrackerEntry = {
  */
 export const EVIDENCE_TRACKER: TrackerEntry[] = [
   {
+    date: '2026-12-16',
+    org: 'Adobe',
+    development: 'Announced Personal Agent Optimization, new agent features in Sites Optimizer and Adobe Commerce Business Agent, with support for Personal Agent Protocol',
+    affects: 'Software interface',
+    evidenceType: 'Company announcement; trade press for availability',
+    changed: 'A large commerce software vendor now sells separate tools for agent access and agent transactions. TechTarget reports that Personal Agent Optimization is generally available to Sites Optimizer customers and that Business Agent has reached a limited number of Commerce customers. Adobe named no customer using the tools and disclosed no results or transaction volume',
+    href: '/blog/adobe-personal-agent-optimization-business-agent',
+  },
+  {
     date: '2026-12-02',
     org: 'OpenAI',
     development: 'ChatGPT Wallet, launched November 13 in dots for U.S. Pro subscribers, began rolling out to eligible U.S. Plus subscribers with dots; each purchase request needs biometric approval, then a network payment token is used on the merchant\'s existing checkout, with no Wallet-specific merchant integration',
@@ -945,15 +963,6 @@ export const EVIDENCE_TRACKER: TrackerEntry[] = [
     changed: 'The agent Amazon blocked for not identifying itself was admitted by another retailer under that retailer\'s account, limits and payment; Walmart runs its own check, so this is not cross-network acceptance',
   },
   {
-    date: '2026-11-14',
-    org: 'Sierra and Meta',
-    development: 'Personal Agent Protocol 1.0 published and frozen, listing 102 design partners including Walmart, OpenAI, Shopify, Stripe, Visa and Mastercard',
-    affects: 'Trust',
-    evidenceType: 'Published specification',
-    changed: 'The two-grant model now has a fixed specification; design partners are not implementers, and no production implementation was found',
-    href: '/blog/personal-agent-protocol-ai-commerce',
-  },
-  {
     date: '2026-11-19',
     org: 'AWS',
     development: 'AgentCore agents can buy select x402-enabled AWS Marketplace products per request in USD, billed to the existing AWS account; fixed signed quotes, optional session spending caps, Private Marketplace limits, CloudTrail audit',
@@ -970,6 +979,15 @@ export const EVIDENCE_TRACKER: TrackerEntry[] = [
     evidenceType: 'Earnings call (CEO remarks)',
     changed: 'A retailer reported its own assistant as an in-funnel behavioral metric; a comparison of users with everyone else, not an incrementality result',
     href: '/blog/target-ask-target-ai-shopping-assistant-purchase-rate',
+  },
+  {
+    date: '2026-11-13',
+    org: 'Sierra and Meta',
+    development: 'Personal Agent Protocol 1.0 announced, listing 102 design partners including Walmart, OpenAI, Shopify, Stripe, Visa and Mastercard; Shopify began serving the protocol file on its online stores, and Sierra says the protocol is on for everyone who uses Muse',
+    affects: 'Trust',
+    evidenceType: 'Published specification; company statements',
+    changed: 'The two-grant model moved from a specification to live infrastructure. Shopify stores get the file by platform default, so a live file does not show that a merchant chose it, and being a design partner does not show implementation. No session, order or transaction volume was disclosed',
+    href: '/blog/personal-agent-protocol-ai-commerce',
   },
   {
     date: '2026-11-10',
