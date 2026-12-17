@@ -32,6 +32,12 @@ Adobe availability rests on TechTarget; Adobe's own release notes (December 11)
 still mark agent features as early access. Adobe's error figures are not used as
 evidence for any shift. BrightEdge figures were removed at editorial review.
 
+**Found at release.** The new article did not appear on `/blog`. The index loaded
+every column of every post, and the cached response passed Next's 2 MB data cache
+limit (2,111,376 bytes against 2,097,152), so the page stayed on the old list.
+`src/app/blog/page.tsx` now selects card fields only (about 0.4 MB cached). The
+social card PNG was also missing from the first commit and added in 1617761.
+
 **Follow-ups.** Update the watchlist if Shopify ships protocol order attribution
 or anyone publishes usage. Search Console indexing requests not made.
 

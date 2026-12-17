@@ -2,6 +2,7 @@ import { Metadata } from 'next'
 import { supabase } from '@/lib/supabase'
 import BlogPostGrid from '@/components/BlogPostGrid'
 import SchemaMarkup from '@/components/SchemaMarkup'
+import { BlogPost } from '@/lib/types'
 import {
   POSTS_PER_PAGE,
   SITE_URL,
@@ -102,11 +103,15 @@ export default async function BlogPage({
 }: {
   searchParams: BlogSearchParams
 }) {
+  // Card fields only, never `content`. With every article body included, this
+  // response passed Next's 2 MB data cache limit (December 2026), so fresh
+  // copies could not be stored and the index froze on an old list.
   const { data: posts } = await supabase
     .from('blog_posts')
-    .select('*')
+    .select('id, slug, title, excerpt, category, og_image, published_at, read_time_minutes, schema_json')
     .eq('status', 'published')
     .order('published_at', { ascending: false })
+    .returns<BlogPost[]>()
 
   const { category: activeCategory, page } = resolveView(searchParams)
 
