@@ -3611,8 +3611,8 @@ export const VIDEOS: VideoEntry[] = [
     durationLabel: '1 min 23 sec',
     topic: 'AI in practice',
     subject: 'Meta Ray-Ban Display',
-    thumbnail: '/images/videos/meta-ray-ban-display-grocery-list.jpg',
-    thumbnailAlt: 'Video thumbnail: Robert Hu looking at a carton of milk beside oversized black display glasses and a wristband on a grocery store counter, under the words Meta Display, $799, Worth Wearing? Labeled editorial composite.',
+    thumbnail: '/images/videos/meta-ray-ban-display-grocery-list-v2.jpg',
+    thumbnailAlt: 'AI-assisted editorial illustration of Meta Ray-Ban-style glasses held in front of a milk shelf, with a conceptual in-lens checkmark and the words $799 For Milk?',
     sections: [
       {
         paragraphs: [
@@ -3694,7 +3694,7 @@ export const VIDEOS: VideoEntry[] = [
       },
     ],
     credits:
-      'Written by Robert Hu; narration uses his authorized AI voice clone. The DisplayList demonstration and screenshots were supplied by the developer for coverage; source audio is absent and brief sequences are replayed for analysis. The phone and glasses screenshots include a separately labelled packing-list example. Meta product stills and launch details are discussed directly. No Meta licence, sponsorship or endorsement is claimed, and this is not a hands-on test. The thumbnail is AI-assisted editorial artwork featuring Robert’s likeness, not a photograph of him using the product. Music: “Filaments” by Scott Buckley, CC BY 4.0.',
+      'Written by Robert Hu; narration uses his authorized AI voice clone. The DisplayList demonstration and screenshots were supplied by the developer for coverage; source audio is absent and brief sequences are replayed for analysis. The phone and glasses screenshots include a separately labelled packing-list example. Meta product stills and launch details are discussed directly. No Meta licence, sponsorship or endorsement is claimed, and this is not a hands-on test. The thumbnail is AI-assisted editorial artwork of glasses with a conceptual in-lens grocery-list display; it is not a product photograph or actual interface screenshot. Music: “Filaments” by Scott Buckley, CC BY 4.0.',
     feature: {
       eyebrow: 'Featured Video',
       title: '$799 to Remember Milk? The Real Test for Meta’s AI Glasses',
@@ -3717,8 +3717,8 @@ export const VIDEOS: VideoEntry[] = [
     durationLabel: '1 min 42 sec',
     topic: 'Retail strategy',
     subject: 'UNIQLO RFID checkout',
-    thumbnail: '/images/videos/uniqlo-rfid-checkout.jpg',
-    thumbnailAlt: 'Video thumbnail: Robert Hu leaning on a black shopping basket of folded sweaters with a tag at a store checkout, UNIQLO signage behind, under the words One Basket. One Read. Labeled editorial composite.',
+    thumbnail: '/images/videos/uniqlo-rfid-checkout-v2.jpg',
+    thumbnailAlt: 'AI-assisted editorial illustration of a basket of folded shirts being lowered into an UNIQLO checkout well, with a green checkmark and the words No Scanning?',
     sections: [
       {
         paragraphs: [
@@ -3805,7 +3805,7 @@ export const VIDEOS: VideoEntry[] = [
       },
     ],
     credits:
-      'Written by Robert Hu; narration uses his authorized AI voice clone. Brief muted excerpts and frames from UNIQLO Indonesia’s March 2024 demonstration are shown with original commentary. Store photographs come from the UNIQLO / Fast Retailing Photo Library, offered for free use. Illustrative shopping footage by Ron Lach and Anvar Tushakov on Pexels does not show UNIQLO stores, employees or a documented customer journey. Tag and workflow graphics are simplified original illustrations, not drawings of proprietary equipment. The thumbnail is an AI-assisted editorial composite with Robert depicted in a fictional retail setting; it does not document a store visit, employment or a product test. Music: “Filaments” by Scott Buckley, CC BY 4.0. Independent commentary; no sponsorship or endorsement.',
+      'Written by Robert Hu; narration uses his authorized AI voice clone. Brief muted excerpts and frames from UNIQLO Indonesia’s March 2024 demonstration are shown with original commentary. Store photographs come from the UNIQLO / Fast Retailing Photo Library, offered for free use. Illustrative shopping footage by Ron Lach and Anvar Tushakov on Pexels does not show UNIQLO stores, employees or a documented customer journey. Tag and workflow graphics are simplified original illustrations, not drawings of proprietary equipment. The thumbnail is an AI-assisted editorial illustration of the checkout; the display is conceptual. Music: “Filaments” by Scott Buckley, CC BY 4.0. Independent commentary; no sponsorship or endorsement.',
     feature: {
       eyebrow: 'Featured Video',
       title: 'Why UNIQLO Doesn’t Make You Scan Every Shirt',
@@ -3959,8 +3959,8 @@ export const VIDEOS: VideoEntry[] = [
     durationLabel: '2 min 19 sec',
     topic: 'Manufacturing',
     subject: 'Nike Aero-FIT',
-    thumbnail: '/images/videos/nike-aero-fit-jersey-textile-waste.jpg',
-    thumbnailAlt: 'Video thumbnail: Robert Hu resting a hand on a roll of purple open-mesh knit fabric in a design studio, under the words Waste to Match Kit, Nike Aero-FIT. Labeled editorial composite.',
+    thumbnail: '/images/videos/nike-aero-fit-jersey-textile-waste-v2.jpg',
+    thumbnailAlt: 'AI-assisted editorial illustration of textile scraps beside a purple Nike-style mesh jersey with the words Waste to $175?',
     sections: [
       {
         paragraphs: [
@@ -4052,7 +4052,7 @@ export const VIDEOS: VideoEntry[] = [
       },
     ],
     credits:
-      'Written by Robert Hu; narration uses his authorized AI voice clone. Footage and images: Nike company material published in 2025 and 2026, used as selected muted excerpts and stills with crops and annotations, directly analyzed in independent commentary. The thumbnail is an original concept illustration using Robert’s portrait in an AI-assisted editorial composite. It is not an actual Nike product photograph and does not show him at a company facility. Music: “Filaments” by Scott Buckley, CC BY 4.0, edited and mixed under the narration. Additional sound accents are original. No sponsorship or endorsement implied.',
+      'Written by Robert Hu; narration uses his authorized AI voice clone. Footage and images: Nike company material published in 2025 and 2026, used as selected muted excerpts and stills with crops and annotations, directly analyzed in independent commentary. The thumbnail is an AI-assisted concept illustration of textile scraps and a jersey; it is not an actual Nike product photograph. Music: “Filaments” by Scott Buckley, CC BY 4.0, edited and mixed under the narration. Additional sound accents are original. No sponsorship or endorsement implied.',
     feature: {
       eyebrow: 'Featured Video',
       title: 'Why Nike’s $175 Match Jersey Starts With Textile Waste',
@@ -5014,8 +5014,8 @@ export const VIDEOS: VideoEntry[] = [
     durationLabel: '4 min 24 sec',
     topic: 'AI in practice',
     subject: 'Duolingo streaks',
-    thumbnail: '/images/videos/duolingo-streak-revival-comeback.jpg',
-    thumbnailAlt: 'Video thumbnail: a phone showing a glowing green path to a flame, breaking out of torn calendar pages, with the words Duolingo, 15.4 Million Second Chances.',
+    thumbnail: '/images/videos/duolingo-streak-revival-comeback-v2.jpg',
+    thumbnailAlt: 'AI-assisted editorial illustration of a distressed green Duolingo owl beside a phone showing a lost 365-day streak with the words Streak Gone? The screen is conceptual.',
     sections: [
       {
         paragraphs: [
@@ -5120,7 +5120,7 @@ export const VIDEOS: VideoEntry[] = [
       },
     ],
     credits:
-      'Written by Robert Hu; narration uses his authorized AI voice clone. Brief Duolingo archive excerpts and a frame grab are directly analyzed with original commentary: a streak celebration from 2022 and a Video Call company demonstration from September 2024. These are not his own product test or a guarantee of fluency; © Duolingo. Illustrative study footage is by Polina Tankilevitch and cottonbro studio on Pexels. The opening and diagrams are original illustrations, not a documented customer case. Music: “Cylinder Eight” by Chris Zabriskie, from Cylinders, CC BY 4.0, edited and mixed. The thumbnail is a conceptual AI illustration. Independent commentary; no endorsement implied.',
+      'Written by Robert Hu; narration uses his authorized AI voice clone. Brief Duolingo archive excerpts and a frame grab are directly analyzed with original commentary: a streak celebration from 2022 and a Video Call company demonstration from September 2024. These are not his own product test or a guarantee of fluency; © Duolingo. Illustrative study footage is by Polina Tankilevitch and cottonbro studio on Pexels. The opening and diagrams are original illustrations, not a documented customer case. Music: “Cylinder Eight” by Chris Zabriskie, from Cylinders, CC BY 4.0, edited and mixed. The thumbnail is a conceptual AI illustration of a lost streak; the phone screen is illustrative. Independent commentary; no endorsement implied.',
     feature: {
       eyebrow: 'Featured Video',
       title: 'Why Duolingo Gave 15.4 Million Learners a Second Chance',
