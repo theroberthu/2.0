@@ -2858,8 +2858,8 @@ export const VIDEOS: VideoEntry[] = [
     durationLabel: '3 min 19 sec',
     topic: 'Energy and infrastructure',
     subject: 'Schneider Electric liquid cooling',
-    thumbnail: '/images/videos/schneider-motivair-ai-liquid-cooling.jpg',
-    thumbnailAlt: 'Video thumbnail: Robert Hu standing in a factory aisle beside rows of Motivair cooling units, under the words $850M Cooling Bet, 2024 Deal, Initial 75% Stake. Labeled editorial composite.',
+    thumbnail: '/images/videos/schneider-motivair-ai-liquid-cooling-v2.jpg',
+    thumbnailAlt: 'AI-assisted editorial illustration of a liquid-cooled server cold plate and connected coolant hoses, with the words 113°F Cools AI?',
     sections: [
       {
         paragraphs: [
@@ -2965,7 +2965,7 @@ export const VIDEOS: VideoEntry[] = [
       },
     ],
     credits:
-      'Written by Robert Hu; narration uses his authorized AI voice. Source excerpts and analytical frames from NVIDIA and Schneider Electric / Motivair are paired with original commentary and labeled in the video. Original diagrams are illustrative. Generic electrical and older-server footage by Andrey Kirievskiy and ALL IZ Well (Pexels). No scene is presented as a visit or interview by Robert. The thumbnail is an editorial photo composite featuring Robert; it does not document a visit, interview or product test. Music: “Signal to Noise” by Scott Buckley, CC BY 4.0.',
+      'Written by Robert Hu; narration uses his authorized AI voice. Source excerpts and analytical frames from NVIDIA and Schneider Electric / Motivair are paired with original commentary and labeled in the video. Original diagrams are illustrative. Generic electrical and older-server footage by Andrey Kirievskiy and ALL IZ Well (Pexels). No scene is presented as a visit or interview by Robert. The thumbnail is an AI-assisted editorial illustration of a liquid-cooled server and hoses; it does not depict an actual installation. Music: “Signal to Noise” by Scott Buckley, CC BY 4.0.',
     feature: {
       eyebrow: 'Featured Video',
       title: 'The $850 Million Bet Behind AI Cooling',
@@ -7772,8 +7772,8 @@ export const VIDEOS: VideoEntry[] = [
     durationLabel: '5 min 38 sec',
     topic: 'Manufacturing',
     subject: 'Intel',
-    thumbnail: '/images/videos/intel-chip-manufacturing.jpg',
-    thumbnailAlt: 'Documentary thumbnail: the words Beyond the Chip over an illustrative chip factory and a silicon wafer',
+    thumbnail: '/images/videos/intel-chip-manufacturing-v2.jpg',
+    thumbnailAlt: 'AI-assisted editorial illustration of an Intel-style processor in a gloved hand next to the overhead wafer transport system of a conceptual chip factory, with the words 27 Miles of Track?',
     sections: [
       {
         paragraphs: [
@@ -7888,7 +7888,7 @@ export const VIDEOS: VideoEntry[] = [
       },
     ],
     credits:
-      'Written by Robert Hu; narration uses his authorized ElevenLabs voice. Official footage © Intel Corporation, used for independent editorial commentary, edited with source audio removed. The thumbnail is original AI-generated illustrative cover art, not a photograph of an Intel facility. Independent commentary; no Intel sponsorship or endorsement. Music credits are listed in the YouTube description.',
+      'Written by Robert Hu; narration uses his authorized ElevenLabs voice. Official footage © Intel Corporation, used for independent editorial commentary, edited with source audio removed. The thumbnail is AI-generated editorial artwork illustrating a chip and overhead wafer transport system; it is not a photograph of an Intel facility. Independent commentary; no Intel sponsorship or endorsement. Music credits are listed in the YouTube description.',
     feature: {
       eyebrow: 'Featured Video',
       title: 'Why Intel Needs More Than a Better Chip',
