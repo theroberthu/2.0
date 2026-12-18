@@ -4851,8 +4851,8 @@ export const VIDEOS: VideoEntry[] = [
     durationLabel: '4 min 7 sec',
     topic: 'Delivery and logistics',
     subject: 'DHL warehouse robots',
-    thumbnail: '/images/videos/dhl-stretch-robot-warehouse-handoff.jpg',
-    thumbnailAlt: 'Video thumbnail: a taped cardboard box on a roller conveyor in a long warehouse, with the words DHL’s Robot Bet and Follow the Box.',
+    thumbnail: '/images/videos/dhl-stretch-robot-warehouse-handoff-v2.jpg',
+    thumbnailAlt: 'AI-assisted editorial illustration of a Stretch-style robot using suction cups to move a carton onto a roller conveyor, surrounded by boxes, with the words 700 Boxes an Hour?',
     sections: [
       {
         paragraphs: [
@@ -4991,7 +4991,7 @@ export const VIDEOS: VideoEntry[] = [
       },
     ],
     credits:
-      'Written by Robert Hu; narration uses his authorized AI voice clone. Brief, muted excerpts and frame grabs from Boston Dynamics’ official January 2023 Stretch at DHL film are used only for direct analysis of the gripper, conveyor handoff and operator setup; © Boston Dynamics / DHL Supply Chain. This is archive company footage, not an independent test. Illustrative warehouse, manual-handling and parcel footage is by Tiger Lily, Tima Miroshnichenko and Erkan Avanoğlu on Pexels; these stock scenes are not DHL sites. Original diagrams are hypothetical and do not depict a measured DHL bottleneck or incident. Music: “Cylinder Eight” by Chris Zabriskie, from Cylinders, CC BY 4.0, edited and mixed. The thumbnail is an original conceptual AI illustration. Independent commentary; no endorsement implied.',
+      'Written by Robert Hu; narration uses his authorized AI voice clone. Brief, muted excerpts and frame grabs from Boston Dynamics’ official January 2023 Stretch at DHL film are used only for direct analysis of the gripper, conveyor handoff and operator setup; © Boston Dynamics / DHL Supply Chain. This is archive company footage, not an independent test. Illustrative warehouse, manual-handling and parcel footage is by Tiger Lily, Tima Miroshnichenko and Erkan Avanoğlu on Pexels; these stock scenes are not DHL sites. Original diagrams are hypothetical and do not depict a measured DHL bottleneck or incident. Music: “Cylinder Eight” by Chris Zabriskie, from Cylinders, CC BY 4.0, edited and mixed. The thumbnail is an AI-assisted editorial illustration of a Stretch-style robot and conveyor handoff, informed by the Boston Dynamics / DHL company film; it does not depict an actual installation or measured unloading rate. Independent commentary; no endorsement implied.',
     feature: {
       eyebrow: 'Featured Video',
       title: 'DHL’s $15 Million Robot Bet Is Bigger Than the Arm',
@@ -7622,8 +7622,8 @@ export const VIDEOS: VideoEntry[] = [
     durationLabel: '4 min 46 sec',
     topic: 'Delivery and logistics',
     subject: 'Walmart drone delivery',
-    thumbnail: '/images/videos/walmart-wing-drone-delivery-economics.jpg',
-    thumbnailAlt: 'Video thumbnail: illustrative artwork of a delivery drone at sunset under the words $0 Delivery, Who Pays?',
+    thumbnail: '/images/videos/walmart-wing-drone-delivery-economics-v2.jpg',
+    thumbnailAlt: 'AI-assisted editorial illustration of a Wing delivery drone lowering a parcel on a tether toward a residential lawn, with the words $0 Delivery Fee? and Walmart branding.',
     sections: [
       {
         paragraphs: [
@@ -7749,7 +7749,7 @@ export const VIDEOS: VideoEntry[] = [
       },
     ],
     credits:
-      'Written by Robert Hu; narration uses his authorized ElevenLabs voice. Wing press-kit flight footage and photographs © Wing, CC BY-SA 4.0, edited and combined with editorial graphics; additional official Wing demonstrations are quoted for criticism and commentary. Stock scenes and the Walmart exterior are illustrative, and the edit does not follow one actual order. The cover is AI-generated illustrative artwork using a Wing aircraft reference; Wing-derived cover visuals are shared under CC BY-SA 4.0. Independent commentary; no Wing or Walmart sponsorship or endorsement. Music and sound credits are listed in the YouTube description.',
+      'Written by Robert Hu; narration uses his authorized ElevenLabs voice. Wing press-kit flight footage and photographs © Wing, CC BY-SA 4.0, edited and combined with editorial graphics; additional official Wing demonstrations are quoted for criticism and commentary. Stock scenes and the Walmart exterior are illustrative, and the edit does not follow one actual order. The cover is AI-generated editorial artwork of a hypothetical residential delivery, using Wing press-kit aircraft and parcel references © Wing, CC BY-SA 4.0. The reference-informed cover is shared under CC BY-SA 4.0; no actual delivery is depicted. Independent commentary; no Wing or Walmart sponsorship or endorsement. Music and sound credits are listed in the YouTube description.',
     feature: {
       eyebrow: 'Featured Video',
       title: 'Walmart’s $0 Drone Delivery: Who Pays for the Flight?',
