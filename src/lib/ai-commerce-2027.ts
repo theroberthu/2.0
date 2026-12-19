@@ -48,12 +48,13 @@ export const DEFINITION_AFTER: string[] = [
 /** "What changed in this update". */
 export const UPDATE_NOTES: string[] = [
   "This edition is organized around authority instead of new products. Four things changed in the evidence.",
-  "The consumer checkout thesis was too simple. The original edition said 2026 architecture gave the purchase screen to AI platforms, and missed the most visible test of that idea. WIRED reported that Walmart's test of native checkout inside ChatGPT converted at roughly a third of the rate of shoppers who clicked through to Walmart's own site, and Walmart shifted to bringing its own assistant into AI surfaces instead. OpenAI moved its emphasis toward product discovery and now recommends external merchant checkout for most integrations, while keeping native checkout for select partners. Native AI checkout is now one of several ways to complete a purchase, not the default. Shoppers no longer have to pass through the merchant's website, but the website has not lost the sale either.",
+  "The consumer checkout thesis was too simple. The original edition said 2026 architecture gave the purchase screen to AI platforms, and missed the most visible test of that idea. WIRED reported that Walmart's test of native checkout inside ChatGPT converted at roughly a third of the rate of shoppers who clicked through to Walmart's own site, and Walmart shifted to bringing its own assistant into AI surfaces instead. OpenAI moved away from a standalone Instant Checkout and toward merchant-owned checkout, while keeping a ChatGPT payment sheet in private beta for select marketplaces. Native AI checkout is now one of several ways to complete a purchase, not the default. Shoppers no longer have to pass through the merchant's website, but the website has not lost the sale either.",
   "The case for merchant-side agents got much stronger. In late September, Amazon gave Seller Assistant workflows that execute restocking and pricing changes under seller guardrails, and put the same assistant inside Claude. Amazon's Full-Funnel Campaigns now allocate one daily budget across four ad formats in real time. Software got write access to the merchant's business before it reached the shopper's wallet, and this edition treats that as the main development, not a side effect.",
   "Agent trust rules started being enforced. Amazon blocked Meta's Muse agent in September, saying the agent did not identify itself. Meta and Sierra announced Personal Agent Protocol, which separates what a customer lets an agent do from what a business allows. Mastercard began testing a score for whether a transaction was initiated by an agent. In November, Walmart let the same Muse agent shop under limits the customer sets in a Walmart account. The questions this report asked in September are now being answered in production, often by turning agents away.",
   "Measurement covers only half the journey. Google shipped transaction reporting for UCP checkout that starts at the Buy click, alongside Search Console reporting that shows impressions in AI surfaces with no queries or clicks. Purchases are starting to be measured. What the AI looked at and rejected is not.",
   "One correction: the original edition described WebMCP as a draft standard behind a browser flag. Shopify had already shipped WebMCP tools across every Liquid storefront six weeks earlier.",
   "A second correction: the November 24 update said Personal Agent Protocol was not yet in production and that I could not find an implementation. Shopify had already switched it on for its online stores on November 13. The protocol is available. I have found no published figures on its use.",
+  "A third correction: earlier versions said OpenAI did not withdraw native checkout. That understated the change. OpenAI's merchant page now describes a move away from a standalone Instant Checkout and toward merchant-owned checkout. A checkout using ChatGPT's own payment sheet remains in private beta for select marketplaces.",
   "The opening line still holds. Infrastructure exists. Adoption evidence does not. Usage of AI shopping assistants is large and published. The share of orders placed by agents is still not. The only count so far came from DoorDash in October: \"several hundred orders in total\" from third-party agents, which its chief executive called \"a fairly low use case.\""
 ]
 
@@ -302,7 +303,8 @@ export const SHIFTS: Shift[] = [
     "evidence": [
       "WIRED reported that Walmart's test of OpenAI's Instant Checkout, covering around 200,000 products, converted at roughly a third of the rate of shoppers who clicked through to Walmart.com.",
       "Walmart then moved to putting its own Sparky assistant inside ChatGPT and Gemini, with account linking, loyalty and Walmart's own payment.",
-      "OpenAI did not withdraw native checkout. Its March 24 announcement shifted emphasis toward product discovery and let merchants use their own checkout experiences, and its developer documentation now calls external checkout \"the recommended and generally available approach\" for developers building on ChatGPT, while checkout with the ChatGPT payment sheet continues as a private beta for select marketplace partners.",
+      "OpenAI moved away from a standalone Instant Checkout. Its March 24 announcement let merchants use their own checkout while it focused on product discovery, and its merchant page now says purchases are completed on merchant-owned websites or apps. One native option remains: its developer documentation lists checkout with the ChatGPT payment sheet as a private beta for select marketplaces.",
+      "ChatGPT Wallet, introduced November 13, is agent-executed purchasing, not native checkout. The shopper approves a purchase in a conversation with a dot, OpenAI's proactive assistant, and the dot submits it through the merchant's existing checkout. OpenAI has not disclosed purchase volume.",
       "Google's UCP integration in Merchant Center lets a merchant choose native checkout on Google, cart transfer to its own site, or identity linking, and is rolling out gradually in the United States through an interest form and selection.",
       "Shopify made direct checkout in AI Mode and Gemini active by default for eligible stores.",
       "TikTok announced Buy Direct on October 5, a native checkout that requires a UCP integration and keeps the brand as merchant of record, available through eligibility-based testing."
@@ -310,8 +312,8 @@ export const SHIFTS: Shift[] = [
     "why": [
       "Interface ownership is not transaction ownership. Interface ownership is who renders the moment of purchase. Transaction ownership is who holds the order, the money, the customer record and the obligation. Every architecture I have reviewed from 2026, from Google to Microsoft to TikTok, keeps the merchant as merchant of record. What varies is how much of the interface the merchant keeps: its own checkout, its own agent, or neither. What moves with the interface is presentation, cross-sell, behavioral data and the conversation that produced the decision, which matters most."
     ],
-    "consequence": "There are now at least four postures per surface: native checkout on the platform, cart transfer to your own checkout, your own agent operating inside the platform, or a plain referral. Each trades conversion, data and control differently. Choose per surface and measure, rather than accepting whichever default your commerce platform ships.",
-    "unproven": "The Walmart figure is one retailer, one early implementation, and a reported ratio rather than published data. It may say more about that implementation than about native checkout as a model. No platform has published how many merchants use native AI checkout or how it performs, and no merchant has published basket size, return rate or repeat purchase for AI-surface orders against site orders.",
+    "consequence": "There are now at least four postures per surface: native checkout on the platform, cart transfer to your own checkout, your own agent operating inside the platform, or a plain referral. A shopper's agent can also complete your existing checkout without an integration, as ChatGPT Wallet is designed to do, so check whether your fraud rules can recognize it. Each posture trades conversion, data and control differently. Choose per surface and measure, rather than accepting whichever default your commerce platform ships.",
+    "unproven": "The Walmart figure is one retailer, one early implementation, and a reported ratio rather than published data. It may say more about that implementation than about native checkout as a model. No platform has published how many merchants use native AI checkout or how it performs, OpenAI has not published how many purchases ChatGPT Wallet completes, and no merchant has published basket size, return rate or repeat purchase for AI-surface orders against site orders.",
     "updatedView": "Revised. The original edition said 2026 architecture \"consistently gives the interface away and keeps the transaction.\" The second half held; the first was too simple. Native AI checkout became one of several competing designs in 2026, and the one published comparison shows it is not automatically better. Large retailers are bringing their own agents into AI surfaces rather than letting the surface absorb them. Smaller merchants, enrolled by platform defaults, may experience the opposite.",
     "notes": [
       {
@@ -325,6 +327,10 @@ export const SHIFTS: Shift[] = [
       {
         "label": "retailers want the traffic, not the loss of the customer",
         "href": "/blog/retailers-ai-traffic-customer-ownership"
+      },
+      {
+        "label": "agent-executed purchasing through ChatGPT Wallet",
+        "href": "/blog/chatgpt-wallet-agent-checkout-merchant"
       }
     ],
     "sources": [
@@ -335,6 +341,14 @@ export const SHIFTS: Shift[] = [
       {
         "label": "OpenAI, Powering product discovery in ChatGPT",
         "href": "https://openai.com/index/powering-product-discovery-in-chatgpt/"
+      },
+      {
+        "label": "OpenAI, merchant page",
+        "href": "https://chatgpt.com/merchants/"
+      },
+      {
+        "label": "OpenAI, Introducing ChatGPT Wallet",
+        "href": "https://openai.com/index/introducing-chatgpt-wallet/"
       },
       {
         "label": "OpenAI, monetization for apps in ChatGPT",
@@ -774,7 +788,7 @@ export const COUNTERARGUMENTS: Counterargument[] = [
   {
     "claim": "Native AI checkout may simply convert worse.",
     "verdict": "Partly accepted",
-    "detail": "Walmart's experience is the only disclosed comparison, and it went against the AI surface. It is one implementation, not a verdict on the model, and OpenAI, Google and TikTok all still offer native checkout alongside merchant-controlled paths. What it establishes is that native checkout is not automatically superior."
+    "detail": "Walmart's experience is the only disclosed comparison, and it went against the AI surface. It is one implementation, not a verdict on the model, and Google and TikTok still offer native checkout alongside merchant-controlled paths. OpenAI has moved away from a standalone version. What it establishes is that native checkout is not automatically superior."
   },
   {
     "claim": "Merchants may resist giving software write authority.",

@@ -1,5 +1,6 @@
 // Release 2.43: applies the reviewed corrections in data-legacy-corrections-2026-12.json
 // to five legacy articles. Titles, meta titles, slugs and published_at are untouched.
+// Release 2.44 reuses it with --data=data-legacy-corrections-2026-12b.json (notes at the top).
 // Dry run by default; --apply --backup=<path> writes.
 import { createRequire } from 'module'
 import { readFileSync, writeFileSync } from 'fs'
@@ -9,7 +10,8 @@ const { createClient } = createRequire(join(REPO, 'package.json'))('@supabase/su
 const env = {}
 readFileSync(join(REPO, '.env.local'), 'utf-8').split('\n').forEach(l => { const m = l.match(/^([^#=]+)=(.*)$/); if (m) env[m[1].trim()] = m[2].trim() })
 const supabase = createClient(env.NEXT_PUBLIC_SUPABASE_URL, env.SUPABASE_SERVICE_ROLE_KEY)
-const EDITS = JSON.parse(readFileSync(join(REPO, 'scripts/data-legacy-corrections-2026-12.json'), 'utf-8'))
+const DATA = process.argv.find(a => a.startsWith('--data='))?.slice(7) || 'data-legacy-corrections-2026-12.json'
+const EDITS = JSON.parse(readFileSync(join(REPO, 'scripts', DATA), 'utf-8'))
 const APPLY = process.argv.includes('--apply')
 const BACKUP = process.argv.find(a => a.startsWith('--backup='))?.slice(9)
 const DATE = new Date().toLocaleDateString('en-US', { timeZone: 'America/Chicago', month: 'long', day: 'numeric', year: 'numeric' })
@@ -26,7 +28,10 @@ for (const slug of slugs) {
     if (content.split(from).length !== 2) stop(`${slug}: not found exactly once: ${from.slice(0, 60)}`)
     content = content.split(from).join(to)
   }
-  if (e.note) {
+  if (e.note && e.noteAt === 'top') {
+    if (content.includes('>Correction (')) stop(`${slug}: correction note already there`)
+    content = e.note.replace('{{DATE}}', DATE) + '\n\n' + content
+  } else if (e.note) {
     const end = content.indexOf('</div>') + 6
     if (!content.startsWith('<div class="callout-box"') || !content.slice(0, end).includes('Update (December 4, 2026)')) stop(`${slug}: update box not first`)
     content = content.slice(0, end) + '\n\n' + e.note.replace('{{DATE}}', DATE) + content.slice(end)

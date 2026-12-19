@@ -6,6 +6,32 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.44 - Corrections to three articles and AI Commerce 2027 Shift 02 (2026-12-19)
+
+**What changed.** Reviewed passages, via
+`scripts/update-legacy-corrections-2026-12.mjs --data=data-legacy-corrections-2026-12b.json`.
+Titles, meta titles, slugs and publication dates are unchanged.
+- `adobe-ai-traffic-393-percent-retail`: dated correction note at the top. Three
+  overstated lines rewritten (revenue and visibility claims, the trillion-visit
+  sample, the value of each gap). The unsourced "30 to 40% empty fields" claim is
+  removed.
+- `chatgpt-sephora-retailer-apps`: no longer says Instant Checkout was ended
+  entirely or failed. Dated correction note; body, heading, excerpt, meta
+  description and FAQ data updated.
+- `amazon-rufus-ai-shopping-sellers`: free GEO audit offer deleted.
+- AI Commerce 2027 Shift 02: no longer says OpenAI did not withdraw native
+  checkout. ChatGPT Wallet added as agent-executed purchasing, separate from native
+  checkout. Correction note, related link and two sources added. The shift title,
+  posture table and protected line are unchanged.
+
+**Sources.** OpenAI's merchant page and ChatGPT Wallet help article, both rechecked
+December 19; Adobe's April 16 report.
+
+**Follow-ups.** OpenAI's help center listed ChatGPT Wallet as temporarily
+unavailable on December 19. Recheck, and note it in Shift 02 if it lasts.
+
+---
+
 ## Release 2.43 - Corrections to five legacy articles (2026-12-19)
 
 **What changed.** Reviewed passages in five articles, via

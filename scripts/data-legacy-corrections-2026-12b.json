@@ -1,0 +1,113 @@
+{
+ "adobe-ai-traffic-393-percent-retail": {
+  "content": [
+   [
+    "<p>If you sell on Amazon, Walmart, or your own DTC site, the data is telling you two things. First, AI traffic is where the revenue is. Second, if your listings aren't AI-visible, you're invisible to the fastest-growing and most valuable traffic source in e-commerce. The brands that dial this in before Q4 will pull away from everyone else.</p>",
+    "<p>If you sell on Amazon, Walmart or your own site, Adobe's data supports two points. AI-driven visits to U.S. retail sites are growing quickly, and in March they converted better than other traffic. Adobe also found that AI could not read about a third of the content on the average product page. The report does not show AI's share of total retail revenue, or how much fixing readability is worth.</p>"
+   ],
+   [
+    "<p>Adobe Analytics tracked approximately <strong>one trillion retail visits</strong> across major US e-commerce sites in the trailing twelve months. The data gives us the first statistically significant picture of what AI traffic is actually doing to the funnel.</p>",
+    "<p>Adobe's figures cover <a href=\"https://business.adobe.com/blog/ai-traffic-surge-retail-sites-not-machine-readable\" target=\"_blank\" rel=\"noopener noreferrer\">more than one trillion visits</a> to U.S. retail sites. That is a large base for comparing AI-driven visits with other traffic. It shows what happened, not what caused it.</p>"
+   ],
+   [
+    "<p>Each gap you find is measurable lost traffic at Q4 scale.</p>",
+    "<p>Treat each gap you find as something to fix and then test. Adobe's data does not put a traffic or sales value on it.</p>"
+   ],
+   [
+    "Are they actually complete? Most sellers have 30 to 40% empty fields they don't realize.</li>",
+    "Are they actually complete?</li>"
+   ]
+  ],
+  "faqAnswer": [],
+  "faqQuestion": [],
+  "fields": {},
+  "note": "<div class=\"callout-box\" style=\"border-left: 3px solid #c5a94e; background: rgba(197, 169, 78, 0.08);\"><p class=\"callout-label\">Correction ({{DATE}})</p><p>An earlier version said AI could not read 34% of retailer homepage content. That figure applies to individual product pages, which Adobe scored at 66% for readability. Homepages scored 75%. The article's FAQ data also said readability was directly correlated with which brands AI assistants recommend. Adobe's report does not say that, and the claim has been removed.</p></div>",
+  "noteAt": "top"
+ },
+ "chatgpt-sephora-retailer-apps": {
+  "content": [
+   [
+    "OpenAI confirmed it is ending Instant Checkout entirely and replacing it with a retailer-app model.",
+    "OpenAI is <a href=\"https://chatgpt.com/merchants/\" target=\"_blank\" rel=\"noopener noreferrer\">moving away from a standalone Instant Checkout</a> and toward checkout that merchants own. Retailer apps are one way to do that."
+   ],
+   [
+    "<li><strong>3 major retailers</strong> (Sephora, Target, Walmart) are now building branded shopping apps inside ChatGPT, replacing the failed Instant Checkout model.</li>",
+    "<li><strong>3 major retailers</strong> (Sephora, Target, Walmart) are now building branded shopping apps inside ChatGPT, as OpenAI moves toward checkout that merchants own.</li>"
+   ],
+   [
+    "<li><strong>Instant Checkout failed</strong> because users treat ChatGPT as a discovery tool, not a transaction platform. That distinction matters for your strategy.</li>",
+    "<li><strong>OpenAI changed course on Instant Checkout</strong>, saying the first version was not flexible enough. It now focuses on product discovery and lets merchants use their own checkout.</li>"
+   ],
+   [
+    "<h2>Why Did OpenAI Kill Instant Checkout?</h2>",
+    "<h2>Why Did OpenAI Move Away From Instant Checkout?</h2>"
+   ],
+   [
+    "<p>Instant Checkout let users buy products directly inside ChatGPT without leaving the conversation. On paper, it was the future of frictionless commerce. In practice, it didn't work.</p>",
+    "<p>Instant Checkout let users buy products directly inside ChatGPT without leaving the conversation. In March, OpenAI said the first version <a href=\"https://openai.com/index/powering-product-discovery-in-chatgpt/\" target=\"_blank\" rel=\"noopener noreferrer\">did not offer the flexibility it wanted</a>, so merchants could use their own checkout while it focused on product discovery.</p>"
+   ],
+   [
+    "<p>Three problems killed it:</p>",
+    "<p>OpenAI did not give a longer list of reasons. I see three likely pressures behind the change:</p>"
+   ],
+   [
+    "<li><strong>Users liked researching, not buying.</strong> People used ChatGPT to compare products, narrow down options, and get recommendations. But when it came time to pull out a credit card, they wanted to transact somewhere they already trusted. Amazon. The brand's own site. Not a chat window.</li>",
+    "<li><strong>Researching is not buying.</strong> Many people may use ChatGPT to compare products, then prefer to pay somewhere they already trust, such as Amazon or the brand's own site.</li>"
+   ],
+   [
+    "<li><strong>The operational complexity was brutal.</strong> Real-time inventory management, dynamic tax calculations across jurisdictions, shipping estimates, return policies. Managing all of that inside a conversational interface created more friction than it removed.</li>",
+    "<li><strong>Checkout is hard to run.</strong> <a href=\"https://www.cnbc.com/2026/03/24/openai-revamps-shopping-experience-in-chatgpt-after-instant-checkout.html\" target=\"_blank\" rel=\"noopener noreferrer\">CNBC reported</a> that OpenAI struggled to onboard merchants, show accurate product data and support multi-item carts.</li>"
+   ],
+   [
+    "<li><strong>Merchants wanted control.</strong> Brands spend millions building checkout experiences that maximize conversion and capture customer data. Handing that to OpenAI's generic checkout flow meant losing control of the most valuable touchpoint in the funnel.</li>",
+    "<li><strong>Merchants want control.</strong> A merchant's own checkout keeps its branding, loyalty program and customer data in its own systems.</li>"
+   ],
+   [
+    "<p>The retailer-app model fixes all three problems. Sephora controls its own checkout. The customer stays in an interface they trust. And the operational complexity lives where it belongs, inside the retailer's infrastructure.</p>",
+    "<p>The retailer-app model addresses some of this. Sephora plans to handle its own checkout, and the operational work stays in the retailer's systems.</p>"
+   ],
+   [
+    "<p>When Instant Checkout existed, ChatGPT was trying to be the entire funnel: discovery, comparison, transaction. That was messy and unreliable. Now that transaction is moving back to retailers, ChatGPT's role is becoming pure discovery and recommendation. That is exactly where it's strongest.</p>",
+    "<p>With Instant Checkout, ChatGPT covered discovery, comparison and the transaction. OpenAI now puts discovery first, and its <a href=\"https://chatgpt.com/merchants/\" target=\"_blank\" rel=\"noopener noreferrer\">merchant page</a> says purchases are completed on merchant-owned websites or apps.</p>"
+   ],
+   [
+    "proved that AI platforms are discovery tools, not transaction platforms.",
+    "showed that product discovery and checkout can sit in different places."
+   ]
+  ],
+  "faqAnswer": [
+   [
+    "What is happening with ChatGPT shopping in 2026?",
+    "OpenAI is moving away from a standalone Instant Checkout and toward checkout that merchants own. Retailer apps are one route: Sephora launched a U.S. pilot with recommendations based on Beauty Insider profiles, and Walmart offers an app experience with its own payments. ChatGPT Wallet is separate. The shopper approves a purchase, and an agent submits it through the merchant's existing checkout."
+   ],
+   [
+    "Why did OpenAI kill Instant Checkout?",
+    "OpenAI said the first version did not offer the flexibility it wanted, so it let merchants use their own checkout while it focused on product discovery. CNBC reported that OpenAI had also struggled to onboard merchants, show accurate product data and support multi-item carts."
+   ]
+  ],
+  "faqQuestion": [
+   [
+    "Why did OpenAI kill Instant Checkout?",
+    "Why did OpenAI move away from Instant Checkout?"
+   ]
+  ],
+  "fields": {
+   "excerpt": "Sephora launched an app inside ChatGPT as OpenAI moved toward checkout that merchants own. What the retailer-app model means for brands that will not build one.",
+   "meta_description": "Sephora launched inside ChatGPT as OpenAI moved toward merchant-owned checkout. What the retailer-app model means for Amazon and DTC brands in 2026."
+  },
+  "note": "<div class=\"callout-box\" style=\"border-left: 3px solid #c5a94e; background: rgba(197, 169, 78, 0.08);\"><p class=\"callout-label\">Correction ({{DATE}})</p><p>An earlier version said OpenAI was ending Instant Checkout entirely and that it had failed. OpenAI moved away from a standalone Instant Checkout and toward checkout that merchants own. <a href=\"/blog/chatgpt-wallet-agent-checkout-merchant\">ChatGPT Wallet</a> is a separate, later product: the shopper approves a purchase and an agent submits it through the merchant's existing checkout.</p></div>",
+  "noteAt": "top"
+ },
+ "amazon-rufus-ai-shopping-sellers": {
+  "content": [
+   [
+    "<p>If your listings are not optimized for AI-driven product discovery, a <a href=\"/geo-audit\">free GEO audit</a> is the fastest way to find out where you stand and what to fix first.</p>",
+    ""
+   ]
+  ],
+  "faqAnswer": [],
+  "faqQuestion": [],
+  "fields": {},
+  "note": null
+ }
+}
