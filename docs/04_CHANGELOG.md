@@ -53,6 +53,13 @@ Mogmog (flag on the beach, boat on standby) and Bruce Best as a "volunteer";
 left off the page. The Chagres River dam that formed Gatún Lake is standard
 canal history but isn't on the pages checked; the page states it plainly.
 
+**Live check (2026-12-19).** Commit `22fe4fb`, built on top of four thumbnail
+commits already on main (`499d3eb` to `a2b0270`); all nine refreshed `-v2`
+thumbnails still show on `/videos`. All three pages return 200 with correct
+canonicals and VideoObject data, are listed on `/videos` and in the sitemap,
+and have no broken internal links. Homepage feature and the three Shorts
+confirmed. IndexNow accepted the three URLs. Google indexing not requested.
+
 ## Release 2.38 - Personal Agent Protocol corrections and the Adobe agent tools article (2026-12-16)
 
 **What changed.**
