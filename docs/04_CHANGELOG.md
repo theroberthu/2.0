@@ -6,6 +6,32 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.43 - Corrections to five legacy articles (2026-12-19)
+
+**What changed.** Reviewed passages in five articles, via
+`scripts/update-legacy-corrections-2026-12.mjs`. Titles, meta titles, slugs and
+publication dates are unchanged.
+- `chatgpt-shopping-pullback-sellers`: no longer says ChatGPT's transaction layer
+  is gone or that Instant Checkout failed. Dated correction note, FAQ text and FAQ
+  data, excerpt and meta description updated. Four em dashes removed.
+- `adobe-ai-traffic-393-percent-retail`: the 34% unreadable figure belongs to
+  product pages, not homepages (homepages scored 75%). Unsupported claims about
+  recommendations removed, Adobe's findings separated from interpretation, FAQ
+  data, excerpt and meta description updated.
+- `amazon-price-fixing-lawsuit-dual-channel-sellers`: the 20 to 30 percent range is
+  labeled a hypothetical planning assumption, not a forecast.
+- `chatgpt-sephora-retailer-apps`: client reference removed.
+- `claude-opus-4-6-inflection`: consulting call to action deleted.
+
+**Sources.** Adobe's April 16 report; OpenAI's March 24 post, merchant page and
+developer documentation, read December 19; WIRED on Walmart's test.
+
+**Follow-ups.** Held for exact-copy review: a dated correction note on the Adobe
+article, the Instant Checkout claims in the Sephora article, the free GEO audit
+offer in `amazon-rufus-ai-shopping-sellers`, and AI Commerce 2027 Shift 02.
+
+---
+
 ## Release 2.42 - Client wording removed from ten legacy articles (2026-12-19)
 
 **What changed.** One passage in each of ten articles, via

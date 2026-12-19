@@ -1,0 +1,155 @@
+{
+ "chatgpt-shopping-pullback-sellers": {
+  "content": [
+   [
+    "<p>OpenAI just quietly rolled back one of its most ambitious moves in e-commerce. ChatGPT's Instant Checkout feature, which let users buy products directly inside the chat interface, has been pulled back after a limited pilot. What remains is product discovery, browsing, and recommendations. The transaction layer is gone, for now.</p>",
+    "<p>OpenAI has changed direction on one of its most ambitious moves in e-commerce. Instant Checkout let users buy products directly inside ChatGPT. In March, OpenAI said it would <a href=\"https://openai.com/index/powering-product-discovery-in-chatgpt/\" target=\"_blank\" rel=\"noopener noreferrer\">let merchants use their own checkout</a> while it focuses on product discovery.</p>"
+   ],
+   [
+    "<li><strong>Instant Checkout was pulled</strong> after a limited pilot; AI product discovery through ChatGPT remains fully active and growing.</li>",
+    "<li><strong>OpenAI moved away from a standalone Instant Checkout</strong> and toward checkout that merchants own. Product discovery in ChatGPT continues.</li>"
+   ],
+   [
+    "<p>OpenAI piloted it with a handful of retail partners, but the feature has since been scaled back. What remains is ChatGPT's product recommendation and discovery layer, which continues to surface product suggestions, comparison tables, and shopping guidance to hundreds of millions of users every week. The discovery capability is intact. The \"buy now\" button is not.</p>",
+    "<p>OpenAI launched it with a limited set of merchants, then changed course, saying the first version was not flexible enough. Its <a href=\"https://chatgpt.com/merchants/\" target=\"_blank\" rel=\"noopener noreferrer\">merchant page</a> now says purchases are completed on merchant-owned sites or apps. A checkout using <a href=\"https://developers.openai.com/plugins/build/monetization\" target=\"_blank\" rel=\"noopener noreferrer\">ChatGPT's own payment sheet</a> remains in private beta for select marketplaces. Product recommendations, comparisons and shopping guidance continue.</p>"
+   ],
+   [
+    "<h2>Why Did ChatGPT Instant Checkout Fail?</h2>",
+    "<h2>Why Did OpenAI Change Course on Instant Checkout?</h2>"
+   ],
+   [
+    "<p>The honest answer is that the checkout layer was solving the wrong problem. People don't come to ChatGPT to buy things. They come to think through decisions, compare options, and get recommendations. The discovery intent is strong. The purchase intent, at the moment of the ChatGPT conversation, is lower than OpenAI anticipated.</p>",
+    "<p>OpenAI's stated reason was flexibility. Separately, <a href=\"https://www.wired.com/story/ai-lab-walmart-openai-shaking-up-agentic-shopping-deal/\" target=\"_blank\" rel=\"noopener noreferrer\">WIRED reported</a> that Walmart's test converted at roughly a third of the rate of shoppers who clicked through to Walmart's own site. That is one retailer's test, not a verdict on checkout inside AI. My interpretation is that many people use ChatGPT to think through a decision, and are less ready to pay in the same conversation.</p>"
+   ],
+   [
+    "<p>There's also the trust gap. Entering payment information or completing a transaction through a chat interface (one that users associate with research, not commerce) created friction rather than removing it. Buyers who are ready to purchase want to go to a platform they associate with safe transactions: Amazon, Walmart, their preferred DTC site.</p>",
+    "<p>Trust may be part of it too. Paying inside a chat window is unfamiliar, and a shopper who is ready to buy may prefer a store they already know, such as Amazon, Walmart or a brand's own site. That is also interpretation, not a reported finding.</p>"
+   ],
+   [
+    "That part didn't stick. The discovery part is thriving.",
+    "OpenAI has since put discovery first and left most checkout to merchants."
+   ],
+   [
+    "Transaction completion is not, at least not yet.",
+    "Completing the transaction is a different job, and OpenAI now leaves most of it to merchants."
+   ],
+   [
+    "<p><strong>Don't chase ChatGPT commerce integrations yet.</strong> OpenAI will iterate on this. The checkout feature will return in some form, better designed. When it does, sellers who have invested in quality content and listing fundamentals will plug in easily. Sellers who chased the half-baked version will have wasted time.</p>",
+    "<p><strong>Be selective about ChatGPT integrations.</strong> OpenAI is still changing how checkout works. Its <a href=\"https://chatgpt.com/merchants/\" target=\"_blank\" rel=\"noopener noreferrer\">merchant page</a> says most merchants start with a product feed and that apps are optional. Accurate product data is useful whichever checkout design lasts.</p>"
+   ],
+   [
+    "<p>The checkout layer failed. The discovery layer is thriving. And for marketplace sellers, that's the most important distinction in AI commerce right now.</p>",
+    "<p>OpenAI now puts discovery first and leaves most checkout to merchants. For marketplace sellers, that's the most important distinction in AI commerce right now.</p>"
+   ],
+   [
+    "<p>No. ChatGPT's product discovery and recommendation features remain active. What was pulled back was the direct Instant Checkout functionality that allowed users to complete purchases inside the ChatGPT interface. The discovery layer (browsing, comparing, and receiving product recommendations) continues to operate for hundreds of millions of users.</p>",
+    "<p>No. Product discovery and recommendations remain active. OpenAI moved away from a standalone Instant Checkout and toward checkout on merchant-owned sites and apps. A checkout using ChatGPT's own payment sheet is in private beta for select marketplaces.</p>"
+   ],
+   [
+    "<h3>Should I try to integrate with ChatGPT commerce when it relaunches?</h3>",
+    "<h3>Should I integrate with ChatGPT commerce now?</h3>"
+   ],
+   [
+    "<p>Focus on your marketplace fundamentals first. When ChatGPT relaunches its commerce layer in a more mature form, sellers with strong listing content and established marketplace presence will be the easiest to integrate, and the most likely to succeed. Chasing early, experimental commerce features before your core marketplace presence is solid is a distraction.</p>",
+    "<p>Start with accurate product data. OpenAI says most merchants begin with a product feed, and that apps are optional and best suited to larger merchants. If most of your sales happen on Amazon or Walmart, your listings there still come first.</p>"
+   ]
+  ],
+  "faqAnswer": [
+   [
+    "Did OpenAI completely shut down ChatGPT shopping?",
+    "No. Product discovery and recommendations remain active. OpenAI moved away from a standalone Instant Checkout and toward checkout on merchant-owned sites and apps. A checkout using ChatGPT's own payment sheet is in private beta for select marketplaces."
+   ],
+   [
+    "How does ChatGPT product discovery affect my Amazon listings?",
+    "When buyers research products in ChatGPT, they typically move to a marketplace to complete the purchase. Listings optimized for AI readability, with clear titles, attribute-focused bullets, and content that answers purchase questions, are more likely to surface in AI-generated recommendations and win the conversion when buyers arrive on Amazon or Walmart."
+   ],
+   [
+    "Should I try to integrate with ChatGPT commerce when it relaunches?",
+    "Start with accurate product data. OpenAI says most merchants begin with a product feed, and that apps are optional and best suited to larger merchants. If most of your sales happen on Amazon or Walmart, your listings there still come first."
+   ]
+  ],
+  "faqQuestion": [
+   [
+    "Should I try to integrate with ChatGPT commerce when it relaunches?",
+    "Should I integrate with ChatGPT commerce now?"
+   ]
+  ],
+  "fields": {
+   "excerpt": "OpenAI moved away from a standalone Instant Checkout and toward checkout that merchants own. For marketplace sellers, the focus on product discovery may be the better outcome.",
+   "meta_description": "OpenAI moved away from a standalone Instant Checkout toward checkout merchants own. What changed, what remains, and what it means for marketplace sellers."
+  },
+  "note": "<div class=\"callout-box\" style=\"border-left: 3px solid #c5a94e; background: rgba(197, 169, 78, 0.08);\"><p class=\"callout-label\">Correction ({{DATE}})</p><p>An earlier version said ChatGPT's transaction layer was gone and that Instant Checkout had failed. OpenAI moved away from a standalone Instant Checkout and toward checkout that merchants own. It did not remove every way to buy through ChatGPT. The affected passages have been corrected.</p></div>"
+ },
+ "chatgpt-sephora-retailer-apps": {
+  "content": [
+   [
+    "<p>The WHO/WHEN/WHERE/WHY framework Robert Hu uses with clients maps directly to how AI shopping agents evaluate products:</p>",
+    "<p>I use a WHO, WHEN, WHERE and WHY framework to check whether product content gives an AI shopping agent enough to work with:</p>"
+   ]
+  ],
+  "faqAnswer": [],
+  "faqQuestion": [],
+  "fields": {}
+ },
+ "claude-opus-4-6-inflection": {
+  "content": [
+   [
+    "<p>If you are rethinking how AI fits into your operations, explore digital transformation consulting to build workflows that match the capability of today's tools.</p>",
+    ""
+   ]
+  ],
+  "faqAnswer": [],
+  "faqQuestion": [],
+  "fields": {}
+ },
+ "adobe-ai-traffic-393-percent-retail": {
+  "content": [
+   [
+    "<p>Adobe's Q1 2026 report is the first data set that makes AI commerce undeniable. 393% growth. 42% higher conversion. 37% more revenue per visit. And 34% of retailer content invisible to the systems driving that growth.</p>",
+    "<p>Here is what <a href=\"https://business.adobe.com/blog/ai-traffic-surge-retail-sites-not-machine-readable\" target=\"_blank\" rel=\"noopener noreferrer\">Adobe reported</a>. Traffic from AI sources to U.S. retail sites grew 393% year over year in Q1 2026. In March, that traffic converted 42% better than non-AI traffic. On average, AI could not read 34% of the content on individual product pages, compared with about 25% on homepages.</p>"
+   ],
+   [
+    "<p>The brands that optimize now will compound their advantage every week between here and Black Friday. The brands that wait until Q3 will be optimizing during peak season, when the cost of mistakes is highest and the time to recover is shortest. I see listing optimization as a discipline, not a project. Adobe's data is the strongest quantitative case for that view I've seen.</p>",
+    "<p>Adobe did not report a test of whether improving a listing raises its sales or its chance of being recommended. My interpretation is that readable product content is worth maintaining, because an assistant can only use what it can read. I treat that as ongoing work, not a one-time project. Adobe's data makes the question worth testing. It does not answer it.</p>"
+   ],
+   [
+    "<li><strong>34% of retailer homepage content is invisible to AI models.</strong> Product pages average 66% visibility. The gap between winners and laggards is widening fast.</li>",
+    "<li><strong>AI can't read 34% of product page content, on average.</strong> Product pages scored 66% for readability and homepages scored 75%. Homepage scores ranged from 54.2% at the lowest-performing sites to 82.5% at the best.</li>"
+   ],
+   [
+    "<p>Adobe's most actionable finding is the visibility gap. Roughly <strong>34% of content on retailer homepages is invisible to AI models</strong>. Product pages fare slightly better at <strong>66% average visibility</strong>. Top retailers hit 82.5% visibility. The bottom tier sit at 54.2%.</p>",
+    "<p>Adobe also scored how much of a retail page AI can read. <a href=\"https://business.adobe.com/blog/ai-traffic-surge-retail-sites-not-machine-readable\" target=\"_blank\" rel=\"noopener noreferrer\">Product pages averaged 66%</a>, so about <strong>34% of their content was unreadable to AI</strong>. Homepages averaged 75%. The best-performing sites reached 82.5% on homepages, and the lowest-performing scored 54.2%.</p>"
+   ],
+   [
+    "<p>The 34% that's invisible to AI is also the 34% that won't get recommended by Rufus, Sparky, ChatGPT, or Gemini. You can have a best-selling product and still be invisible if your listing data isn't AI-readable.</p>",
+    "<p>Content an AI model can't read is content it can't use when it answers a shopper. Adobe's report does not measure how much that changes what gets recommended.</p>"
+   ],
+   [
+    "<p>These four dimensions are the difference between a listing AI can confidently recommend and one it skips. Adobe's 34% invisible number is what happens when listings answer only \"what is this\" and skip the rest.</p>",
+    "<p>These four dimensions are my framework, not Adobe's. Adobe's score measures whether AI can read the page. The framework asks whether what it reads answers the shopper's question.</p>"
+   ]
+  ],
+  "faqAnswer": [
+   [
+    "What percentage of retailer content is invisible to AI models?",
+    "Adobe found that AI could not read about 34% of the content on individual retail product pages, on average. Product pages scored 66% and homepages scored 75%. Homepage scores ranged from 54.2% at the lowest-performing sites to 82.5% at the best. The report does not measure how readability affects which brands AI assistants recommend."
+   ]
+  ],
+  "faqQuestion": [],
+  "fields": {
+   "excerpt": "Adobe's Q1 2026 data: AI traffic to U.S. retail sites grew 393%, converted 42% better in March, and met product pages where 34% of the content was unreadable to AI. What it shows, what it doesn't, and what sellers can check before Q4.",
+   "meta_description": "Adobe's Q1 2026 report: AI retail traffic up 393%, converts 42% better, and AI can't read 34% of product page content. What Amazon and Walmart sellers can do."
+  }
+ },
+ "amazon-price-fixing-lawsuit-dual-channel-sellers": {
+  "content": [
+   [
+    "One useful exercise is to model what Walmart and DTC pricing would look like if Amazon parity pressure eased by 20 to 30 percent.",
+    "One useful exercise is to run a hypothetical scenario: what would Walmart and DTC pricing look like if Amazon parity pressure eased by 20 to 30 percent? That range is an illustrative planning assumption, not a forecast of what the court or Amazon will do."
+   ]
+  ],
+  "faqAnswer": [],
+  "faqQuestion": [],
+  "fields": {}
+ }
+}
