@@ -6,6 +6,36 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.41 - Stripe referral fees article, Shift 06 expanded (2026-12-19)
+
+**What changed.**
+- New article: `/blog/stripe-referral-fees-ai-shopping-agents` ("Stripe Is Testing a Business Model for AI Shopping Agents"), with cover and social card.
+- `/ai-commerce-2027`: Shift 06 renamed "Advertising and commissions reshape
+  shopping incentives" and expanded to cover agent compensation alongside
+  advertising. Its anchor (`#advertising-shopping-interface`) is unchanged so
+  existing links keep working. Two tracker entries added: Stripe (December 18)
+  and Shopify (October 27, the expansion to merchant-funded commissions, not the
+  program launch). Page date and sitemap date moved to 2026-12-19. Protected
+  sentence unchanged.
+
+**Why.** Stripe documents a private preview in which an agent attaches a referral
+fee to a payment token, and Shopify's invite-led beta pays agent developers
+commissions. Commercial incentives now exist. Their effect on what agents
+recommend remains unproven, and the article and Shift 06 both say so.
+
+**Limits.** The Information's report is paywalled; only its public summary was
+read. The $100 example uses assumed costs and is contribution margin, not net
+profit. Neither company has disclosed participants or volume. Shopify's changelog
+says beta while its documentation says Developer Preview.
+
+**Follow-ups.** Recheck if Stripe adds fee reversals or either company publishes
+participants or ranking rules. The consulting reference in
+`chatgpt-shopping-pullback-sellers` still needs separate cleanup. Search Console
+indexing requests not made for this release; the Release 2.39 and 2.40 pages were
+requested on December 19.
+
+---
+
 ## Release 2.40 - Amazon Review Requests ads: open beta and billing update (2026-12-19)
 
 **What changed.** Supabase, via `scripts/update-amazon-review-requests-beta.mjs`

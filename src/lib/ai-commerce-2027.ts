@@ -10,7 +10,7 @@
  */
 
 export const PUBLISHED = '2026-09-21'
-export const LAST_UPDATED = '2026-12-16'
+export const LAST_UPDATED = '2026-12-19'
 export const READING_MINUTES = 25
 
 export const HEADLINE = 'AI Commerce 2027'
@@ -534,22 +534,25 @@ export const SHIFTS: Shift[] = [
   {
     "id": "advertising-shopping-interface",
     "number": "06",
-    "title": "Advertising moves inside the shopping interface",
-    "changed": "Paid placement entered conversational shopping, mostly by extending existing retail media systems to a new surface rather than by building new ones.",
+    "title": "Advertising and commissions reshape shopping incentives",
+    "changed": "Paid placement entered conversational shopping, mostly by extending existing retail media systems to a new surface rather than by building new ones. A second model is now being tested beside it: paying the agent a commission when a purchase completes.",
     "evidence": [
       "Criteo's documentation defines a retailer's AI shopping assistant as a Sponsored Products page type. Where a retailer enables it, existing campaigns become eligible by default, at standard cost per click, and the retailer's system or its LLM partner extracts keywords from the conversation and passes them as a standard ad request.",
       "Albertsons has run it since June.",
       "Walmart sells Sponsored Prompts inside Sparky.",
       "Amazon reports that shoppers who click its Sponsored Prompts convert 48% more often than those who do not.",
       "OpenAI began testing Sponsored Agents on September 16, a labeled conversation with a business's agent after an ad, and reported a $1 billion annualized run rate for ChatGPT Ads.",
-      "Google and TikTok are both connecting ad units to checkout."
+      "Google and TikTok are both connecting ad units to checkout.",
+      "Shopify's invite-led Promoted Placements beta pays agent developers a 0.3% base commission, and since October 27 it can include commissions that merchants fund through Shop Campaigns.",
+      "Stripe documents a private preview in which an agent can attach an agreed percentage referral fee to a shared payment token, invoiced to the business that pays it. Refunds do not reverse the fee during the preview."
     ],
     "why": [
-      "In Criteo's design the auction barely changes. The advertising system never reads the conversation: the assistant turns it back into a keyword, and the keyword enters the auction that already exists. Two things do change. Slots shrink, since an assistant typically shows three to five products rather than a page of results. And a new step appears: whoever turns the conversation into a query now shapes which advertisers compete."
+      "In Criteo's design the auction barely changes. The advertising system never reads the conversation: the assistant turns it back into a keyword, and the keyword enters the auction that already exists. Two things do change. Slots shrink, since an assistant typically shows three to five products rather than a page of results. And a new step appears: whoever turns the conversation into a query now shapes which advertisers compete.",
+      "Agent compensation is a different model. An ad pays for placement or a click. A commission pays for a completed purchase, and it can go to the same software that helped choose the product. The commercial incentive now exists. Its effect on recommendations has not been shown."
     ],
-    "consequence": "Filter reporting to the assistant surface before bidding on it. If you run an assistant, treat keyword extraction as a commercial system and decide how sponsored results are labeled before switching the inventory on. If a brand-run agent answers questions after an ad, decide what product data grounds it and who approves its claims.",
-    "unproven": "No platform has published performance data for sponsored placements inside an assistant against search. Amazon's comparison is between shoppers who clicked an ad and those who did not, which is not a measure of the ad's effect. The boundary between organic answer and paid placement is stated by platforms and has not been independently audited.",
-    "updatedView": "Revised. The original edition framed this shift as advertising becoming conversational. The evidence is more specific: existing retail media infrastructure is absorbing the conversation as a page type, while new conversational formats remain tests.",
+    "consequence": "Filter reporting to the assistant surface before bidding on it. If you run an assistant, treat keyword extraction as a commercial system and decide how sponsored results are labeled before switching the inventory on. If a brand-run agent answers questions after an ad, decide what product data grounds it and who approves its claims. Before agreeing to an agent commission, settle the rate, what happens on refunds, and whether the rate affects which products or merchants the agent shows.",
+    "unproven": "No platform has published performance data for sponsored placements inside an assistant against search. Amazon's comparison is between shoppers who clicked an ad and those who did not, which is not a measure of the ad's effect. The boundary between organic answer and paid placement is stated by platforms and has not been independently audited. I found no published evidence that a live shopping agent favors merchants that pay a higher commission, and none that rules it out. Neither Stripe nor Shopify has disclosed participants or volume.",
+    "updatedView": "Revised. The original edition framed this shift as advertising becoming conversational. The evidence is more specific: existing retail media infrastructure is absorbing the conversation as a page type, while new conversational formats remain tests. Expanded in December 2026 to cover agent compensation alongside advertising.",
     "notes": [
       {
         "label": "AI assistants as a retail media page type",
@@ -558,6 +561,10 @@ export const SHIFTS: Shift[] = [
       {
         "label": "the ad click becoming a conversation",
         "href": "/blog/openai-sponsored-agents-chatgpt-ads-shopify"
+      },
+      {
+        "label": "referral fees for AI shopping agents",
+        "href": "/blog/stripe-referral-fees-ai-shopping-agents"
       }
     ],
     "sources": [
@@ -580,6 +587,18 @@ export const SHIFTS: Shift[] = [
       {
         "label": "OpenAI, ChatGPT Ads run rate",
         "href": "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads/"
+      },
+      {
+        "label": "Shopify, Promoted Placements beta now includes Shop Campaigns",
+        "href": "https://shopify.dev/changelog/posts/promoted-placements-beta-now-includes-shop-campaigns"
+      },
+      {
+        "label": "Shopify, Earn with promoted placements",
+        "href": "https://shopify.dev/docs/agents/catalog/promoted-placement"
+      },
+      {
+        "label": "Stripe, referral fees with shared payment tokens",
+        "href": "https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens/referral-fees"
       }
     ]
   },
@@ -910,6 +929,15 @@ export type TrackerEntry = {
  */
 export const EVIDENCE_TRACKER: TrackerEntry[] = [
   {
+    date: '2026-12-18',
+    org: 'Stripe',
+    development: 'Reported to be testing referral fees for AI shopping agents. Documentation for the private preview lets an agent or marketplace attach an agreed percentage fee to a shared payment token; Stripe applies it to each captured amount and invoices the paying business monthly, and refunds and disputes do not reverse it during the preview',
+    affects: 'Advertising',
+    evidenceType: 'Platform documentation (private preview); press reporting',
+    changed: 'A payment credential can now carry the agent\'s commercial terms. The field accepts 0 to 50 percent, a technical range and not a standard rate. Stripe disclosed no merchants, negotiated rates or volume, and nothing shows whether the fee changes what an agent recommends',
+    href: '/blog/stripe-referral-fees-ai-shopping-agents',
+  },
+  {
     date: '2026-12-16',
     org: 'Adobe',
     development: 'Announced Personal Agent Optimization, new agent features in Sites Optimizer and Adobe Commerce Business Agent, with support for Personal Agent Protocol',
@@ -1023,6 +1051,15 @@ export const EVIDENCE_TRACKER: TrackerEntry[] = [
     evidenceType: 'Merger agreement (SEC filing) and company announcement',
     changed: 'A delivery network agreed to buy the grocery technology, fulfillment and retail media stack many retailers rent, framing its AI strategy as winning physical fulfillment rather than the assistant; pending, with no combined AI product announced',
     href: '/blog/doordash-instacart-physical-layer-ai-commerce',
+  },
+  {
+    date: '2026-10-27',
+    org: 'Shopify',
+    development: 'Expanded its invite-led Promoted Placements beta to include Shop Campaigns: agent developers can earn commissions that merchants fund, added to Shopify\'s 0.3% base rate, when the shopper buys in Shop',
+    affects: 'Advertising',
+    evidenceType: 'Developer changelog and documentation',
+    changed: 'Merchants can now fund what an agent\'s developer earns, and the total rate appears beside the product in catalog search results. The date marks this expansion, not the program\'s original launch. Shopify reverses commissions on refunded orders and tells developers to disclose them; it does not say whether the rate affects ranking, and disclosed no participants or volume',
+    href: '/blog/stripe-referral-fees-ai-shopping-agents',
   },
   {
     date: '2026-10-26',
