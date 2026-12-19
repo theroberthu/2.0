@@ -6,6 +6,40 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.40 - Amazon Review Requests ads: open beta and billing update (2026-12-19)
+
+**What changed.** Supabase, via `scripts/update-amazon-review-requests-beta.mjs`
+(approved by Robert, 2026-12-19, including the search title and description):
+- `/blog/amazon-review-requests-ads`: dated update box at the top; "When it
+  launches" is now "When it launched"; billing section rewritten; smaller edits
+  to where campaigns are created, buyers and geography, the Vine comparison,
+  the 3x result, neutrality, measurement, launch economics and the closing
+  question. Two new external links (Amazon Support Center, Ads API FAQ). 1,253
+  to 1,756 words.
+- Meta title "Amazon Review Requests Ads: Cost, $2 Minimum Bid, vs. Vine" (was
+  "... How They Work vs. Vine"), new meta description and excerpt. H1, slug,
+  tags and published date unchanged.
+
+**Why.** The article still said Amazon had not published billing and that the
+launch date was disputed. Amazon has since documented cost-per-click billing
+on a submitted rating or review, a $2.00 US minimum bid and a 7 to 150 day
+window. It was also the biggest click loser in Search Console: 5 clicks for
+November 19 to December 16 vs 25 in the previous 28 days, average position 9.9
+vs 7.0. Facts rechecked on Amazon's own pages on December 19 before writing.
+
+**Amazon's pages differ on one detail.** The Support Center counts the 7 to 150
+days from delivery; the Ads API FAQ says from purchase. The article follows the
+Support Center.
+
+**Live check (2026-12-19).** Page 200 with self canonical; new title and
+description live; every paragraph and heading matches the approved text; old
+billing and launch wording gone; dateModified December 19, datePublished
+October 7; all ten body links 200; 0 dashes. IndexNow accepted the URL. Google
+indexing not requested.
+
+**Follow-up.** Compare clicks and position about four weeks after release
+(mid-January 2027).
+
 ## Release 2.39 - Videos: airport runway snow removal, the Panama Canal's rain, Operation Christmas Drop (2026-12-19)
 
 **What changed.** In `src/lib/videos.ts`:
