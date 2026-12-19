@@ -6,6 +6,53 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.39 - Videos: airport runway snow removal, the Panama Canal's rain, Operation Christmas Drop (2026-12-19)
+
+**What changed.** In `src/lib/videos.ts`:
+- `/videos/airport-runway-snow-removal-condition-codes` ("How an Airport Gets
+  Its Runway Back in a Snowstorm", 5:10, Aviation and travel). Now the homepage
+  featured video (`FEATURED_VIDEO_SLUG`, was the Golden Gate page). Related:
+  NASA X-59 and UPS Worldport pages.
+- `/videos/panama-canal-locks-rain-water` ("Why the Panama Canal Runs on Rain",
+  3:58, Energy and infrastructure). Related: container port and Golden Gate
+  pages.
+- `/videos/operation-christmas-drop-parachute-delivery` ("How Christmas Gifts
+  Get Delivered by Parachute", 5:06, Delivery and logistics). Related: UPS
+  Worldport and Walmart Wing drone pages.
+- Three Shorts added to the top of the row: "Schneider's $850 Million AI
+  Cooling Bet" (Schneider page), "Amazon's Liquidation Math: $100 to $5-$10
+  Before Fees" (Amazon returns page; the YouTube title's en dash is a hyphen
+  here) and "The $850 Million Business Behind Keeping AI Cool" (NVIDIA cooling
+  and Schneider pages). Each Short's "Full story" link points to that page.
+- Six thumbnails under `public/images/videos/` and `public/images/shorts/`.
+
+**Why.** Six new uploads on the channel (December 15 to 17). Checks: DVIDS
+Joint Base Andrews snow operations (January 25, 2026, 24-hour operations); MSP
+Snow and Ice Control Plan 2025-2026, page 30 (full width in two passes,
+centerline to edge in an echelon formation, brooms and blowers, 1/2 inch snow
+and 1/4 inch slush triggers, inspections every three hours); NTSB DCA06MA009
+(December 8, 2005, runway 31C, probable cause and contributing factors); FAA
+SAFO 16009 (post-Midway method effective October 1, 2016, codes per runway
+third, coverage percentages, 25 percent threshold) and the pilot RCAM (6 dry,
+3 for more than 1/8 inch of snow, 1 ice). Panama Canal Authority pages (85
+feet, no pumps, 110 by 1,000 foot chambers; basins reuse up to 60 percent per
+lockage; Ancon's first official transit at the August 15, 1914 opening; driest
+October on record and 32 to 24 daily transits) and Sustainability Report 2025
+(drinking water for more than two million people, 2023 rainfall 30 percent
+below average); NASA Earth Observatory (August 18, 2023 Landsat image, about
+130 ships, draft 50 to 44 feet); Bloomberg via Transport Topics (Eneos,
+$3.975 million, November 8, 2023, on top of regular fees). Yap State
+Government December 8, 2026 post (Fais, Falalop and Asor on December 6; 75th
+anniversary; four countries; 82,000 pounds; 1952 Kapingamarangi origin; ham
+radio); Andersen AFB 2018 Fais photo captions (Bruce Best's radio role,
+training purpose, 156 miles from Yap, chiefs dividing supplies); DVIDS 2023
+Koror footage (longest-running DoD humanitarian and disaster relief mission).
+
+**Not in the cited sources.** The Christmas Drop video's documented drop at
+Mogmog (flag on the beach, boat on standby) and Bruce Best as a "volunteer";
+left off the page. The Chagres River dam that formed Gatún Lake is standard
+canal history but isn't on the pages checked; the page states it plainly.
+
 ## Release 2.38 - Personal Agent Protocol corrections and the Adobe agent tools article (2026-12-16)
 
 **What changed.**

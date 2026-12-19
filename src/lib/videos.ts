@@ -74,6 +74,427 @@ export function youtubeThumbnailUrl(id: string): string {
 
 export const VIDEOS: VideoEntry[] = [
   {
+    slug: 'airport-runway-snow-removal-condition-codes',
+    youtubeId: 'lMKVWAmbcUM',
+    youtubeTitle: 'How an Airport Gets Its Runway Back in a Snowstorm',
+    h1: 'How an Airport Gets Its Runway Back in a Snowstorm',
+    seoTitle: 'Airport Snow Removal: How Runways Get Cleared and Rated',
+    metaDescription:
+      'Plows can clear a runway in a snowstorm, but pilots still need to know how much grip is left. How airport plow convoys work and how runways are rated in thirds.',
+    dek: 'The plows make the pavement visible again. The report that follows them tells a landing crew what is still on it.',
+    uploadDate: '2026-12-17T16:00:37-08:00',
+    duration: 'PT5M10S',
+    durationLabel: '5 min',
+    topic: 'Aviation and travel',
+    subject: 'Runway snow removal',
+    thumbnail: '/images/videos/airport-runway-snow-removal-condition-codes.jpg',
+    thumbnailAlt: 'Video thumbnail: a line of yellow airport plows and brooms clearing a snow-covered runway in blowing snow, under the words Safe to Land?',
+    sections: [
+      {
+        paragraphs: [
+          'From inside the cab, it looks like a snowplow on any road. Then the rest of the convoy comes into view, and the road turns out to be a runway. Behind the blade, the pavement shows again, and it looks like the hard part is over. For the pilot of the next arrival, it isn’t. Seeing the pavement doesn’t say how much grip is left on it.',
+        ],
+      },
+      {
+        heading: 'Plowing a runway around the clock',
+        paragraphs: [
+          'On January 25, 2026, a significant snowstorm covered Joint Base Andrews in Maryland. Airmen from the 316th Civil Engineer Squadron and the 316th Logistics Readiness Squadron ran 24-hour snow operations to keep the airfield open. They weren’t clearing one lane for one truck. They were trying to get an entire runway back, in a whiteout where the edge of the pavement disappears and the next truck comes and goes in the snow.',
+        ],
+      },
+      {
+        heading: 'Why the trucks drive in a stagger',
+        paragraphs: [
+          'Watch the convoy from the side. The trucks aren’t bumper to bumper, and they aren’t side by side in a straight line. They’re staggered. The first blade pushes snow to one side, and the next blade picks up that ridge and carries it farther. Follow the snow instead of the trucks and it moves sideways across the runway, one strip at a time.',
+          'Minneapolis-St. Paul International Airport writes the same idea into its winter plan. Its standard practice is to plow and sweep a runway full length and full width in two passes, with multifunction equipment moving snow from the centerline to the edge in an echelon, or “conga-line,” formation. If each driver only cleared a personal lane, every lane would leave a ridge for the next one.',
+        ],
+      },
+      {
+        heading: 'What the blade leaves behind',
+        paragraphs: [
+          'A blade still leaves a thin layer behind. That’s the job of a rotating broom, which sweeps what the plow missed. Moving the big pile off the runway is a third job: high-speed blowers throw the snow from the runway edge, over the edge lights, into the areas between runways and taxiways. Each tool handles what the last one left.',
+          'The MSP plan also sets the triggers. Snow and ice control starts when dry or wet snow reaches half an inch, when slush reaches a quarter inch, or as soon as freezing rain or freezing drizzle begins. Open runways are inspected at least every three hours during active snowfall.',
+        ],
+      },
+      {
+        heading: 'When the weather undoes the work',
+        paragraphs: [
+          'Snow doesn’t have to fall straight down to change a runway. Wind can blow it back across a cleared section, and a change in temperature can change what the crew is dealing with. The strip that looked good when the trucks passed may be different by the time the next plane arrives, which is why the equipment makes another pass instead of heading back to the garage.',
+        ],
+      },
+      {
+        heading: 'Midway, December 2005',
+        paragraphs: [
+          'On December 8, 2005, Southwest Airlines Flight 1248 landed at Chicago Midway in winter weather and ran off the departure end of runway 31C. It went through the airport’s fences and struck a car on the road beyond, and a child in the car was killed.',
+          'The NTSB found that the probable cause was the pilots’ failure to use available reverse thrust in a timely manner, after their first experience with the airplane’s autobrake system distracted them. Contributing factors included the airline’s guidance on arrival landing distance calculations, which lacked a safety margin, and the pilots’ decision not to divert despite reports of poor braking action and a tailwind of more than 5 knots. No single extra plow pass would have fixed that. Knowing what is on a runway and knowing what a particular airplane can do on it are different problems.',
+        ],
+      },
+      {
+        heading: 'One runway, three condition codes',
+        paragraphs: [
+          'After the Midway overrun, the FAA and industry developed a new way to report runway conditions, which took effect in the United States on October 1, 2016. Airport operators assess the runway with the Runway Condition Assessment Matrix and report a runway condition code for each third of the runway, starting from the end in use. Each third also gets the contaminant, the percentage of coverage and, where it matters, the depth.',
+          'A code of 6 means dry. Lower codes describe worse conditions: more than an eighth of an inch of dry or wet snow is a 3, and ice is a 1. The codes are published in a Field Condition notice, and the FAA generates them only when more than 25 percent of the runway is contaminated. That is the detail a wide shot can’t give you: the third where the airplane touches down and the third where it is still slowing can be different.',
+          'The report describes the runway. It isn’t a yes or no for any airplane. A flight crew still has to work out the landing distance it needs for its aircraft, weight and wind, and if conditions change, the airport issues a new report.',
+        ],
+      },
+      {
+        heading: 'Back to the same pavement',
+        paragraphs: [
+          'For the person driving the plow, seeing the pavement again means the blade did its job. For the pilot, it is only the start of a decision. The trucks clear the snow. The last thing the airport has to take off that runway is uncertainty about what is still on it.',
+        ],
+      },
+    ],
+    takeaways: [
+      'Joint Base Andrews ran 24-hour snow operations during a significant snowstorm on January 25, 2026.',
+      'Minneapolis-St. Paul’s winter plan clears a runway full width in two passes, moving snow from the centerline to the edge in a staggered “conga-line” formation.',
+      'Plows, brooms and blowers each handle a different part of the job: the bulk of the snow, the thin layer left behind and the piles at the edge.',
+      'Since October 1, 2016, U.S. airports report a runway condition code from 6 (dry) down to 0 for each third of the runway, a system developed after the 2005 Midway overrun.',
+      'A condition report describes the runway. Each flight crew still works out its own landing distance from it.',
+    ],
+    chapters: [
+      { time: '0:00', label: 'The runway comes back into view' },
+      { time: '0:28', label: 'The people in the plows' },
+      { time: '0:57', label: 'Why the trucks drive in a stagger' },
+      { time: '1:36', label: 'What the blade leaves behind' },
+      { time: '2:16', label: 'The weather starts undoing the work' },
+      { time: '2:45', label: 'Why the handoff matters' },
+      { time: '3:17', label: 'One runway, three condition codes' },
+      { time: '4:32', label: 'Back to the same pavement' },
+    ],
+    sources: [
+      {
+        label: '316th CES and LRS conduct snow operations on JBA (DVIDS)',
+        date: 'January 25, 2026',
+        href: 'https://www.dvidshub.net/video/993845/316th-ces-and-lrs-conduct-snow-operations-jba',
+        note: 'The Joint Base Andrews snowstorm and the 24-hour snow removal operations.',
+      },
+      {
+        label: 'MSP Snow and Ice Control Plan 2025-2026 (Metropolitan Airports Commission)',
+        date: 'Revised October 9, 2025',
+        href: 'https://www.mymspconnect.com/sites/default/files/2025-10/MSP%20SICP%202025-2026.pdf#page=30',
+        note: 'Clearing a runway full width in two passes, the echelon formation from centerline to edge, the brooms and blowers, the snow depth triggers and the inspection interval.',
+      },
+      {
+        label: 'Runway Overrun and Collision, Southwest Airlines Flight 1248 (NTSB)',
+        date: 'Accident December 8, 2005',
+        href: 'https://www.ntsb.gov/investigations/Pages/DCA06MA009.aspx',
+        note: 'The Midway overrun, its probable cause and the contributing factors.',
+      },
+      {
+        label: 'SAFO 16009: Runway Assessment and Condition Reporting (FAA)',
+        date: 'August 15, 2016',
+        href: 'https://www.faa.gov/sites/faa.gov/files/about/initiatives/talpa/SAFO16009.pdf',
+        note: 'The post-Midway reporting method, effective October 1, 2016: condition codes for each third of the runway, coverage percentages and the 25 percent threshold.',
+      },
+      {
+        label: 'Operational Runway Condition Assessment Matrix (FAA)',
+        date: 'April 28, 2016',
+        href: 'https://www.faa.gov/sites/faa.gov/files/about/initiatives/talpa/TALPA-Pilot-RCAM.pdf',
+        note: 'What each runway condition code means, from 6 for a dry runway down to ice.',
+      },
+      {
+        label: 'Takeoff and Landing Performance Assessment (FAA)',
+        date: 'Checked December 18, 2026',
+        href: 'https://www.faa.gov/about/initiatives/talpa',
+        note: 'How Field Condition notices help pilots and planners work out the runway length they need.',
+      },
+    ],
+    sourcesNote:
+      'The footage comes from several Air Force bases and different operations, not one storm. The runway codes shown in the video are an illustration, not a live report or flight advice.',
+    related: [
+      {
+        href: '/videos/nasa-x59-no-front-window',
+        title: 'Why NASA Built a Jet With No Front Window',
+        note: 'Another look at the gap between what a pilot can see and what a pilot needs to know.',
+      },
+      {
+        href: '/videos/ups-worldport-holiday-package-connections',
+        title: 'The Deadline Your Holiday Package Has to Beat',
+        note: 'Another airport where ground work decides whether the night’s schedule holds.',
+      },
+    ],
+    credits:
+      'Joint Base Andrews footage, January 2026, by Julia Lebens / U.S. Air Force. Additional snow removal footage from McConnell AFB by Paula Arce, Eielson AFB by Nicholas Paczkowski, Joint Base Elmendorf-Richardson by Keola Vischi and Minot AFB by Vincent Padilla, all U.S. Air Force. Offutt AFB inspection photo by Charles J. Haymond / U.S. Air Force. Midway archive photograph from the NTSB investigation. The example runway codes are illustrative, not a live report or flight advice. Use of U.S. Department of Defense imagery does not imply endorsement. Original music and sound accents. Narration uses Robert Hu’s authorized cloned voice. Both covers use an actual convoy frame, and one adds Robert as an editorial composite.',
+    feature: {
+      eyebrow: 'Featured Video',
+      title: 'How an Airport Gets Its Runway Back in a Snowstorm',
+      description:
+        'A plow convoy can make a runway visible again. A condition report, made in thirds, tells the next landing crew how much grip is left.',
+      cta: 'Watch the video',
+    },
+  },
+  {
+    slug: 'panama-canal-locks-rain-water',
+    youtubeId: 'GWQuGsyMECc',
+    youtubeTitle: 'Why the Panama Canal Runs on Rain',
+    h1: 'Why the Panama Canal Runs on Rain',
+    seoTitle: 'How Panama Canal Locks Work, and Why They Depend on Rain',
+    metaDescription:
+      'Ships climb 85 feet into Gatún Lake to cross Panama. How the locks use gravity, not pumps, why the 2023 drought cut crossings and what one auction slot cost.',
+    dek: 'A ship crossing Panama climbs into a freshwater lake and comes back down. Every lift spends water the canal can only get from rain.',
+    uploadDate: '2026-12-16T16:00:00-08:00',
+    duration: 'PT3M58S',
+    durationLabel: '4 min',
+    topic: 'Energy and infrastructure',
+    subject: 'Panama Canal',
+    thumbnail: '/images/videos/panama-canal-locks-rain-water.jpg',
+    thumbnailAlt: 'Video thumbnail: the bow of a large car carrier inside a Panama Canal lock chamber, beside the words Ships Go Uphill?',
+    sections: [
+      {
+        paragraphs: [
+          'Watch the bow of a ship as it enters the Panama Canal. It is about to go uphill, and what lifts it is water that fell as rain. The canal is often pictured as a ditch between two oceans. For most of the crossing, though, the ship isn’t at sea level at all. It is floating on a freshwater lake about 85 feet above it.',
+        ],
+      },
+      {
+        heading: 'Inside the lock',
+        paragraphs: [
+          'Follow the white hospital ship Comfort, filmed crossing in 2015. As it enters a lock, the gates close behind it, and there is a closed gate ahead too. The clue is the waterline on the chamber wall. Nothing pushes the ship and nothing lifts it from below. Water flows in from higher up, through large culverts in the lock walls and openings in the chamber floor, and the ship rises with the surface.',
+          'When the water on both sides of the next gate is level, the gate opens and the ship moves up a step. The Panama Canal Authority says no pumps are used: gravity does the work. The original lock chambers are 110 feet wide and 1,000 feet long.',
+        ],
+      },
+      {
+        heading: 'The lake that makes it work',
+        paragraphs: [
+          'The climb leads to Gatún Lake. A dam on the Chagres River created it, so the builders could flood a broad stretch of the crossing instead of cutting a sea-level channel across the whole isthmus. Locks at each end do the climbing and the descending.',
+          'A 1914 photograph of the Ancon in the Gatún locks shows the same geometry as the modern footage: a ship between two walls, a gate across the water, one step at a time. The Ancon made the first official transit when the canal opened on August 15, 1914.',
+          'That choice tied the canal to the rain that refills the lake. The same watershed has a second job. The canal authority says it supplies drinking water for more than two million people.',
+        ],
+      },
+      {
+        heading: 'When the rain didn’t come',
+        paragraphs: [
+          'In 2023, the canal’s watershed had its third-driest year since 1950, with rainfall 30 percent below average. From March 1, the canal cut the maximum draft for the largest ships from 50 feet to 44, which limits how much a ship can carry. From July 30, it reduced the number of ships that could cross each day.',
+          'A Landsat 8 image from August 18, 2023 shows the result off the Pacific entrance: dots on the water that are ships waiting their turn. NASA reported about 130 vessels in the queue at the time, against a usual peak of around 90. October 2023 was the driest October on record, and the canal announced that daily transits would drop from 32 to 24 in November and keep falling. Improved rain in November and December let it raise them again in January instead.',
+        ],
+      },
+      {
+        heading: 'Paying for a place in line',
+        paragraphs: [
+          'For a shipper facing that queue, the choices are to wait, take a much longer route or bid for an earlier slot. On November 8, 2023, Bloomberg reported that Japan’s Eneos Group paid $3.975 million in an auction to secure a crossing, on top of the regular transit fees. That wasn’t the normal price of a trip. It was what one operator would pay for certainty when waiting and detouring both cost money.',
+          'A winning bid changes a ship’s place in line. It doesn’t add any water to the lake.',
+        ],
+      },
+      {
+        heading: 'Giving the water a second job',
+        paragraphs: [
+          'The newer Agua Clara and Cocolí locks, opened with the canal’s expansion, have water-saving basins beside each chamber. When a chamber is lowered, part of its water runs into the basins instead of flowing on toward the sea. The next time a ship needs raising, that stored water flows back in. The canal authority says the basins can reuse up to 60 percent of the water in each lockage. The older locks save water other ways, such as cross-filling between chambers and using intermediate gates to fill a shorter chamber for a shorter ship.',
+          'That is recovery, not a closed loop. Every crossing still needs fresh water from the lake.',
+        ],
+      },
+      {
+        heading: 'You can’t schedule the rain',
+        paragraphs: [
+          'When the Comfort clears the last lock, it looks like the end of a trip. Behind it, the next ship is already starting the same climb. The canal is famous for connecting two oceans. What keeps it running is the fresh water in between. The canal can schedule the ships. It can’t schedule the rain.',
+        ],
+      },
+    ],
+    takeaways: [
+      'Ships crossing the Panama Canal are lifted about 85 feet to Gatún Lake by water flowing downhill. The canal uses no pumps to raise them.',
+      'The same watershed supplies drinking water for more than two million people, so lake water is shared between ships and taps.',
+      'In 2023, rainfall in the canal watershed was 30 percent below average, and the canal cut both ship drafts and daily crossings.',
+      'On November 8, 2023, Eneos Group paid $3.975 million in an auction for one crossing slot, on top of the regular fees.',
+      'Water-saving basins at the expanded locks can reuse up to 60 percent of the water in each lockage.',
+    ],
+    chapters: [
+      { time: '0:00', label: 'A ship goes uphill' },
+      { time: '0:24', label: 'Inside the lock' },
+      { time: '1:12', label: 'The lake that makes it work' },
+      { time: '1:51', label: 'When the rain didn’t come' },
+      { time: '2:20', label: 'Paying for a place in line' },
+      { time: '2:53', label: 'Giving the water a second job' },
+      { time: '3:23', label: 'You can’t schedule the rain' },
+    ],
+    sources: [
+      {
+        label: 'Design of the Locks (Panama Canal Authority)',
+        date: 'Checked December 18, 2026',
+        href: 'https://pancanal.com/en/design-of-the-locks/',
+        note: 'Lifting ships 85 feet to Gatún Lake by gravity with no pumps, the culverts and floor openings, and the 110 by 1,000 foot chambers.',
+      },
+      {
+        label: 'Discover the Expanded Canal (Panama Canal Authority)',
+        date: 'Checked December 18, 2026',
+        href: 'https://pancanal.com/en/discover-the-expanded-canal/',
+        note: 'The water-saving basins for each chamber at Agua Clara and Cocolí, which can reuse up to 60 percent of the water per lockage.',
+      },
+      {
+        label: 'End of the Construction (Panama Canal Authority)',
+        date: 'Checked December 18, 2026',
+        href: 'https://pancanal.com/en/end-of-the-construction/',
+        note: 'The Ancon’s first official transit at the canal’s opening on August 15, 1914.',
+      },
+      {
+        label: 'Sustainability Report 2025 (Panama Canal Authority)',
+        date: 'Fiscal years 2024 and 2025',
+        href: 'https://pancanal.com/wp-content/uploads/2026/01/Sustainability-Report-2025-AC.pdf',
+        note: 'Drinking water for more than two million people, 2023 rainfall 30 percent below average, and the cross-filling and intermediate-gate measures.',
+      },
+      {
+        label: 'Navigating Change: A Timeline of Recent and Future Progress (Panama Canal Authority)',
+        date: 'Checked December 18, 2026',
+        href: 'https://pancanal.com/en/navigating-change-a-timeline-of-recent-future-progress-at-the-panama-canal/',
+        note: 'The driest October on record and the planned cut from 32 daily transits to 24, later reversed.',
+      },
+      {
+        label: 'Panama Canal Traffic Backup (NASA Earth Observatory)',
+        date: 'September 1, 2023',
+        href: 'https://science.nasa.gov/earth/earth-observatory/panama-canal-traffic-backup-151778/',
+        note: 'The August 18, 2023 Landsat 8 image, the queue of about 130 ships and the draft cut from 50 to 44 feet.',
+      },
+      {
+        label: '$4 Million Lets Shipper Cut to Front of Line at Panama Canal (Bloomberg via Transport Topics)',
+        date: 'November 8, 2023',
+        href: 'https://www.ttnews.com/articles/panama-canal-skip-congestion',
+        note: 'Eneos Group’s $3.975 million auction bid, paid on top of regular transit fees.',
+      },
+    ],
+    sourcesNote:
+      'The Comfort footage is from a 2015 transit and the timelapse from 2014. The 2023 drought and auction are historical examples. The winning bid bought one reservation, in addition to the regular toll.',
+    related: [
+      {
+        href: '/videos/why-containers-wait-at-port',
+        title: 'The Ship Arrived. Why Is Your Order Still Waiting?',
+        note: 'Another place where ships and cargo wait in line for a fixed amount of capacity.',
+      },
+      {
+        href: '/videos/golden-gate-bridge-zipper-truck',
+        title: 'Why the Golden Gate Bridge Moves Its Lanes',
+        note: 'Another piece of infrastructure built around sharing a limited resource.',
+      },
+    ],
+    credits:
+      'Comfort transit footage, Continuing Promise 2015, by the U.S. Navy, public domain in the United States, excerpts muted. Panama Canal timelapse, Caribbean to Pacific, 2014, by Morrison Mast (CC BY 3.0), excerpts retimed and muted; the thumbnail uses a frame with editorial text. ANCON in Gatun locks, 1914, by Bain News Service, Library of Congress. Landsat 8 image, August 18, 2023, by Wanmei Liang, NASA Earth Observatory / U.S. Geological Survey. Agua Clara water-saving basins photograph by Mariordo (Mario Roberto Durán Ortiz), CC BY-SA 4.0, shown as a separately credited still. Ocean ambience by jasinski (CC0). The appearance of U.S. Department of War visual information does not imply or constitute endorsement. Narration uses Robert Hu’s authorized AI voice.',
+    feature: {
+      eyebrow: 'Featured Video',
+      title: 'Why the Panama Canal Runs on Rain',
+      description:
+        'Ships cross Panama by climbing into a freshwater lake. When the rain fell short in 2023, crossings were cut and one slot sold for nearly $4 million.',
+      cta: 'Watch the video',
+    },
+  },
+  {
+    slug: 'operation-christmas-drop-parachute-delivery',
+    youtubeId: '67pYL4TlQkY',
+    youtubeTitle: 'How Christmas Gifts Get Delivered by Parachute',
+    h1: 'How Christmas Gifts Get Delivered by Parachute',
+    seoTitle: 'Operation Christmas Drop: How Gifts Arrive by Parachute',
+    metaDescription:
+      'Operation Christmas Drop parachutes supplies from C-130s to remote Pacific islands. How bundles are packed, why a radio link matters and who finishes the job.',
+    dek: 'Some Christmas packages never touch a runway. They leave a C-130 over the Pacific, and the delivery isn’t finished until someone on the island carries the box home.',
+    uploadDate: '2026-12-15T16:00:38-08:00',
+    duration: 'PT5M6S',
+    durationLabel: '5 min',
+    topic: 'Delivery and logistics',
+    subject: 'Operation Christmas Drop',
+    thumbnail: '/images/videos/operation-christmas-drop-parachute-delivery.jpg',
+    thumbnailAlt: 'Video thumbnail: a parachute bundle sliding off the open ramp of a cargo plane above a forested island coastline, under the words No Runway.',
+    sections: [
+      {
+        paragraphs: [
+          'A cardboard bundle slides off the open ramp of a cargo plane, its parachute opens, and it drops toward an island coastline. The plane never lands. Most Christmas packages end on a porch. These end wherever someone on the ground can reach them, and that raises the real question: who finishes the delivery?',
+        ],
+      },
+      {
+        heading: 'Packing the bundle in Guam',
+        paragraphs: [
+          'The trip starts on a table in Guam, where volunteers pack boxes with rice, fishing equipment, clothing, school supplies and toys. Everything has to fit into a bundle that can leave an airplane and still be useful when someone opens it. This is Operation Christmas Drop.',
+          'In December 2026, Yap State in Micronesia confirmed deliveries on Sunday, December 6, to Fais, to Falalop in Ulithi and to Asor. Fais is a small island about 156 miles northeast of Yap. It has a small airstrip, but according to the Air Force, islanders rarely get visitors, mail or supplies.',
+        ],
+      },
+      {
+        heading: 'The first Christmas Drop',
+        paragraphs: [
+          'The operation traces its start to 1952, when a U.S. Air Force weather aircraft flying over Kapingamarangi Atoll spotted people on the island waving up at it. In the story the Air Force and Yap State tell, the crew gathered what supplies it had on board and dropped them by parachute. Nobody had built a network around it yet.',
+          'What followed is how ordinary that improvised delivery became. People began collecting supplies on purpose, volunteers became part of the yearly routine, and crews from other countries joined in. Yap State says 2026 marked the operation’s 75th anniversary, with aircrews from the United States, South Korea, Japan and Australia delivering about 82,000 pounds of supplies to more than 56,000 people across roughly 1.8 million square miles.',
+        ],
+      },
+      {
+        heading: 'Where a box can land',
+        paragraphs: [
+          'Think about where a normal delivery ends. A driver can step out, walk around a puddle and tuck your box somewhere dry. A plane passing an island has nothing like those last few steps. A bundle can come down in the water, and the people collecting it have to be able to reach it safely. So the packaging and the drop location are really one problem. The box has to survive the fall, the crew needs somewhere to leave it, and someone on the island needs to know it is coming.',
+        ],
+      },
+      {
+        heading: 'The radio link',
+        paragraphs: [
+          'At the far end of the trip, the most useful piece of equipment may be a radio rather than the airplane. Bruce Best, a University of Guam researcher known as Brother Bruce, links the aircrews with the outer islands. The Air Force describes him as the line of communication between the islands and the crews, making sure each bundle arrives safely at its drop zone.',
+          'The crew can see the island from the air. People on the island know what the view from the ramp can’t show: where a package can be recovered that day and whether they are ready for it. In 2026, Yap State reported that aircrews again talked to island communities by ham radio as the planes flew over.',
+        ],
+      },
+      {
+        heading: 'Watch the bundle go',
+        paragraphs: [
+          'The edge of the ramp is where the flight crew hands off the job. From inside the plane, the moment the bundle drops is about the last anyone on board sees of it. The aircraft flies on, and the package still has a way to go.',
+          'The drops also have a second purpose. The Air Force calls Operation Christmas Drop a humanitarian aid and disaster relief training exercise that gives aircrews practice airdropping to remote, unsurveyed locations, and it describes the operation as the Defense Department’s longest-running humanitarian and disaster relief mission. Each December run gives the crews a real destination and a real handoff to get right.',
+        ],
+      },
+      {
+        heading: 'The Fais handoff',
+        paragraphs: [
+          'Photographs from Fais tell the rest of the story better than any shot from the air. In them, the parachute is no longer the point. Islanders carry the boxes from the drop site to the village, and village chiefs divide the supplies so they can be shared out equally.',
+          'You can plan the flight, pack the right things and get the bundle over the right stretch of ocean. Until someone on the receiving end takes it from there, all you have done is move a box. The best picture of a Christmas delivery turns out to be the one taken after the plane is gone.',
+        ],
+      },
+    ],
+    takeaways: [
+      'Operation Christmas Drop parachutes supplies from C-130 aircraft to remote Pacific islands every December. Yap State says 2026 marked its 75th anniversary.',
+      'It began in 1952, when an Air Force weather aircraft spotted people waving from Kapingamarangi Atoll.',
+      'In 2026, aircrews from the United States, South Korea, Japan and Australia delivered about 82,000 pounds of supplies, reaching Fais, Falalop and Asor on December 6.',
+      'A radio link with the islands, run by Bruce Best, tells crews where a bundle can safely land.',
+      'The Air Force also uses the drops as humanitarian and disaster relief training for its aircrews.',
+    ],
+    chapters: [
+      { time: '0:00', label: 'Over the open ramp' },
+      { time: '0:10', label: 'Packing the bundle in Guam' },
+      { time: '0:54', label: 'The first Christmas Drop' },
+      { time: '2:26', label: 'The radio link' },
+      { time: '3:20', label: 'Watch the bundle go' },
+      { time: '4:12', label: 'The Fais handoff' },
+    ],
+    sources: [
+      {
+        label: 'U.S. Air Force Delivers Christmas Gifts to Yap Outer Islands Through 75th Annual Operation Christmas Drop (Yap State Government)',
+        date: 'December 8, 2026',
+        href: 'https://www.yapstate.gov.fm/post/u-s-air-force-delivers-christmas-gifts-to-yap-outer-islands-through-75th-annual-operation-christmas',
+        note: 'The December 6, 2026 deliveries to Fais, Falalop and Asor, the 1952 origin, the four countries’ aircrews, the supplies packed in Guam, the 82,000 pounds delivered and the ham radio contact.',
+      },
+      {
+        label: 'Presents in the trees on Fais Island (Andersen Air Force Base)',
+        date: 'December 14, 2018',
+        href: 'https://www.andersen.af.mil/News/Article-Display/Article/1719618/presents-in-the-trees-on-fais-island/',
+        note: 'Photographs and captions from the 2018 Fais drop: Bruce Best’s radio role, the training purpose, Fais’s distance from Yap and how islanders carried and divided the supplies.',
+      },
+      {
+        label: 'OCD Bundle drops B-roll (DVIDS)',
+        date: 'December 4, 2023',
+        href: 'https://www.dvidshub.net/video/906556/ocd-bundle-drops-b-roll',
+        note: 'The 2023 drop over Koror, Palau, and the operation’s description as the Defense Department’s longest-running humanitarian and disaster relief mission.',
+      },
+    ],
+    sourcesNote:
+      'The ramp and release footage is from a 2023 drop over Koror, Palau. The closing photographs show separate deliveries on Fais in 2015 and 2018. The maps are explanatory illustrations.',
+    related: [
+      {
+        href: '/videos/ups-worldport-holiday-package-connections',
+        title: 'The Deadline Your Holiday Package Has to Beat',
+        note: 'The holiday delivery network most packages travel through, from a giant air hub.',
+      },
+      {
+        href: '/videos/walmart-wing-drone-delivery-economics',
+        title: 'Walmart’s $0 Drone Delivery: Who Pays for the Flight?',
+        note: 'Another delivery that ends with a package lowered from the air.',
+      },
+    ],
+    credits:
+      'Koror flight footage by Senior Airman Manuel Zamora / U.S. Air Force, public domain. Fais delivery photographs and Bruce Best photograph by William P. Coleman and Donald Hudson / U.S. Air Force. Fais recovery photograph, 2015, by Yasuo Osakabe / U.S. Air Force. Additional Air Force archive photographs by Yasuo Osakabe, Theanne Herrmann and Taylor Altier. Coastline data from Natural Earth. The maps are explanatory illustrations. Sound design is original. Narration uses Robert Hu’s authorized AI voice. One thumbnail includes an editorial composite of Robert. The appearance of U.S. Department of War visual information does not imply or constitute endorsement.',
+    feature: {
+      eyebrow: 'Featured Video',
+      title: 'How Christmas Gifts Get Delivered by Parachute',
+      description:
+        'Operation Christmas Drop parachutes supplies to remote Pacific islands. The plane never lands, so the delivery depends on a radio link and the people on the beach.',
+      cta: 'Watch the video',
+    },
+  },
+  {
     slug: 'golden-gate-bridge-zipper-truck',
     youtubeId: 'fFudsinjwjo',
     youtubeTitle: 'Why the Golden Gate Bridge Moves Its Lanes',
@@ -8956,7 +9377,7 @@ export const VIDEOS: VideoEntry[] = [
 ]
 
 /** Slug of the video shown in the homepage Featured Video slot, or null to hide it. */
-export const FEATURED_VIDEO_SLUG: string | null = 'golden-gate-bridge-zipper-truck'
+export const FEATURED_VIDEO_SLUG: string | null = 'airport-runway-snow-removal-condition-codes'
 
 export function getVideo(slug: string): VideoEntry | undefined {
   return VIDEOS.find((v) => v.slug === slug)
@@ -9005,6 +9426,9 @@ export type ShortEntry = {
 }
 
 export const SHORTS: ShortEntry[] = [
+  { youtubeId: 'Y-5ixErPQpY', title: 'The $850 Million Business Behind Keeping AI Cool', uploadDate: '2026-12-17T14:00:09-08:00', durationLabel: '0:42', thumbnail: '/images/shorts/Y-5ixErPQpY.jpg', related: ['nvidia-ai-computer-liquid-cooling-plumbing', 'schneider-motivair-ai-liquid-cooling'] },
+  { youtubeId: 'TV88zv6_pHw', title: 'Amazon’s Liquidation Math: $100 to $5-$10 Before Fees', uploadDate: '2026-12-16T14:00:32-08:00', durationLabel: '0:46', thumbnail: '/images/shorts/TV88zv6_pHw.jpg', related: ['amazon-returns-after-refund'] },
+  { youtubeId: 'YHWmQFWABfQ', title: 'Schneider’s $850 Million AI Cooling Bet', uploadDate: '2026-12-15T14:00:11-08:00', durationLabel: '0:55', thumbnail: '/images/shorts/YHWmQFWABfQ.jpg', related: ['schneider-motivair-ai-liquid-cooling'] },
   { youtubeId: 'Ljsw_Acclp8', title: 'Samsung’s $489 Starting Price Isn’t Profit', uploadDate: '2026-12-14T14:00:15-08:00', durationLabel: '0:57', thumbnail: '/images/shorts/Ljsw_Acclp8.jpg', related: ['samsung-certified-re-newed-phones'] },
   { youtubeId: '-fER-_732GQ', title: 'Instacart’s $55M to $80M AI Cart Exit Estimate', uploadDate: '2026-12-13T14:00:39-08:00', durationLabel: '0:50', thumbnail: '/images/shorts/-fER-_732GQ.jpg', related: ['instacart-caper-cart-wind-down'] },
   { youtubeId: 'ZGjUeqrpX3Q', title: 'Why Airlines Can Pay GE by the Flight Hour', uploadDate: '2026-12-12T14:00:06-08:00', durationLabel: '0:44', thumbnail: '/images/shorts/ZGjUeqrpX3Q.jpg', related: ['ge-aerospace-engine-services-after-sale'] },
