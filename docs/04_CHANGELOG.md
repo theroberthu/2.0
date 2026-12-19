@@ -6,6 +6,19 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.45 - ChatGPT Wallet availability noted in Shift 02 (2026-12-19)
+
+**What changed.** One sentence added to the ChatGPT Wallet evidence in AI Commerce
+2027 Shift 02: OpenAI's help center listed Wallet as temporarily unavailable as of
+December 19.
+
+**Source.** OpenAI help center, "Making purchases with ChatGPT Wallet", read
+December 19.
+
+**Follow-ups.** Recheck Wallet's status and update the sentence when it returns.
+
+---
+
 ## Release 2.44 - Corrections to three articles and AI Commerce 2027 Shift 02 (2026-12-19)
 
 **What changed.** Reviewed passages, via
