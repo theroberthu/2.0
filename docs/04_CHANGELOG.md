@@ -6,6 +6,35 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.42 - Client wording removed from ten legacy articles (2026-12-19)
+
+**What changed.** One passage in each of ten articles, via
+`scripts/update-client-positioning-ten-posts.mjs`. Titles, search metadata,
+slugs, links and publication dates are unchanged.
+- `chatgpt-shopping-pullback-sellers` ("across clients")
+- "the brands he works with" in `amazon-rufus-ai-shopping-sellers`,
+  `shopify-agentic-merit-based-shopping`, `walmart-negative-feedback-rate`,
+  `amazon-rufus-account-memory`, `amazon-buy-for-me-scraping-dtc`,
+  `walmart-search-analytics-sparky-optimization`,
+  `amazon-walmart-divergent-strategies-2026`,
+  `amazon-price-fixing-lawsuit-dual-channel-sellers` and
+  `adobe-ai-traffic-393-percent-retail`
+
+**Why.** Consulting is retired, and several passages claimed client results
+(better conversion, beating larger ad budgets) with no published evidence. Those
+claims were removed, not reworded. The pullback article also implied ChatGPT
+reads Amazon listings; Amazon's robots.txt disallowed OpenAI's crawlers across
+the site on December 19.
+
+**Follow-ups.** Not changed, found in the same scan: "uses with clients" in
+`chatgpt-sephora-retailer-apps` and a consulting call to action in
+`claude-opus-4-6-inflection`. The pullback article's "transaction layer is gone"
+correction and the em dashes in its FAQ data remain on the legacy list. Search
+Console indexing for the two Release 2.41 pages was refused on December 19
+(daily quota) and needs resubmitting.
+
+---
+
 ## Release 2.41 - Stripe referral fees article, Shift 06 expanded (2026-12-19)
 
 **What changed.**
