@@ -6,6 +6,36 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.47 - Videos: Southwest assigned seating, the Mackinaw icebreaker (2026-12-20)
+
+**What changed.** In `src/lib/videos.ts`:
+- `/videos/southwest-assigned-seating-extra-legroom` ("Why Southwest Gave Up Open
+  Seating", 4:38, Aviation and travel). Now the homepage featured video
+  (`FEATURED_VIDEO_SLUG`, was the airport runway page). Related: Royal Caribbean
+  and GE Aerospace pages.
+- `/videos/coast-guard-icebreaker-mackinaw-wilfred-sykes` ("How a 240-Foot
+  Icebreaker Freed a 678-Foot Freighter", 4:20, Delivery and logistics). Related:
+  Panama Canal and airport runway pages.
+- Two Shorts added to the top of the row: "Chipotle's App Can't Roll Your Burrito"
+  (Chipotlane page) and "750 Products. But Whose Products?" (L'Oreal page).
+- Four thumbnails under `public/images/videos/` and `public/images/shorts/`.
+
+**Why.** Four new uploads on the channel (December 18 and 19). Checks: Southwest
+10-K for 2025 (June 18, 1971 start, January 27, 2026 switch, 143 to 137 seats),
+10-Q for the third quarter of 2026 (passenger extras sold separately, $898 million
+against $612 million, bag fees and seating combined), October 21 results (1.0 point
+of fourth-quarter unit cost growth from removing six seats) and seat specifications
+page; American Maritime Officers account, DVIDS captions, Coast Guard cutter
+characteristics (32 inches of level ice at 3 knots) and the Lake Carriers' fleet list.
+
+**Notes.** The union gives the Wilfred Sykes as 661 feet (registered length); the
+page uses 678 feet overall and says so. The channel trailer is not listed on the
+site. No blog post pairing added.
+
+**Follow-ups.** Google indexing not requested.
+
+---
+
 ## Release 2.46 - Source added for ChatGPT Wallet availability (2026-12-20)
 
 **What changed.** OpenAI's help article "Making purchases with ChatGPT Wallet" added

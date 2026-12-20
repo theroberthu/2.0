@@ -74,6 +74,301 @@ export function youtubeThumbnailUrl(id: string): string {
 
 export const VIDEOS: VideoEntry[] = [
   {
+    slug: 'southwest-assigned-seating-extra-legroom',
+    youtubeId: 'Nmg5IR-s9QI',
+    youtubeTitle: 'Why Southwest Gave Up Open Seating',
+    h1: 'Why Southwest Gave Up Open Seating',
+    seoTitle: 'Why Southwest Ended Open Seating and Removed Six Seats',
+    metaDescription:
+      'Southwest began assigning seats on January 27, 2026, and took six seats out of each 737-700 to sell more legroom. What changed and what the trade costs.',
+    dek: 'Southwest can now sell you a specific seat. To sell you more room in it, the airline first had to take six seats out of the plane.',
+    uploadDate: '2026-12-19T16:00:30-08:00',
+    duration: 'PT4M38S',
+    durationLabel: '5 min',
+    topic: 'Aviation and travel',
+    subject: 'Southwest assigned seating',
+    thumbnail: '/images/videos/southwest-assigned-seating-extra-legroom.jpg',
+    thumbnailAlt: 'Video thumbnail: a smiling passenger in an airplane window seat beside the Southwest logo and the words Window Seat Battles Over',
+    sections: [
+      {
+        paragraphs: [
+          'A Southwest boarding pass used to say something like B38. It looked like a seat number, but it was a place in line. The video follows Maya, an illustrative passenger flying home to Dallas from Las Vegas, who wants one thing: a window. Under open seating, she had to walk down the aisle and take whichever one was left.',
+        ],
+      },
+      {
+        heading: 'How open seating ended',
+        paragraphs: [
+          'Southwest started flying on June 18, 1971, with three Boeing 737s linking Dallas, Houston and San Antonio. Over the decades, open seating became one of the things its regulars knew by heart.',
+          'In July 2024, the airline announced a change. It said its research showed that 80% of its customers, and 86% of potential customers, preferred an assigned seat. The last open-seating flight was a red-eye from Honolulu to Los Angeles on the night of January 26, 2026. Assigned seating began across the network the next day.',
+        ],
+      },
+      {
+        heading: 'What a passenger can choose now',
+        paragraphs: [
+          'There are three kinds of seat: standard, preferred (near the front) and extra legroom. A Choice fare includes a standard seat picked at booking. A Basic fare gets a standard seat assigned at check-in, unless the passenger pays to choose one. Passengers still board in groups, but nobody is racing for the window anymore.',
+        ],
+      },
+      {
+        heading: 'Where the extra legroom came from',
+        paragraphs: [
+          'Assigning seats explains how Southwest can sell a particular window. Selling more room took a physical change. The airline’s 737-700 had 143 seats. Southwest removed one row, which left 137, and it finished that work in January 2026.',
+          'The space from that row didn’t stay in one place. The plan was to spread it across several rows and create 40 extra-legroom seats. Southwest now lists 35 to 36 inches of pitch for those seats on the 737-700, against 31 to 33 inches for standard and preferred seats. Pitch is the distance from a point on one seat to the same point on the seat in front.',
+        ],
+      },
+      {
+        heading: 'When six seats matter',
+        paragraphs: [
+          'If 130 people want a flight, both cabins can carry them, and the newer one has more space to sell. If 143 people want it, six of them no longer fit. The flight still needs a crew, a gate and fuel, so those costs are spread over fewer seats.',
+          'Southwest has put a number on that. In its October 2026 outlook, it expected fourth-quarter unit costs, excluding fuel, special items and profit sharing, to rise 4.0% to 4.5% from a year earlier. One percentage point of that came from removing the six seats.',
+        ],
+      },
+      {
+        heading: 'What the filings show, and what they don’t',
+        paragraphs: [
+          'There is revenue on the other side. In the third quarter of 2026, Southwest reported $898 million in extras sold separately to passengers, up from $612 million a year earlier. It credited that increase to two things together: bag fees, which began in May 2025, and assigned and extra-legroom seating.',
+          'That combined figure is as far as the filing goes. Southwest doesn’t report how much came from seating alone, or whether removing the six seats has paid off by itself.',
+        ],
+      },
+      {
+        heading: 'Same window, different trip',
+        paragraphs: [
+          'Maya ends up with the same view she had last time. The difference is that she picked it days earlier, from her kitchen. For Southwest, the bet is that what people will pay for the seats that remain is worth more than one more row of tickets.',
+        ],
+      },
+    ],
+    takeaways: [
+      'Southwest’s last open-seating flight left Honolulu for Los Angeles on January 26, 2026. Assigned seating began the next day.',
+      'Southwest removed one row from its 737-700s, going from 143 seats to 137, to make room for extra-legroom seats.',
+      'Extra-legroom seats on the 737-700 have 35 to 36 inches of pitch, compared with 31 to 33 inches for standard and preferred seats.',
+      'Southwest expected the six missing seats to add one percentage point to its unit cost growth, excluding fuel, in the fourth quarter of 2026.',
+      'Southwest reports higher revenue from bag fees and seating combined. It doesn’t publish a separate profit figure for the seat removal.',
+    ],
+    chapters: [
+      { time: '0:00', label: 'Six seats out' },
+      { time: '0:11', label: 'What B38 used to mean' },
+      { time: '0:48', label: 'How Southwest got here' },
+      { time: '1:18', label: 'The end of open seating' },
+      { time: '1:36', label: 'Choosing the window' },
+      { time: '2:21', label: 'Where the extra legroom came from' },
+      { time: '3:16', label: 'When six seats matter' },
+      { time: '4:06', label: 'Same trip, a different choice' },
+    ],
+    sources: [
+      {
+        label: 'Southwest Airlines 2025 annual report (Form 10-K)',
+        date: 'Year ended December 31, 2025',
+        href: 'https://investors.southwest.com/sec-filings/all-sec-filings/content/0000092380-26-000004/luv-20251231.htm',
+        note: 'The 1971 start, the January 27, 2026 switch, the seat and fare types, and the 737-700 going from 143 seats to 137.',
+      },
+      {
+        label: 'Southwest Airlines third-quarter 2026 report (Form 10-Q)',
+        date: 'Quarter ended September 30, 2026',
+        href: 'https://investors.southwest.com/sec-filings/all-sec-filings/content/0000092380-26-000107/luv-20260930.htm',
+        note: 'Passenger extras sold separately, and the reasons Southwest gives for the increase.',
+      },
+      {
+        label: 'Southwest Airlines Reports Third Quarter 2026 Results',
+        date: 'October 21, 2026',
+        href: 'https://investors.southwest.com/news-events/press-releases/detail/1947/southwest-airlines-reports-third-quarter-2026-results-record-revenue-performance-drives-year-over-year-margin-expansion',
+        note: 'The fourth-quarter unit cost outlook and the one-point effect of removing six seats.',
+      },
+      {
+        label: 'Airplane Seat Specifications (Southwest Airlines)',
+        date: 'Checked December 20, 2026',
+        href: 'https://support.southwest.com/helpcenter/article/airplane-specifications',
+        note: 'Seat count and seat pitch on the 737-700.',
+      },
+      {
+        label: 'Southwest Airlines moves to assigned seats (Good Morning America)',
+        date: 'July 2024',
+        href: 'https://www.goodmorningamerica.com/travel/story/southwest-airlines-moves-assigned-seats-adds-premium-cabin-112261721',
+        note: 'The airline’s research on how many customers preferred an assigned seat.',
+      },
+      {
+        label: 'Southwest ends open seating era with final flight (FOX 11 Los Angeles)',
+        date: 'January 2026',
+        href: 'https://www.foxla.com/news/southwest-open-seating-ends-assigned-seating',
+        note: 'The last open-seating flight, from Honolulu to Los Angeles.',
+      },
+      {
+        label: 'Southwest completes 737-700 cabin modifications (FlightGlobal)',
+        date: 'January 22, 2026',
+        href: 'https://www.flightglobal.com/fleets/southwest-completes-737-700-cabin-modifications-for-assigned-seating-launch/166024.article',
+        note: 'One row removed from each 737-700 before the switch.',
+      },
+      {
+        label: 'A Detailed Look at Southwest’s Assigned and Extra Legroom Seating Plan (Cranky Flier)',
+        date: 'October 1, 2024',
+        href: 'https://crankyflier.com/2024/10/01/a-detailed-look-at-southwests-assigned-and-extra-legroom-seating-plan/',
+        note: 'The plan for 40 extra-legroom seats on the 737-700.',
+      },
+    ],
+    sourcesNote:
+      'Maya and her trip are illustrative. The 130 and 143 passenger examples show how the seat count works and aren’t Southwest booking data.',
+    related: [
+      {
+        href: '/videos/royal-caribbean-sandals-vacation-strategy',
+        title: 'Royal Caribbean’s Sandals Deal: Selling More of the Vacation',
+        note: 'Another travel company working out how to earn more from each customer.',
+      },
+      {
+        href: '/videos/ge-aerospace-engine-services-after-sale',
+        title: 'Why GE’s Bigger Business Starts After the Engine Sale',
+        note: 'Another aviation business where the first sale is only part of the money.',
+      },
+    ],
+    credits:
+      'Southwest 737-700 takeoff footage by Tomás Del Coro, CC BY-SA 4.0. Portland runway footage by PDX Aviation, CC BY 3.0. Airport corridor footage from Mixkit. Southwest 737-800 cabin photo by Amadscientist, CC BY-SA 4.0. Dallas Love Field photo, 1972, by Bob Smith, National Archives/DOCUMERICA. Southwest 737 at San Antonio, 1975, by RuthAS, CC BY 3.0. Footage and photos were trimmed, cropped or color-adjusted. Music: “Cylinder Seven” by Chris Zabriskie, CC BY 4.0, trimmed and mixed. Maya’s trip, booking screens, boarding passes and cabin diagrams are illustrative. Narration uses Robert Hu’s authorized voice clone.',
+    feature: {
+      eyebrow: 'Featured Video',
+      title: 'Why Southwest Gave Up Open Seating',
+      description:
+        'Southwest took six seats out of its 737-700s so it could sell more room in the ones it kept. Here is what that trade gives passengers, and what it costs the airline.',
+      cta: 'Watch the video',
+    },
+  },
+  {
+    slug: 'coast-guard-icebreaker-mackinaw-wilfred-sykes',
+    youtubeId: 'xQdgKR5ZE2U',
+    youtubeTitle: 'How a 240-Foot Icebreaker Freed a 678-Foot Freighter',
+    h1: 'How a 240-Foot Icebreaker Freed a 678-Foot Freighter',
+    seoTitle: 'How an Icebreaker Frees a Ship Stuck in Great Lakes Ice',
+    metaDescription:
+      'In January 2026, ice on Lake Huron stopped the freighter Wilfred Sykes. How the Coast Guard cutter Mackinaw broke it free and led it through the Straits.',
+    dek: 'The freighter was nearly three times as long. The icebreaker was built for the one thing the freighter couldn’t do.',
+    uploadDate: '2026-12-18T16:00:31-08:00',
+    duration: 'PT4M20S',
+    durationLabel: '4 min',
+    topic: 'Delivery and logistics',
+    subject: 'Great Lakes icebreaking',
+    thumbnail: '/images/videos/coast-guard-icebreaker-mackinaw-wilfred-sykes.jpg',
+    thumbnailAlt: 'Video thumbnail: the freighter Wilfred Sykes held in lake ice, seen from the deck of the icebreaker Mackinaw, with the words It won’t budge',
+    sections: [
+      {
+        paragraphs: [
+          'On January 21, 2026, the freighter Wilfred Sykes sat stuck in the ice on Lake Huron, near the Straits of Mackinac. It is 678 feet long and had a load to deliver on the other side. The ship sent to free it, the Coast Guard cutter Mackinaw, is 240 feet long.',
+        ],
+      },
+      {
+        heading: 'A load bound for Burns Harbor',
+        paragraphs: [
+          'The trip began on the Rouge River near Detroit, where the crew spent about 30 hours loading in bitter cold. The load was going to Burns Harbor, Indiana. After that, the ship was headed to Milwaukee for the winter.',
+          'Getting from Lake Huron into Lake Michigan means passing through the Straits of Mackinac. The Sykes made it 1.2 miles past Round Island Light before heavy ice stopped it. This ship was launched in 1949 for Inland Steel, was the largest on the Great Lakes until 1952, and set a number of cargo records in its early years. None of that helps a hull that can’t move forward.',
+        ],
+      },
+      {
+        heading: 'How the bow breaks ice',
+        paragraphs: [
+          'Two Mackinaws laid end to end would still be almost 200 feet shorter than the Sykes. But the two ships are built for different jobs. The freighter’s length makes room for cargo. The icebreaker’s advantage is at the front, where its hull meets the ice.',
+          'The underside of an icebreaker’s bow slopes upward, so as the ship moves ahead, the bow rides onto the edge of the ice. The ship’s weight then presses down and bends the sheet until it cracks. The video compares it to a cracker, which is hard to crush from both ends and easy to snap by bending. The Coast Guard rates the Mackinaw to break 32 inches of level ice at 3 knots, about a brisk walk.',
+        ],
+      },
+      {
+        heading: 'Unstuck isn’t the same as delivered',
+        paragraphs: [
+          'Breaking the ice around a hull gets a ship loose. It doesn’t clear the miles of ice still ahead. So after freeing the Sykes, the Mackinaw took the lead and escorted it through the Straits, with the freighter following in ice the cutter had already broken.',
+          'Michael Grzesiek, the captain of the Sykes, told the American Maritime Officers union that the sailing was good with the cutter ahead. Even so, a trip that normally takes three days took six. The Sykes unloaded at Burns Harbor and reached Milwaukee at about 8 a.m. on January 24, where it tied up for the winter beside another freighter, the Joseph L. Block.',
+        ],
+      },
+      {
+        heading: 'Why a small ship matters to a big supply chain',
+        paragraphs: [
+          'The Sykes wasn’t a one-off. The Coast Guard sends icebreakers to help ships on the Great Lakes every winter under a mission it calls Operation Taconite. The Sykes can carry about 24,000 tons in a trip, and a mile of heavy ice can hold up all of it.',
+          'The Mackinaw didn’t move the cargo, and it didn’t have to clear the lake. It only had to open the stretch of water the freighter needed next.',
+        ],
+      },
+    ],
+    takeaways: [
+      'The 678-foot freighter Wilfred Sykes was stuck in Lake Huron ice on January 21, 2026, 1.2 miles past Round Island Light.',
+      'An icebreaker’s sloped bow rides onto the ice, and the ship’s weight bends the sheet until it cracks.',
+      'The Coast Guard rates the 240-foot Mackinaw to break 32 inches of level ice at 3 knots.',
+      'After breaking the Sykes free, the Mackinaw led it through the Straits of Mackinac.',
+      'A trip that normally takes three days took six. The Sykes unloaded at Burns Harbor and reached Milwaukee on January 24.',
+    ],
+    chapters: [
+      { time: '0:00', label: 'Ice cracks' },
+      { time: '0:20', label: 'The Sykes heads for Burns Harbor' },
+      { time: '1:12', label: 'The Mackinaw arrives' },
+      { time: '1:45', label: 'How the bow breaks ice' },
+      { time: '2:36', label: 'The rescue' },
+      { time: '3:15', label: 'The delivery and winter berth' },
+      { time: '4:02', label: 'What the icebreaker delivered' },
+    ],
+    sources: [
+      {
+        label: 'Ice Breaking in Focus as Vessels Complete Voyages to Winter Berths (American Maritime Officers)',
+        date: 'January 30, 2026',
+        href: 'https://www.amo-union.org/ice-breaking-in-focus-as-vessels-complete-voyages-to-winter-berths/',
+        note: 'The crew’s account: the loading, where the ship got stuck, the escort, the six-day trip and the arrival in Milwaukee.',
+      },
+      {
+        label: 'Coast Guard Cutter Mackinaw frees vessel from ice on Lake Huron, photo 1 (DVIDS)',
+        date: 'January 21, 2026',
+        href: 'https://www.dvidshub.net/image/9487584/',
+        note: 'The Mackinaw arriving to help the Sykes, and the Operation Taconite mission.',
+      },
+      {
+        label: 'Coast Guard Cutter Mackinaw frees vessel from ice on Lake Huron, photo 2 (DVIDS)',
+        date: 'January 21, 2026',
+        href: 'https://www.dvidshub.net/image/9487591/',
+        note: 'The Sykes stuck near the Straits of Mackinac, then freed and escorted.',
+      },
+      {
+        label: 'Coast Guard Cutter Mackinaw frees vessel from ice on Lake Huron, video (DVIDS)',
+        date: 'January 21, 2026',
+        href: 'https://www.dvidshub.net/video/993526/',
+        note: 'Footage of the Mackinaw clearing a path for the Sykes.',
+      },
+      {
+        label: 'CGC Mackinaw characteristics (U.S. Coast Guard)',
+        date: 'Checked December 20, 2026',
+        href: 'https://www.atlanticarea.uscg.mil/Our-Organization/District-9/Ninth-District-Staff/Prevention-Division/Cutters/MACKINAW/Characteristics/',
+        note: 'The cutter’s length and its level-ice rating.',
+      },
+      {
+        label: 'Fleet list (Lake Carriers’ Association)',
+        date: 'Checked December 20, 2026',
+        href: 'https://lcaships.com/about/fleet/',
+        note: 'The length and per-trip capacity of the Wilfred Sykes.',
+      },
+      {
+        label: 'Wilfred Sykes (Great Lakes Vessel History)',
+        date: 'Checked December 20, 2026',
+        href: 'https://www.greatlakesvesselhistory.com/histories-by-name/s/sykes-wilfred',
+        note: 'The June 28, 1949 launch and the ship’s overall and registered lengths.',
+      },
+      {
+        label: 'Wilfred Sykes (Wisconsin Marine Historical Society)',
+        date: 'Checked December 20, 2026',
+        href: 'https://wmhs.org/?p=2744',
+        note: 'Inland Steel ownership, its years as the largest ship on the lakes and its early cargo records.',
+      },
+    ],
+    sourcesNote:
+      'The union’s account gives the Sykes as 661 feet, which matches its registered length. The 678 feet used here is the length overall. The route map and the side views of the icebreaker are illustrations, and some icebreaking footage shows other Coast Guard operations.',
+    related: [
+      {
+        href: '/videos/panama-canal-locks-rain-water',
+        title: 'Why the Panama Canal Runs on Rain',
+        note: 'Another shipping route where water conditions decide which ships get through.',
+      },
+      {
+        href: '/videos/airport-runway-snow-removal-condition-codes',
+        title: 'How an Airport Gets Its Runway Back in a Snowstorm',
+        note: 'Another winter crew clearing the way so someone else can move.',
+      },
+    ],
+    credits:
+      'Wilfred Sykes rescue footage and photos, January 21, 2026, U.S. Coast Guard Great Lakes; photos by Lt. j.g. William Erekson. Arctic icebreaking footage aboard the Healy by Chief Petty Officer Matthew Masaschi, U.S. Coast Guard. Mackinaw archive footage, January 2025, U.S. Coast Guard. Round Island Light photo by Dale Fisher, U.S. Army Corps of Engineers. Burns Harbor photo by Ken Lund, cropped, CC BY-SA 2.0. Maps use Natural Earth data. The thumbnail uses a Coast Guard photo, and a version showing Robert on deck is an editorial composite. Use of U.S. Department of Defense imagery does not imply endorsement. Narration uses Robert Hu’s authorized AI voice.',
+    feature: {
+      eyebrow: 'Featured Video',
+      title: 'How a 240-Foot Icebreaker Freed a 678-Foot Freighter',
+      description:
+        'Ice stopped a Great Lakes freighter with a load to deliver. A ship about a third as long broke it free and led it through.',
+      cta: 'Watch the video',
+    },
+  },
+  {
     slug: 'airport-runway-snow-removal-condition-codes',
     youtubeId: 'lMKVWAmbcUM',
     youtubeTitle: 'How an Airport Gets Its Runway Back in a Snowstorm',
@@ -9377,7 +9672,7 @@ export const VIDEOS: VideoEntry[] = [
 ]
 
 /** Slug of the video shown in the homepage Featured Video slot, or null to hide it. */
-export const FEATURED_VIDEO_SLUG: string | null = 'airport-runway-snow-removal-condition-codes'
+export const FEATURED_VIDEO_SLUG: string | null = 'southwest-assigned-seating-extra-legroom'
 
 export function getVideo(slug: string): VideoEntry | undefined {
   return VIDEOS.find((v) => v.slug === slug)
@@ -9426,6 +9721,8 @@ export type ShortEntry = {
 }
 
 export const SHORTS: ShortEntry[] = [
+  { youtubeId: 'z4jq-IeqGqc', title: 'Chipotle’s App Can’t Roll Your Burrito', uploadDate: '2026-12-19T14:00:10-08:00', durationLabel: '0:25', thumbnail: '/images/shorts/z4jq-IeqGqc.jpg', related: ['chipotle-chipotlane-pickup-lane'] },
+  { youtubeId: 'AXe9yWZBNas', title: '750 Products. But Whose Products?', uploadDate: '2026-12-18T14:00:21-08:00', durationLabel: '0:49', thumbnail: '/images/shorts/AXe9yWZBNas.jpg', related: ['loreal-chatgpt-beauty-counter'] },
   { youtubeId: 'Y-5ixErPQpY', title: 'The $850 Million Business Behind Keeping AI Cool', uploadDate: '2026-12-17T14:00:09-08:00', durationLabel: '0:42', thumbnail: '/images/shorts/Y-5ixErPQpY.jpg', related: ['nvidia-ai-computer-liquid-cooling-plumbing', 'schneider-motivair-ai-liquid-cooling'] },
   { youtubeId: 'TV88zv6_pHw', title: 'Amazon’s Liquidation Math: $100 to $5-$10 Before Fees', uploadDate: '2026-12-16T14:00:32-08:00', durationLabel: '0:46', thumbnail: '/images/shorts/TV88zv6_pHw.jpg', related: ['amazon-returns-after-refund'] },
   { youtubeId: 'YHWmQFWABfQ', title: 'Schneider’s $850 Million AI Cooling Bet', uploadDate: '2026-12-15T14:00:11-08:00', durationLabel: '0:55', thumbnail: '/images/shorts/YHWmQFWABfQ.jpg', related: ['schneider-motivair-ai-liquid-cooling'] },
