@@ -6,6 +6,17 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.46 - Source added for ChatGPT Wallet availability (2026-12-20)
+
+**What changed.** OpenAI's help article "Making purchases with ChatGPT Wallet" added
+to the AI Commerce 2027 Shift 02 sources, supporting the availability sentence from
+Release 2.45. Page and sitemap dates moved to December 20.
+
+**Source check.** The article still listed Wallet as temporarily unavailable on
+December 20.
+
+---
+
 ## Release 2.45 - ChatGPT Wallet availability noted in Shift 02 (2026-12-19)
 
 **What changed.** One sentence added to the ChatGPT Wallet evidence in AI Commerce

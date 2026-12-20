@@ -10,7 +10,7 @@
  */
 
 export const PUBLISHED = '2026-09-21'
-export const LAST_UPDATED = '2026-12-19'
+export const LAST_UPDATED = '2026-12-20'
 export const READING_MINUTES = 25
 
 export const HEADLINE = 'AI Commerce 2027'
@@ -349,6 +349,10 @@ export const SHIFTS: Shift[] = [
       {
         "label": "OpenAI, Introducing ChatGPT Wallet",
         "href": "https://openai.com/index/introducing-chatgpt-wallet/"
+      },
+      {
+        "label": "OpenAI, Making purchases with ChatGPT Wallet",
+        "href": "https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet"
       },
       {
         "label": "OpenAI, monetization for apps in ChatGPT",
