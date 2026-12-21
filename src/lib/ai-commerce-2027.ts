@@ -823,7 +823,7 @@ export const COUNTERARGUMENTS: Counterargument[] = [
   {
     "claim": "Major retailers may prefer selective integrations over open access.",
     "verdict": "Accepted, and already happening",
-    "detail": "Amazon blocks outside agents while opening its seller tools to Claude. Walmart first brought Sparky into other AI surfaces, then opened an Agent Gateway that admits outside agents under Walmart-controlled identity, permissions and transaction rules, starting with Meta's Muse in November. Openness is being granted per relationship, not per protocol."
+    "detail": "Amazon blocks outside agents that try to shop its store on their own, supplies its assistant's recommendations to one, Instinct, while keeping checkout, and opens its seller tools to Claude. Walmart first brought Sparky into other AI surfaces, then opened an Agent Gateway that admits outside agents under Walmart-controlled identity, permissions and transaction rules, starting with Meta's Muse in November. Openness is being granted per relationship, not per protocol."
   },
   {
     "claim": "Consumers may not delegate high-value purchases.",
@@ -969,6 +969,15 @@ export type TrackerEntry = {
  * the top of this array.
  */
 export const EVIDENCE_TRACKER: TrackerEntry[] = [
+  {
+    date: '2026-12-21',
+    org: 'Amazon and Instinct',
+    development: 'U.S. Instinct users can get product recommendations from Amazon\'s store in iMessage and RCS chats, supplied by Alexa for Shopping through what Amazon calls its Shopping Model Context Protocol; no Amazon account is needed to see them, and the shopper completes the purchase on Amazon\'s app or website',
+    affects: 'Website handoff',
+    evidenceType: 'Company announcement; press reporting for advertising',
+    changed: 'Amazon distributed its shopping intelligence through another company\'s agent without transferring checkout: its assistant supplies the products and the purchase stays on Amazon. Amazon disclosed no financial terms or usage and did not say whether other agents will get the same access. GeekWire reports the recommendations include sponsored items',
+    href: '/blog/amazon-instinct-ai-agent-alexa-for-shopping',
+  },
   {
     date: '2026-12-18',
     org: 'Stripe',

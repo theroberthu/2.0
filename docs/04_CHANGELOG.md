@@ -6,6 +6,44 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.49 - Amazon and Instinct article, corrections to seven pages (2026-12-21)
+
+**What changed.** Copy approved by Robert ("Ship it", 2026-12-21) after editorial
+PASS on round 2.
+- New article: `/blog/amazon-instinct-ai-agent-alexa-for-shopping` ("Amazon Lets
+  an Outside AI Agent In. But It Still Controls the Checkout."), search title
+  "Amazon and Instinct: What an Outside AI Agent Can Do on Amazon", 1,072 words,
+  with cover and social card. Inserted by `scripts/insert-amazon-instinct-post.mjs`.
+- Supabase, via `scripts/update-amazon-instinct-corrections.mjs`:
+  `amazon-ai-walled-garden` (dated update note and four edits, FAQ structured data
+  included), `amazon-walmart-divergent-strategies-2026` (update note and six
+  edits), `youtube-amazon-shopping-discovery-transaction` and
+  `retailers-ai-traffic-customer-ownership` (one added sentence each),
+  `walmart-agent-gateway-agent-profiles` (update note). Original claims kept with
+  their dates; publication dates unchanged.
+- `/ai-commerce-2027`: selective-integrations counterargument updated in the
+  present tense; tracker entry for December 21 (Website handoff). Page date was
+  already 2026-12-21 from Release 2.48. No signal changes.
+- `/geo/walmart-sparky`: one sentence added on Amazon's assistant reaching
+  Instinct; `dateModified` and sitemap date moved to 2026-12-21
+  (`datePublished` stays 2026-06-22).
+
+**Why.** On December 21, Amazon and Instinct announced that U.S. Instinct users
+can get recommendations from Amazon's store through Alexa for Shopping, with
+checkout on Amazon. Several pages said no outside agent had authorized access to
+Amazon, and one said Rufus had no ads, which Amazon Ads contradicted in June.
+
+**Limits.** Sponsored items in Instinct are GeekWire's reporting, attributed in
+the article. Amazon disclosed no terms, usage, seller eligibility or Shopping MCP
+documentation. Instinct's own announcement was not found. Reuters was read
+through its syndicated wire.
+
+**Follow-ups.** Shopify spend permissions: separate article and an AI Commerce
+2027 review. The Rufus name in older posts stays on the legacy triage list. Google
+indexing not requested.
+
+---
+
 ## Release 2.48 - AI Commerce 2027: signals rechecked (2026-12-21)
 
 **What changed.** In `src/lib/ai-commerce-2027.ts`, the copy Robert approved from

@@ -17,7 +17,7 @@ const STATIC_LAST_MODIFIED = {
   blog: new Date('2026-03-18'),
   geo: new Date('2026-12-02'),
   geoAlexaForShopping: new Date('2026-11-15'),
-  geoWalmartSparky: new Date('2026-06-22'),
+  geoWalmartSparky: new Date('2026-12-21'),
   // Move with MODIFIED in src/app/aeo/page.tsx.
   aeo: new Date('2026-11-24'),
   // Living research page: bump this whenever LAST_UPDATED in

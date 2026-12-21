@@ -52,7 +52,7 @@ const articleSchema = {
     },
   },
   datePublished: '2026-06-22',
-  dateModified: '2026-06-22',
+  dateModified: '2026-12-21',
   mainEntityOfPage: {
     '@type': 'WebPage',
     '@id': `${SITE_URL}/geo/walmart-sparky`,
@@ -258,7 +258,7 @@ export default function WalmartSparkyPage() {
             <div>
               <h3 className="text-lg font-semibold text-white mb-3">The cross-platform dimension: one catalog, three surfaces</h3>
               <p className="text-[15px] text-gray-400 leading-relaxed">
-                This is what makes Sparky different from Amazon&apos;s walled approach. Sparky does not stay inside Walmart. It travels. The same assistant operates on Walmart.com, in the Walmart app, and embedded inside ChatGPT and Gemini conversations, all reading the same catalog. Optimize the listing once and the improvement propagates across every surface Sparky touches. Roughly 200,000 Walmart products were available in ChatGPT during the earlier integration phase, and Sparky now carries that catalog into those conversations directly. The practical takeaway for sellers: a single clean Walmart listing is not a single-surface asset. It is the input three different AI surfaces read. The cross-platform mechanics are covered in{' '}
+                This is what makes Sparky different from Amazon&apos;s more guarded approach. Amazon&apos;s assistant now supplies recommendations to one outside agent, Instinct, but the purchase stays on Amazon. Sparky does not stay inside Walmart. It travels. The same assistant operates on Walmart.com, in the Walmart app, and embedded inside ChatGPT and Gemini conversations, all reading the same catalog. Optimize the listing once and the improvement propagates across every surface Sparky touches. Roughly 200,000 Walmart products were available in ChatGPT during the earlier integration phase, and Sparky now carries that catalog into those conversations directly. The practical takeaway for sellers: a single clean Walmart listing is not a single-surface asset. It is the input three different AI surfaces read. The cross-platform mechanics are covered in{' '}
                 <Link href="/blog/walmart-sparky-chatgpt-gemini" className="text-brand-accent hover:text-white transition-colors underline underline-offset-2">how Sparky travels into ChatGPT and Gemini</Link>.
               </p>
             </div>
