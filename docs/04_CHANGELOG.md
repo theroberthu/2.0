@@ -6,6 +6,44 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.48 - AI Commerce 2027: signals rechecked (2026-12-21)
+
+**What changed.** In `src/lib/ai-commerce-2027.ts`, the copy Robert approved from
+the December 20 recheck of all 12 signals:
+- Signals 1 (agent order share), 8 (liability framework) and 10 (ad performance)
+  move from Not yet to Partly, each with a status note. Signal 5 stays Partly with
+  sephora.com added and Etsy noted on version 0.3. Result: 4 Partly, 8 Not yet.
+- A fourth correction note in "What changed in this update": the page said
+  DoorDash gave the only agent order count (Uber gave one on November 4), that no
+  liability framework existed (Visa's rule makes the cardholder responsible for a
+  registered agent provider), and that no platform had published ad performance
+  against search (OpenAI did on October 5).
+- Rewritten: the short version's second finding, the update closing note, the
+  "unproven" lines of Shifts 04, 05 and 06, the agent volume counterargument, the
+  method note and the first evidence number.
+- Four evidence tracker entries (Adyen and Triple Whale, Uber, Visa, OpenAI) and
+  five sources on Shifts 04, 05 and 06.
+- `LAST_UPDATED` and `STATIC_LAST_MODIFIED.aiCommerce2027` moved to 2026-12-21.
+
+**Why.** Moving `LAST_UPDATED` in earlier releases moved the signals "as of" date
+without a recheck. Sources: Adyen's report page (under 0.5% of online retail
+transactions agentic over Black Friday weekend), Triple Whale (5,708 agent orders
+and 35,114,181 total orders, no share given), Uber's official Q3 transcript, Visa's
+public rules (October 2026, 4.1.23.10), OpenAI's October 5 ads post.
+
+**Notes.** The protected sentence "Infrastructure exists. Adoption evidence does
+not." is unchanged at Robert's direction. No share is computed from Triple
+Whale's totals because it does not say both cover the same stores. Not used:
+Stripe Link's $20 million (secondary only), Shopify's 6.6x (filing returned 403),
+Microsoft Clarity's sessions, Mastercard rules (not read). The signal checks were
+run on December 20; the page's "as of" line shows the release date, December 21.
+
+**Follow-ups.** Release 2.47's "Google indexing not requested" was overtaken: the
+Southwest and icebreaker pages, the Stripe article and AI Commerce 2027 passed Test
+Live URL and were requested for indexing on December 20.
+
+---
+
 ## Release 2.47 - Videos: Southwest assigned seating, the Mackinaw icebreaker (2026-12-20)
 
 **What changed.** In `src/lib/videos.ts`:

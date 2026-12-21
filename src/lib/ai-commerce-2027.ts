@@ -10,7 +10,7 @@
  */
 
 export const PUBLISHED = '2026-09-21'
-export const LAST_UPDATED = '2026-12-20'
+export const LAST_UPDATED = '2026-12-21'
 export const READING_MINUTES = 25
 
 export const HEADLINE = 'AI Commerce 2027'
@@ -27,7 +27,7 @@ export type Ref = { label: string; href: string }
 /** "The short version": five one-sentence findings. */
 export const SHORT_VERSION: string[] = [
   "AI commerce starts when software is given authority to act inside a commercial system, such as placing an order or changing a price. AI that only helps a person decide is AI-assisted ecommerce.",
-  "Software can now act at every layer of the stack. No platform reports what share of its orders agents place, and the only published comparison of checkout inside an AI surface against a merchant's own checkout favored the merchant.",
+  "Software can now act at every layer of the stack. The first figures from platforms put agent orders well below 1% of the total, and the only published comparison of checkout inside an AI surface against a merchant's own checkout favored the merchant.",
   "Software is getting write access to the merchant's business faster than to the shopper's wallet. It can already reprice, restock, reallocate ad budgets and send campaigns, while every agent purchase I can verify still needs a person's approval or a rule the person set in advance.",
   "Who shows the checkout and who owns the order are now separate questions. In every architecture shipped so far, the merchant stays merchant of record, however much of the purchase screen it gives up.",
   "The constraint for 2027 is authority design, not model capability: who is acting, for whom, with what permission, what record is kept, and how the result is measured."
@@ -55,7 +55,8 @@ export const UPDATE_NOTES: string[] = [
   "One correction: the original edition described WebMCP as a draft standard behind a browser flag. Shopify had already shipped WebMCP tools across every Liquid storefront six weeks earlier.",
   "A second correction: the November 24 update said Personal Agent Protocol was not yet in production and that I could not find an implementation. Shopify had already switched it on for its online stores on November 13. The protocol is available. I have found no published figures on its use.",
   "A third correction: earlier versions said OpenAI did not withdraw native checkout. That understated the change. OpenAI's merchant page now describes a move away from a standalone Instant Checkout and toward merchant-owned checkout. A checkout using ChatGPT's own payment sheet remains in private beta for select marketplaces.",
-  "The opening line still holds. Infrastructure exists. Adoption evidence does not. Usage of AI shopping assistants is large and published. The share of orders placed by agents is still not. The only count so far came from DoorDash in October: \"several hundred orders in total\" from third-party agents, which its chief executive called \"a fairly low use case.\""
+  "A fourth correction: three statements here were out of date when I rechecked the watchlist on December 20. This report said DoorDash had given the only count of agent orders, but Uber gave one on its November 4 earnings call. It said no dispute or liability framework had been published for an authorized agent's mistake, but Visa's rules already made the cardholder responsible for the actions of a registered agent provider. And it said no platform had published ad performance inside an assistant against search, but OpenAI published one advertiser's result on October 5.",
+  "The opening line still holds. Infrastructure exists. Adoption evidence does not. Usage of AI shopping assistants is large and published. Figures for orders placed by agents have started to appear, and they are very small. Adyen put agentic transactions below 0.5% of online retail transactions over Black Friday weekend. Uber reported about 500 Uber Eats orders and four rides from AI agents. DoorDash reported \"several hundred orders in total\" from third-party agents. No one has published a market-wide share."
 ]
 
 export type StackLayer = { layer: string; decides: string; authority: string; see?: { href: string; label: string } }
@@ -435,7 +436,7 @@ export const SHIFTS: Shift[] = [
       "There are two measurement problems. Consideration measurement asks what the AI retrieved, compared, rejected and recommended. Transaction measurement asks what happened after the shopper entered the commerce flow. The transaction half now has a real denominator: UCP Analytics divides purchases by Buy clicks. The consideration half still has none. No product reports how often a merchant was eligible for an answer and lost it."
     ],
     "consequence": "Reconcile AI-surface purchases against your order system, and cart transfers against completed orders on your own site. Report delegation separately: research, recommendation, cart building, approved purchase, standing authority and unattended orders are six different behaviors, and a single adoption percentage hides which one your business is seeing. Treat \"AI-attributed orders\" as a description of where a sale completed, not proof the AI created the demand.",
-    "unproven": "There is no cross-platform definition of an AI impression, no consideration denominator, and no platform, network or retailer reporting agent-initiated orders as a share of its total. DoorDash's \"several hundred orders\" from third-party agents is a count with no period or denominator attached. Shopify's tripling is a growth rate on an undisclosed base. Accertify, a fraud-screening provider, has published two figures for its own clients. In March it reported a measured share: 7,741 of 3.878 billion transactions between December 1, 2025 and March 15, 2026 were \"agentic.\" In November it reported a bound: among one client group, \"agent-facilitated\" transactions appeared in \"well under 1%\" of Black Friday purchases. The samples, periods and labels differ, so the two are not a trend, and neither is defined as agent-initiated or covers a market.",
+    "unproven": "There is no cross-platform definition of an AI impression, no consideration denominator, and no exact, defined share of orders placed by agents. Adyen published a bound: fewer than 0.5% of online retail transactions on Black Friday weekend were \"agentic.\" Triple Whale reported 5,708 agent-placed orders and 35,114,181 total orders for the same weekend, without saying whether both cover the same stores. Uber reported about 500 Uber Eats orders and four rides from AI agents, next to about 320 million trips in one week across both services, and did not say whether the agent counts cover that week. DoorDash's \"several hundred orders\" from third-party agents is a count with no period or denominator attached. Shopify's tripling is a growth rate on an undisclosed base. Accertify, a fraud-screening provider, has published two figures for its own clients. In March it reported a measured share: 7,741 of 3.878 billion transactions between December 1, 2025 and March 15, 2026 were \"agentic.\" In November it reported a bound: among one client group, \"agent-facilitated\" transactions appeared in \"well under 1%\" of Black Friday purchases. The samples, periods and labels differ, so the two are not a trend, and neither is defined as agent-initiated or covers a market.",
     "updatedView": "Revised. The original edition framed this as GEO becoming an operating discipline. The more useful line is between consideration and transaction, because only one side is being measured, and it is not the side marketers most need.",
     "notes": [
       {
@@ -467,6 +468,18 @@ export const SHIFTS: Shift[] = [
       {
         "label": "Shopify second quarter 2026 earnings call transcript",
         "href": "https://www.fool.com/earnings/call-transcripts/2026/08/12/shopify-shop-q2-2026-earnings-call-transcript/"
+      },
+      {
+        "label": "Adyen, Black Friday and Cyber Monday 2026 report",
+        "href": "https://bfcm.adyen.com/report"
+      },
+      {
+        "label": "Triple Whale, 2026 BFCM report",
+        "href": "https://www.triplewhale.com/bfcm-2026"
+      },
+      {
+        "label": "Uber, Q3 2026 earnings call transcript",
+        "href": "https://s23.q4cdn.com/407969754/files/doc_events/2026/Nov/04/Uber-Q3-Earnings-Call-Transcript.pdf"
       }
     ]
   },
@@ -490,7 +503,7 @@ export const SHIFTS: Shift[] = [
       "There is a seventh question upstream of all six. Anthropic's Project Swap, a controlled 201-person agent market, found its agents' rankings agreed with participants' own pairwise preferences 61% of the time, and attributed 85% of the market's shortfall to imperfect models of what people wanted rather than to negotiation. An agent can be fully authorized and still buy the wrong thing. In Visa's November benchmark, 54% of failed simulated shopping runs still ended in a purchase decision, before any checkout or payment."
     ],
     "consequence": "Decide now what your business will allow an identified agent to do, by action: read a policy, check stock, build a cart, place an order, change an address. Retain evidence of what was authorized and what was executed, because disputes will turn on it.",
-    "unproven": "Nothing published shows one network accepting another's agent verification without its own check. There is no published dispute or liability framework for an authorized agent's mistake, and no data on false declines of legitimate agent transactions. Personal Agent Protocol is now deployed, but a live file shows that an agent can reach a store, not that any agent has. I found no count of sessions or orders that came through it, and Shopify staff said in November that nothing documented marks an order as coming from a protocol session.",
+    "unproven": "Nothing published shows one network accepting another's agent verification without its own check. Visa's rules make the cardholder responsible for any action a registered agent provider takes in an agent transaction, as if the cardholder had made it. I found no separate dispute process in those rules for an agent that misreads an instruction. There is no data on false declines of legitimate agent transactions. Personal Agent Protocol is now deployed, but a live file shows that an agent can reach a store, not that any agent has. I found no count of sessions or orders that came through it, and Shopify staff said in November that nothing documented marks an order as coming from a protocol session.",
     "updatedView": "Strengthened. In September, consumer and merchant authorization were \"being built by different parties on different timelines.\" Personal Agent Protocol proposes putting both grants in one session, and the Muse dispute showed what happens without either. Two months later, Walmart admitted the same agent under limits the customer sets inside a Walmart account.",
     "notes": [
       {
@@ -546,6 +559,10 @@ export const SHIFTS: Shift[] = [
       {
         "label": "Walmart, Meta's Muse can now shop Walmart",
         "href": "https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse"
+      },
+      {
+        "label": "Visa Core Rules, October 2026, section 4.1.23.10",
+        "href": "https://usa.visa.com/dam/VCOM/download/about-visa/visa-rules-public.pdf"
       }
     ]
   },
@@ -569,7 +586,7 @@ export const SHIFTS: Shift[] = [
       "Agent compensation is a different model. An ad pays for placement or a click. A commission pays for a completed purchase, and it can go to the same software that helped choose the product. The commercial incentive now exists. Its effect on recommendations has not been shown."
     ],
     "consequence": "Filter reporting to the assistant surface before bidding on it. If you run an assistant, treat keyword extraction as a commercial system and decide how sponsored results are labeled before switching the inventory on. If a brand-run agent answers questions after an ad, decide what product data grounds it and who approves its claims. Before agreeing to an agent commission, settle the rate, what happens on refunds, and whether the rate affects which products or merchants the agent shows.",
-    "unproven": "No platform has published performance data for sponsored placements inside an assistant against search. Amazon's comparison is between shoppers who clicked an ad and those who did not, which is not a measure of the ad's effect. The boundary between organic answer and paid placement is stated by platforms and has not been independently audited. I found no published evidence that a live shopping agent favors merchants that pay a higher commission, and none that rules it out. Neither Stripe nor Shopify has disclosed participants or volume.",
+    "unproven": "The only comparison with search I found covers one advertiser: OpenAI published a partner's measurement putting WeightWatchers' attributed cost per acquisition on ChatGPT Ads 15.3% below its blended paid search benchmark. Attributed cost does not show that the ads caused the sales, and one advertiser is not a benchmark. Amazon's comparison is between shoppers who clicked an ad and those who did not, which is not a measure of the ad's effect. The boundary between organic answer and paid placement is stated by platforms and has not been independently audited. I found no published evidence that a live shopping agent favors merchants that pay a higher commission, and none that rules it out. Neither Stripe nor Shopify has disclosed participants or volume.",
     "updatedView": "Revised. The original edition framed this shift as advertising becoming conversational. The evidence is more specific: existing retail media infrastructure is absorbing the conversation as a page type, while new conversational formats remain tests. Expanded in December 2026 to cover agent compensation alongside advertising.",
     "notes": [
       {
@@ -617,6 +634,10 @@ export const SHIFTS: Shift[] = [
       {
         "label": "Stripe, referral fees with shared payment tokens",
         "href": "https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens/referral-fees"
+      },
+      {
+        "label": "OpenAI, More ways to measure ChatGPT Ads",
+        "href": "https://ads.openai.com/blog/more-ways-to-measure"
       }
     ]
   },
@@ -785,9 +806,9 @@ export const COUNTERARGUMENTS: Counterargument[] = [
     "detail": "Every consumer purchase I can verify involves either per-transaction approval or a rule the person set. That is why this report describes authority shifting, not humans leaving."
   },
   {
-    "claim": "Agent-initiated transaction volume remains undisclosed.",
+    "claim": "Agent order volume is tiny, and mostly undisclosed.",
     "verdict": "Accepted",
-    "detail": "Shopify reports growth on an undisclosed base and calls the volume small. DoorDash's chief executive put orders from third-party agents at \"several hundred\" in total. If 2027 ends with no platform publishing the number, the likeliest explanation is that it is not yet worth publishing."
+    "detail": "Shopify reports growth on an undisclosed base and calls the volume small. DoorDash's chief executive put orders from third-party agents at \"several hundred\" in total. Uber's finance chief counted about 500 Uber Eats orders and four rides, and Adyen put agentic transactions below 0.5% on Black Friday weekend. The numbers published so far support the objection."
   },
   {
     "claim": "Native AI checkout may simply convert worse.",
@@ -846,8 +867,8 @@ export const SIGNALS: Signal[] = [
     "signal": "Any platform, network or retailer publishing agent-initiated orders as a share of total orders",
     "why": "It is the number that would turn capability into a market",
     "changes": "Would retire the protected sentence and reframe Shifts 02 and 04 around volume",
-    "status": "Not yet",
-    "statusNote": "Accertify reported a measured share of transactions it classified as \"agentic\" in March and a bound on \"agent-facilitated\" Black Friday purchases in November. Neither release defines its category precisely enough to verify that it matches agent-initiated orders. DoorDash reported a count, not a share."
+    "status": "Partly",
+    "statusNote": "Adyen published a bound for Black Friday weekend: fewer than 0.5% of online retail transactions were \"agentic.\" Triple Whale published 5,708 agent-placed orders and 35,114,181 total orders for the same weekend, but did not calculate a share or say whether both figures cover the same stores. Uber gave counts of about 500 Uber Eats orders and four rides. None of the three defines an agent order, so I have no exact share I can verify. Accertify's figures have the same limit, and DoorDash reported only a count."
   },
   {
     "signal": "A second published comparison of AI-surface checkout against merchant checkout",
@@ -872,7 +893,7 @@ export const SIGNALS: Signal[] = [
     "why": "First attempt to join customer and merchant grants in one session",
     "changes": "Would show whether Shift 05's two-grant model reaches production",
     "status": "Partly",
-    "statusNote": "Available: Shopify serves the file on its online stores, and Sierra says Muse checks for it. Implemented: live version 1.0 files on adobe.com and three Shopify stores, checked December 16. Used: no session or order figures found"
+    "statusNote": "Available: Shopify serves the file on its online stores, and Sierra says Muse checks for it. Implemented: live version 1.0 files on adobe.com, sephora.com and three Shopify stores, checked December 20. Etsy serves an earlier version, 0.3. Used: no session or order figures found"
   },
   {
     "signal": "Cross-network acceptance of agent verification",
@@ -891,7 +912,8 @@ export const SIGNALS: Signal[] = [
     "signal": "A published dispute and liability framework for authorized agent mistakes",
     "why": "Determines who pays when a permitted agent errs",
     "changes": "Would show whether standing rules count as consent in Shift 09",
-    "status": "Not yet"
+    "status": "Partly",
+    "statusNote": "Visa's October 2026 rules make the cardholder responsible for a registered agent provider's actions. They set no separate dispute process for an agent's mistake."
   },
   {
     "signal": "A consideration denominator: how often a merchant was eligible for an AI answer and lost",
@@ -903,7 +925,8 @@ export const SIGNALS: Signal[] = [
     "signal": "Published performance for sponsored placements inside assistants",
     "why": "Tests whether the new surface earns a premium",
     "changes": "Would show whether Shift 06 stays an absorbed page type or becomes a new stack",
-    "status": "Not yet"
+    "status": "Partly",
+    "statusNote": "In October, OpenAI published early results from measurement partners, including one advertiser compared with paid search. They are selected cases published by the company selling the ads, not a benchmark."
   },
   {
     "signal": "Uptake of multichannel operating tools and cross-channel agent actions",
@@ -925,7 +948,7 @@ export const CONCLUSION: string[] = [
   "So the 2027 question for an operator is not whether to believe in agentic commerce, but which decisions you are prepared to let software execute, under what limits, with what record kept, and measured by whom."
 ]
 export const CLOSING_QUESTION: string = "If software can already act inside your business, what have you actually decided it is allowed to do?"
-export const METHOD: string = "Claims are drawn from primary sources where they exist: company announcements, product documentation, developer changelogs, earnings calls and published research. Where a figure comes from a company describing its own product, it is attributed to that company. Benchmark results come from simulations and are not evidence about production performance. Survey results measure stated willingness, not behavior. Absence of evidence is reported as the limit of my own search rather than proof of absence. In particular, as of November 24, 2026 I found no platform, network or retailer reporting agent-initiated orders as a share of its total. The only count I found is DoorDash's \"several hundred orders in total\" from third-party agents, given on its October 29 earnings call. If a share exists somewhere I have not looked, this report should change first where it says so."
+export const METHOD: string = "Claims are drawn from primary sources where they exist: company announcements, product documentation, developer changelogs, earnings calls and published research. Where a figure comes from a company describing its own product, it is attributed to that company. Benchmark results come from simulations and are not evidence about production performance. Survey results measure stated willingness, not behavior. Absence of evidence is reported as the limit of my own search rather than proof of absence. In particular, as of December 20, 2026 I found no platform, network or retailer reporting an exact share of orders placed by agents, with a definition I could check. The closest are Adyen's bound of less than 0.5%, the two totals Triple Whale published, and counts from Uber and DoorDash. If an exact share exists somewhere I have not looked, this report should change first where it says so."
 
 export type TrackerEntry = {
   date: string
@@ -992,6 +1015,14 @@ export const EVIDENCE_TRACKER: TrackerEntry[] = [
     href: '/blog/amazon-ai-walled-garden',
   },
   {
+    date: '2026-11-30',
+    org: 'Adyen and Triple Whale',
+    development: 'Adyen reported that fewer than 0.5% of online retail transactions were agentic over Black Friday weekend. Triple Whale reported 5,708 orders placed by AI agents, worth $845,000, and 35,114,181 total orders for November 27 to 30',
+    affects: 'Measurement',
+    evidenceType: 'Company data releases (payments platform; analytics provider)',
+    changed: 'The first bound from a payments platform and the first agent order count published beside a total. Neither defines an agent order, Adyen gave no exact figure, and Triple Whale does not say whether both totals cover the same stores',
+  },
+  {
     date: '2026-11-28',
     org: 'Accertify',
     development: 'Early Black Friday analysis: among its Device Intelligence clients, 55% of merchants experienced agent-facilitated transactions, which appeared in well under 1% of all purchases; Muse was about 70% of detected agentic orders, and agentic purchases averaged $209',
@@ -1054,6 +1085,14 @@ export const EVIDENCE_TRACKER: TrackerEntry[] = [
     href: '/blog/visa-agentic-commerce-benchmark-ai-shopping-failures',
   },
   {
+    date: '2026-11-04',
+    org: 'Uber',
+    development: 'Finance chief said AI agents had produced about 500 Uber Eats orders and four rides, in an answer that put one Halloween week at about 320 million trips across both services',
+    affects: 'Measurement',
+    evidenceType: 'Earnings call (official transcript)',
+    changed: 'A second platform count of orders placed by agents; the answer does not say whether the agent counts cover that same week',
+  },
+  {
     date: '2026-10-29',
     org: 'DoorDash',
     development: 'CEO said third-party AI agents had produced "maybe several hundred orders in total" since going live and called it "a fairly low use case"; the company reported 993 million Total Orders for the quarter',
@@ -1096,6 +1135,14 @@ export const EVIDENCE_TRACKER: TrackerEntry[] = [
     evidenceType: 'Company statement reported by The Verge',
     changed: 'A retailer separated discovery from cart and checkout permissions for outside agents, and the trigger was a reservation, not a purchase',
     href: '/blog/realreal-meta-muse-ai-agent-inventory-holds',
+  },
+  {
+    date: '2026-10-24',
+    org: 'Visa',
+    development: 'October 2026 edition of its public rules makes a cardholder responsible for any action a registered Agentic Payment Provider takes in an agent transaction, as if the cardholder had initiated it; the rule itself was last updated in April',
+    affects: 'Trust',
+    evidenceType: 'Network rules',
+    changed: 'A card network has published who answers for an agent. The rule covers registered providers only and adds no separate dispute process for an agent that misreads an instruction',
   },
   {
     date: '2026-10-21',
@@ -1176,6 +1223,14 @@ export const EVIDENCE_TRACKER: TrackerEntry[] = [
     affects: 'Website handoff',
     evidenceType: 'Company announcement',
     changed: 'Another surface offered native checkout while keeping the brand as merchant of record',
+  },
+  {
+    date: '2026-10-05',
+    org: 'OpenAI',
+    development: 'Published early ChatGPT Ads results from measurement partners, including WeightWatchers\' attributed cost per acquisition at 15.3% below its blended paid search benchmark',
+    affects: 'Advertising',
+    evidenceType: 'Company announcement citing measurement partners',
+    changed: 'The first comparison I found between ads inside an assistant and paid search. One advertiser, measured by attribution and published by the seller of the ads',
   },
   {
     date: '2026-09-30',
@@ -1387,7 +1442,7 @@ export type EvidenceNumber = {
  * missing market-wide share: it is the spine of the report.
  */
 export const EVIDENCE_NUMBERS: EvidenceNumber[] = [
-  { value: 'Unverified', label: 'Market-wide share of agent-initiated orders. Client-sample figures are available.', source: 'Accertify, March and November 2026; my search' },
+  { value: 'Unverified', label: 'Market-wide share of agent-initiated orders. Figures from individual companies are well below 1%.', source: 'Adyen and Accertify, November 2026; my search' },
   { value: '~1/3', label: 'Conversion of Walmart\'s native checkout test inside ChatGPT, relative to click-through to Walmart.com', source: 'WIRED' },
   { value: '3x', label: 'Year over year growth in AI-driven orders to Shopify stores, on a base Shopify calls still small', source: 'Shopify, Q2 2026 call' },
   { value: '63 of 100', label: 'Bare brand-name searches for major brands showing an AI Overview by September 30, up from 5 of 98 on July 1', source: 'Ahrefs' },
