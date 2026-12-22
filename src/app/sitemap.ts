@@ -1,6 +1,7 @@
 import { MetadataRoute } from 'next'
 import { supabase } from '@/lib/supabase'
 import { SHORTS, VIDEOS } from '@/lib/videos'
+import { REFLECTIONS } from '@/lib/reflections'
 
 const SITE_URL = process.env.SITE_URL || 'https://theroberthu.com'
 
@@ -12,7 +13,7 @@ const SITE_URL = process.env.SITE_URL || 'https://theroberthu.com'
 
 // Last-reviewed dates for stable pages - update when content changes
 const STATIC_LAST_MODIFIED = {
-  home: new Date('2026-03-01'),
+  home: new Date('2026-12-22'),
   about: new Date('2025-12-01'),
   blog: new Date('2026-03-18'),
   geo: new Date('2026-12-02'),
@@ -30,6 +31,10 @@ function latestVideoDate(): Date {
   return new Date(Math.max(...dates))
 }
 
+function latestReflectionDate(): Date {
+  return new Date(Math.max(...REFLECTIONS.map((r) => new Date(r.updated).getTime())))
+}
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Static pages
   const staticPages = [
@@ -45,6 +50,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     // newest upload date. Each companion page is dated by its own video.
     { url: `${SITE_URL}/videos`, lastModified: latestVideoDate(), changeFrequency: 'weekly' as const, priority: 0.7 },
     ...VIDEOS.map((v) => ({ url: `${SITE_URL}/videos/${v.slug}`, lastModified: new Date(v.uploadDate), changeFrequency: 'monthly' as const, priority: 0.7 })),
+    { url: `${SITE_URL}/reflections`, lastModified: latestReflectionDate(), changeFrequency: 'monthly' as const, priority: 0.6 },
+    ...REFLECTIONS.map((r) => ({ url: `${SITE_URL}/reflections/${r.slug}`, lastModified: new Date(r.updated), changeFrequency: 'yearly' as const, priority: 0.6 })),
   ]
 
   // Dynamic blog pages (still from Supabase)

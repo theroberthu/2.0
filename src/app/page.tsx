@@ -226,6 +226,24 @@ export default async function HomePage() {
             </div>
             <span className="text-[13px] font-semibold text-brand-link whitespace-nowrap">Read the outlook</span>
           </Link>
+
+          <Link
+            href="/reflections"
+            className="group mt-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 bg-white/[0.03] border border-white/[0.08] rounded-xl p-7 md:p-8 hover:border-brand-link/40 transition-colors duration-200"
+          >
+            <div>
+              <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-gray-400 mb-2 block">
+                Personal
+              </span>
+              <h3 className="text-lg md:text-xl font-bold text-white mb-2 group-hover:text-brand-link transition-colors duration-200">
+                Reflections
+              </h3>
+              <p className="text-sm md:text-base text-gray-400 leading-relaxed max-w-2xl">
+                The more personal side of the work: what 2026 taught me about AI, and how I am approaching 2027.
+              </p>
+            </div>
+            <span className="text-[13px] font-semibold text-brand-link whitespace-nowrap">Read the reflections</span>
+          </Link>
         </div>
       </section>
 

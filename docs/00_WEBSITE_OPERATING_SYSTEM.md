@@ -56,6 +56,8 @@ rather than through promotion or lead capture.
 - **Live routes:** `/` (home), `/about`, `/geo` (flagship), `/geo/alexa-for-shopping`,
   `/geo/walmart-sparky`, `/aeo` (flagship), `/blog`, `/blog/[slug]`,
   `/videos`, `/videos/[slug]` (documentary companion pages),
+  `/reflections`, `/reflections/[slug]` (personal pieces; content in
+  `src/lib/reflections.ts`),
   `/work` (noindex portfolio).
 - **Navigation:** Home, AI Search (GEO) → `/geo`, AI Agents (AEO) → `/aeo`,
   Blog, Videos, About. (`NAV_LINKS` in `src/lib/constants.ts`; keep the

@@ -6,6 +6,34 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.50 - Reflections section and first piece (2026-12-22)
+
+**What changed.** Copy approved by Robert ("Ship it", 2026-12-22) after a local
+review of the exact public copy.
+- New section `/reflections`: a personal companion to the research, with
+  `CollectionPage` structured data.
+- First piece: `/reflections/2026-better-questions-about-ai` ("2026: Learning to
+  Ask Better Questions About AI"), Robert's own year-in-review text. The only
+  edits were two em dashes replaced with commas and curly quotes straightened.
+  `Article` and `BreadcrumbList` structured data; published 2026-12-22.
+- Content lives in `src/lib/reflections.ts`. Both pages end with the AI Commerce
+  2027 card (`src/components/reflections/ResearchCompanionCard.tsx`).
+- Home: a "Reflections" card under the AI Commerce 2027 card. Sitemap: both new
+  URLs, and the home date moved to 2026-12-22.
+- `/ai-commerce-2027` and the top navigation are unchanged.
+
+**Why.** Robert wanted a more personal section alongside AI Commerce 2027 for 2027.
+
+**Limits.** Reflections are first-person notes, not evidence. Platform or market
+claims belong in blog posts or on /ai-commerce-2027. Social cards use the default
+site image.
+
+**Note.** During local review on 2026-12-21, about six localhost page views
+reached GA4 before an analytics block worked (hostname `localhost`). Google
+indexing not requested.
+
+---
+
 ## Release 2.49 - Amazon and Instinct article, corrections to seven pages (2026-12-21)
 
 **What changed.** Copy approved by Robert ("Ship it", 2026-12-21) after editorial
