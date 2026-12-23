@@ -34,7 +34,9 @@ as data.
 **Follow-ups.** On December 23 the article, `/reflections` and
 `/reflections/2026-better-questions-about-ai` passed Test Live URL in Search
 Console and were requested for indexing. `/reflections` was already indexed;
-the other two were unknown to Google. `/ai-commerce-2027` was not requested.
+the other two were unknown to Google. Later that day `/ai-commerce-2027` and
+`/geo/walmart-sparky` (both already indexed) also passed Test Live URL and were
+requested, closing the Release 2.49 leftovers.
 
 ---
 
