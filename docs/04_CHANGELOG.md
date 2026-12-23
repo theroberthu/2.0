@@ -19,7 +19,7 @@ captioned image in an article body.
 
 **Expected impact.** Visual only.
 
-**Live check (2026-12-23).** Pending.
+**Live check (2026-12-23).** Commit efa13dc deployed; the live stylesheet serves the figure rule and the Stripe article returns 200.
 
 ---
 
