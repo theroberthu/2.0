@@ -37,6 +37,13 @@ Google's developer page for the Merchant Center integration (updated November
 **Expected impact.** Small at most. Compare the article's clicks and position
 for the main search about four weeks after release (late January 2027).
 
+**Live check (2026-12-23).** Commit 1f8a7f3 deployed; Supabase update applied.
+Article 200 with self canonical; callout renders above the opening paragraph;
+search title unchanged; datePublished October 16, dateModified December 23;
+both new links 200; 0 dashes. `/ai-commerce-2027` 200 with the new tracker row
+and the protected line intact; 0 dashes. IndexNow 200 for both URLs. Google
+indexing not requested (today's quota is used).
+
 ## Release 2.52 - Videos: retired EV batteries, SS United States reef, electric truck battery swaps; three Shorts (2026-12-23)
 
 **What changed.** `src/lib/videos.ts` only, plus six thumbnails. Approved by
