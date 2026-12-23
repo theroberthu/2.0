@@ -31,7 +31,10 @@ It documents originating-agent tags only for its managed agent checkout, and the
 `agent_details` API field is in private preview. The demo figures are not used
 as data.
 
-**Follow-ups.** Google indexing not requested.
+**Follow-ups.** On December 23 the article, `/reflections` and
+`/reflections/2026-better-questions-about-ai` passed Test Live URL in Search
+Console and were requested for indexing. `/reflections` was already indexed;
+the other two were unknown to Google. `/ai-commerce-2027` was not requested.
 
 ---
 
