@@ -6,6 +6,37 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.53 - Universal Cart December update and UCP checkout tracker entry (2026-12-23)
+
+**What changed.** Copy approved by Robert ("ship it", 2026-12-23).
+- Supabase, via `scripts/update-google-universal-cart-december.mjs`:
+  `/blog/google-universal-cart-retailers-ucp-checkout` gains an "Update
+  (December 23, 2026)" callout above the opening paragraph: no announced
+  change to Universal Cart itself and no YouTube or Gmail cart; Google's
+  December 10 UCP checkout expansion (YouTube Ads checkout rolling out to
+  general availability in the U.S., onboarding through BigCommerce,
+  Salesforce and Stripe with PayPal and WooCommerce to follow, Shopify UCP
+  checkout for all eligible merchants in the U.S., Canada and Australia);
+  Google's "hundreds of thousands" of brands figure; Merchant Center help
+  still says select merchants. H1, search title, description, excerpt, slug,
+  published date and existing body text unchanged; dateModified moves.
+- `src/lib/ai-commerce-2027.ts`: tracker entry dated 2026-12-10 (Google, UCP
+  checkout expansion, Website handoff), placed in date order between the
+  December 16 and December 2 entries. No shift text or protected line
+  changed; LAST_UPDATED already 2026-12-23.
+
+**Why.** Search Console showed the article's clicks falling from 13 to 4 in
+the last 28 days. Its main search, "google universal cart", held steady at
+about position 9.5; the lost impressions were launch-time how-to searches.
+A news check found no Universal Cart change since launch but a December 10
+Google post expanding the UCP checkout behind it, which neither the article
+nor the tracker covered. The article's "early access program" wording stays:
+Google's developer page for the Merchant Center integration (updated November
+17) still uses it.
+
+**Expected impact.** Small at most. Compare the article's clicks and position
+for the main search about four weeks after release (late January 2027).
+
 ## Release 2.52 - Videos: retired EV batteries, SS United States reef, electric truck battery swaps; three Shorts (2026-12-23)
 
 **What changed.** `src/lib/videos.ts` only, plus six thumbnails. Approved by

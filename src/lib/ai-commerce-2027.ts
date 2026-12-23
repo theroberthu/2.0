@@ -1006,6 +1006,15 @@ export const EVIDENCE_TRACKER: TrackerEntry[] = [
     href: '/blog/adobe-personal-agent-optimization-business-agent',
   },
   {
+    date: '2026-12-10',
+    org: 'Google',
+    development: 'UCP-powered checkout with Google Pay rolling out to general availability in U.S. YouTube Ads, on mobile and TV, in Demand Gen and Performance Max campaigns; merchants onboarding through BigCommerce, Salesforce and Stripe, with PayPal and WooCommerce to follow; Shopify extends UCP checkout on Google to all eligible merchants in the U.S., Canada and Australia',
+    affects: 'Website handoff',
+    evidenceType: 'Company announcement; platform documentation',
+    changed: 'Checkout on Google moved beyond AI Mode, Gemini and organic listings into paid video ads, and onboarding moved onto the commerce platforms merchants already use. Google says hundreds of thousands of brands are active on UCP across its surfaces but disclosed no transaction volume, conversion rates or ad results, and its Merchant Center help page still describes checkout on Google as available to select merchants',
+    href: '/blog/google-universal-cart-retailers-ucp-checkout',
+  },
+  {
     date: '2026-12-02',
     org: 'OpenAI',
     development: 'ChatGPT Wallet, launched November 13 in dots for U.S. Pro subscribers, began rolling out to eligible U.S. Plus subscribers with dots; each purchase request needs biometric approval, then a network payment token is used on the merchant\'s existing checkout, with no Wallet-specific merchant integration',
