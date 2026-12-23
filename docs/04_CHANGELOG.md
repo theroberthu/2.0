@@ -51,6 +51,14 @@ three pages. IndexNow 200 for the three pages, `/videos` and `/`.
 **Follow-ups.** Search Console indexing not requested; request only on
 instruction, after Test Live URL passes.
 
+**Search Console (2026-12-23).** All three pages were "URL is unknown to
+Google". Test Live URL passed for each (page can be indexed, video detected,
+breadcrumbs and video items valid). Indexing was requested for the EV
+batteries page ("URL was added to a priority crawl queue"). The SS United
+States request returned "Quota Exceeded" (the sixth request of the day), so
+that page and the truck battery swap page still need Request Indexing,
+on or after December 24.
+
 ## Release 2.51 - Stripe agentic transactions article and tracker entry (2026-12-23)
 
 **What changed.** Copy approved by Robert ("Ship it", 2026-12-23) after editorial
