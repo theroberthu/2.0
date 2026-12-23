@@ -74,6 +74,411 @@ export function youtubeThumbnailUrl(id: string): string {
 
 export const VIDEOS: VideoEntry[] = [
   {
+    slug: 'redwood-crusoe-ev-battery-ai-data-center',
+    youtubeId: 'v0ekdeWieDg',
+    youtubeTitle: 'This AI Data Center Runs on Retired EV Batteries.',
+    h1: 'This AI Data Center Runs on Retired EV Batteries',
+    seoTitle: 'How Retired EV Batteries Power an AI Data Center in Nevada',
+    metaDescription:
+      'Redwood Materials pairs solar with more than 800 used EV battery packs to power Crusoe’s AI data center in Nevada. How mismatched packs work as one system.',
+    dek: 'A battery too worn for a car can still hold most of its charge. The hard part is getting hundreds of different ones to work together.',
+    uploadDate: '2026-12-22T16:00:03-08:00',
+    duration: 'PT5M22S',
+    durationLabel: '5 min',
+    topic: 'Energy and infrastructure',
+    subject: 'Second-life EV batteries',
+    thumbnail: '/images/videos/redwood-crusoe-ev-battery-ai-data-center.jpg',
+    thumbnailAlt: 'Video thumbnail: used electric vehicle battery packs in steel frames beside modular data center units in the desert at sunset, with the words Powering AI?',
+    sections: [
+      {
+        paragraphs: [
+          'Outside Reno, Nevada, rows of equipment beside a group of computers hold more than 800 used electric vehicle battery packs. Paired with solar panels, they keep the computers running after sunset. The video follows one representative pack from the road to that site, and the problem that had to be solved on the way.',
+        ],
+      },
+      {
+        heading: 'Old isn’t the same as empty',
+        paragraphs: [
+          'An EV battery delivers power every time the driver accelerates, then recharges through years of heat, cold and driving. Eventually the car is retired, or the battery loses enough capacity that it no longer suits driving. Argonne National Laboratory estimates that a lithium-ion battery may still have about 80% of its usable energy capacity at the end of its life in a vehicle.',
+          'A pack that once stored 100 kilowatt hours might still store about 80. The missing 20 matter on a long drive. For a battery that stays in one place, they matter much less.',
+        ],
+      },
+      {
+        heading: 'A recycler finds a second job',
+        paragraphs: [
+          'Redwood Materials, founded by Tesla cofounder JB Straubel, recovers metals such as lithium, nickel and copper from old batteries. As more electric cars came off the road, some of the packs arriving for recycling could still store a lot of energy.',
+          'Each pack is checked for physical condition, and electrical tests show how much capacity remains and whether it meets safety requirements. A pack that fails goes to materials recovery. One that passes can stay in its original casing, with its cells, housing and monitoring electronics ready for different work.',
+        ],
+      },
+      {
+        heading: 'Making mismatched packs act as one',
+        paragraphs: [
+          'The packs aren’t alike. One may come from a 400-volt car and the next from an 800-volt car, with different chemistry, connectors and remaining life. Redwood’s answer is a device it calls the Pack Manager. Each pack gets its own unit, whose power electronics convert the pack’s voltage to suit a shared electrical bus, while software talks to the battery’s own safety and monitoring system.',
+          'That lets a healthier pack do more of the work while an older one stays within its limits, and one pack can be disconnected for maintenance while the rest keep running. The video compares it to an orchestra following a single conductor.',
+        ],
+      },
+      {
+        heading: 'The Nevada microgrid',
+        paragraphs: [
+          'Redwood built the system with Crusoe, an AI infrastructure company, on Redwood’s campus in Sparks, Nevada. It pairs solar generation with more than 800 repurposed packs, is rated at 12 megawatts and 63 megawatt hours, and Redwood says it was built in under four months. Solar power runs the site by day and charges the packs, which supply the computers as the light fades.',
+          'Speed matters because a new grid connection can take years in some places, and computing equipment waiting for power sits idle. In March 2026, Crusoe reported 99.2% operational availability over the system’s first seven months and announced 20 more modular data centers on it. Crusoe says its cloud keeps the grid as a backup power source.',
+        ],
+      },
+      {
+        heading: 'Back to the factory',
+        paragraphs: [
+          'In April 2026, Rivian and Redwood announced a partnership to use more than 100 second-life Rivian packs at Rivian’s factory in Normal, Illinois, initially providing 10 megawatt hours of stored energy to cut costs and grid load during peak demand. When the packs finally wear out, they can still be recycled for their materials. In the meantime, a battery built to move one car helps build the next one.',
+        ],
+      },
+    ],
+    takeaways: [
+      'Argonne National Laboratory estimates that an EV battery may keep about 80% of its usable capacity at the end of its life in a car.',
+      'Redwood Materials tests used packs and keeps the ones that qualify intact for energy storage instead of recycling them right away.',
+      'Redwood’s Pack Manager lets packs of different voltages, chemistries and ages share one electrical system.',
+      'Redwood’s microgrid for Crusoe in Nevada pairs solar with more than 800 used packs and stores 63 megawatt hours.',
+      'Crusoe reported 99.2% availability over the first seven months. The figures are company reported.',
+    ],
+    chapters: [
+      { time: '0:00', label: 'An AI data center powered by used car batteries' },
+      { time: '0:31', label: 'A battery’s first job' },
+      { time: '1:27', label: 'The unexpected business' },
+      { time: '2:31', label: 'Making different batteries work together' },
+      { time: '3:31', label: 'The Nevada microgrid' },
+      { time: '4:37', label: 'The Rivian factory payoff' },
+    ],
+    sources: [
+      {
+        label: 'How Redwood’s technology scaled energy storage in 2026 (Redwood Materials)',
+        date: 'December 16, 2026',
+        href: 'https://www.redwoodmaterials.com/news/redwood-technology-is-the-unlock-for-the-future-of-energy/',
+        note: 'The 12 MW, 63 MWh microgrid, the more than 800 packs, the four-month build and the 99.2% availability.',
+      },
+      {
+        label: 'Inside the Pack Manager (Redwood Materials)',
+        date: 'November 4, 2026',
+        href: 'https://www.redwoodmaterials.com/news/inside-the-pack-manager-the-power-electronics-behind-redwood-s-universal-battery-translator/',
+        note: 'How the Pack Manager connects packs from 400-volt and 800-volt platforms to a shared bus.',
+      },
+      {
+        label: 'Crusoe and Redwood Materials power the future of AI (Crusoe)',
+        date: 'June 26, 2025',
+        href: 'https://www.crusoe.ai/resources/newsroom/crusoe-and-redwood-materials-power-the-future-of-ai',
+        note: 'The launch of the microgrid powering Crusoe’s modular data center.',
+      },
+      {
+        label: 'Crusoe and Redwood Materials expand strategic partnership (Crusoe)',
+        date: 'March 24, 2026',
+        href: 'https://www.crusoe.ai/resources/newsroom/crusoe-and-redwood-materials-expand-strategic-partnership-scaling-to-7x-the-original-ai-infrastructure-density',
+        note: 'The Sparks, Nevada site, seven months at 99.2% availability, and 20 more modular data centers.',
+      },
+      {
+        label: 'Battery second-life FAQ (Argonne National Laboratory, via the Alternative Fuels Data Center)',
+        date: '2020',
+        href: 'https://afdc.energy.gov/files/u/publication/battery_second_life_faq.pdf',
+        note: 'About 80% of usable capacity left at the end of a battery’s life in a vehicle.',
+      },
+      {
+        label: 'Rivian and Redwood announce energy storage partnership (Redwood Materials)',
+        date: 'April 14, 2026',
+        href: 'https://www.redwoodmaterials.com/news/rivian-and-redwood-materials-announce-energy-storage-partnership-for-manufacturing/',
+        note: 'More than 100 second-life Rivian packs providing 10 MWh at the Normal, Illinois factory.',
+      },
+    ],
+    sourcesNote:
+      'The battery followed in the video is representative, not an individual tracked pack, and the 100 kilowatt hour example is illustrative. Storage and availability figures are reported by Redwood and Crusoe.',
+    related: [
+      {
+        href: '/videos/catl-electric-truck-battery-swap',
+        title: 'How China Refuels Electric Trucks in 5 Minutes',
+        note: 'Another business built around where a battery spends its time.',
+      },
+      {
+        href: '/videos/nvidia-ai-computer-liquid-cooling-plumbing',
+        title: 'Why NVIDIA’s AI Computers Need Plumbing',
+        note: 'Another physical problem that AI computing has to solve.',
+      },
+    ],
+    credits:
+      'Nevada microgrid, battery technology and company archive excerpts from Redwood Materials, credited. Rivian factory footage is from Rivian’s 2023 press materials and illustrates manufacturing; it does not show the 2026 battery installation. Illustrative footage by Daniel Andraski, Kindel Media and MrColo via Pexels. Music: “Signal to Noise” and “Filaments” by Scott Buckley, CC BY 4.0. The thumbnail is an illustrative reconstruction. Narration uses Robert Hu’s saved synthetic voice.',
+    feature: {
+      eyebrow: 'Featured Video',
+      title: 'This AI Data Center Runs on Retired EV Batteries',
+      description:
+        'More than 800 used car batteries help power an AI data center in Nevada. Here is how a recycler got packs that were never designed to work together to act as one.',
+      cta: 'Watch the video',
+    },
+  },
+  {
+    slug: 'ss-united-states-artificial-reef-sinking',
+    youtubeId: '_2-vHlM8QFs',
+    youtubeTitle: "Why Florida Paid Millions to Sink America's Fastest Ocean Liner",
+    h1: 'Why Florida Paid Millions to Sink America’s Fastest Ocean Liner',
+    seoTitle: 'Why the SS United States Was Sunk as an Artificial Reef',
+    metaDescription:
+      'A Florida county spent about $13.5 million to sink the SS United States as an artificial reef. Why the ship had to land upright, and how it did.',
+    dek: 'The fastest ocean liner ever built spent decades waiting for a second life. A Florida county gave it one, 180 feet down.',
+    uploadDate: '2026-12-21T16:00:01-08:00',
+    duration: 'PT6M12S',
+    durationLabel: '6 min',
+    topic: 'Aviation and travel',
+    subject: 'SS United States reef',
+    thumbnail: '/images/videos/ss-united-states-artificial-reef-sinking.jpg',
+    thumbnailAlt: 'Video thumbnail: the SS United States leaning steeply as it sinks at night, lit by nearby boats, with the words Land upright?',
+    sections: [
+      {
+        paragraphs: [
+          'On November 11, 2026, a Florida county sank a ship 990 feet long, more than 100 feet longer than the Titanic, about 22 nautical miles off its coast. The county had paid to do it. And the sinking would only count as a success if the ship landed upright.',
+        ],
+      },
+      {
+        heading: 'Built for speed',
+        paragraphs: [
+          'The ship was the SS United States, designed by naval architect William Francis Gibbs as a luxury liner that could also be converted to carry troops. Large parts were built from aluminum to save weight. On its maiden voyage in July 1952, it crossed the Atlantic at an average of almost 41 miles an hour and broke the speed record the Queen Mary had set in 1938.',
+        ],
+      },
+      {
+        heading: 'Overtaken by jets',
+        paragraphs: [
+          'The record outlasted the business it was built for. In October 1958, jets began carrying paying passengers across the Atlantic, turning a trip of days into one of hours. The United States was taken out of service in 1969. Plans to make it a hotel, a museum or a working ship again came and went, and from 1996 it sat at a pier in Philadelphia for almost 30 years.',
+        ],
+      },
+      {
+        heading: 'What the county bought',
+        paragraphs: [
+          'In 2024, after a dispute over its Philadelphia berth, the ship was sold to Okaloosa County, Florida, for $1 million. The purchase was the cheap part. By October 2026, the county put its spending at $13.47 million to buy, clean, move and sink the ship, including $1 million for a museum on land. It had secured $4.5 million in partner funding, and the rest came from tourism money.',
+          'The bet is that a record-setting wreck draws divers and fishing charters, whose customers spend money in nearby hotels and restaurants. Preservationists who wanted to keep the ship afloat fought the plan.',
+        ],
+      },
+      {
+        heading: 'Getting a ship to sink evenly',
+        paragraphs: [
+          'In 2025, the ship was towed from Philadelphia to Mobile, Alabama, for preparation. All 128 fuel and lubricant tanks were emptied and cleaned, hazardous materials such as old deck coverings were removed, and the funnels were taken off to anchor the future museum. More than 400 portholes came out, and crews cut large openings in the decks.',
+          'A ship is designed to stay afloat, and if water enters unevenly it can roll as it goes down. To keep it level, crews filled the tanks with water as ballast and flooded the hull through the ship’s own seawater intakes. The goal was decks sitting upright on the bottom, open to divers.',
+        ],
+      },
+      {
+        heading: 'A long goodbye',
+        paragraphs: [
+          'Worries about the weather moved the sinking up a day, to Veterans Day. Organizers had predicted it could be over in about an hour. Instead, the ship was still above water after dark. The county said filling the tanks took longer than expected. At around 9 p.m., the hull leaned sharply and went under.',
+        ],
+      },
+      {
+        heading: 'Upright, 180 feet down',
+        paragraphs: [
+          'Early sonar and remotely operated vehicle inspections showed the ship sitting upright, within feet of its intended position, according to the county. It rests in about 180 feet of water with its top deck about 60 feet down, and the county calls it the world’s largest artificial reef. Scientists from the Woods Hole Oceanographic Institution are studying how an ecosystem forms on it from its first days underwater.',
+          'In 1952, the ship carried people across the ocean faster than any liner before it. Now it gives them a reason to go beneath the surface.',
+        ],
+      },
+    ],
+    takeaways: [
+      'The SS United States broke the Atlantic speed record on its maiden voyage in 1952 and left service in 1969, after jets took over transatlantic travel.',
+      'Okaloosa County, Florida, bought the ship for $1 million in 2024 and put the total project at about $13.5 million.',
+      'Crews emptied and cleaned 128 fuel and lubricant tanks and removed more than 400 portholes before the sinking.',
+      'The ship sank on November 11, 2026, hours later than planned, because filling its tanks took longer than expected.',
+      'It rests upright about 180 feet down, with its top deck about 60 feet below the surface.',
+    ],
+    chapters: [
+      { time: '0:00', label: 'A county pays to sink a ship' },
+      { time: '0:18', label: 'The fastest ocean liner' },
+      { time: '1:17', label: 'Overtaken by jets' },
+      { time: '2:04', label: 'Why a Florida county bought it' },
+      { time: '2:59', label: 'Preparing a ship to sink' },
+      { time: '3:58', label: 'The sinking' },
+      { time: '4:44', label: 'Did it land upright?' },
+      { time: '5:25', label: 'A new reef' },
+    ],
+    sources: [
+      {
+        label: 'Destin-Fort Walton Beach makes history as the SS United States becomes the world’s largest artificial reef (Okaloosa County)',
+        date: 'November 12, 2026',
+        href: 'https://myokaloosa.gov/sites/default/files/Users/piouser/SSUS%20Release%20-SuccessfulDeployment-1.pdf',
+        note: 'The upright landing within feet of its target, the 180-foot depth, the 60-foot top deck and the location.',
+      },
+      {
+        label: 'The historic SS United States is sunk after a long goodbye off Florida’s coast (Associated Press, via WECT)',
+        date: 'November 12, 2026',
+        href: 'https://www.wect.com/2026/11/12/historic-ss-united-states-is-sunk-after-long-goodbye-off-floridas-coast/',
+        note: 'The timing of the sinking, the weather change, the 128 tanks, the portholes, the 1952 record and the ship’s history.',
+      },
+      {
+        label: 'SSUS set to sink: the process and preparation (Mid Bay News)',
+        date: 'October 15, 2026',
+        href: 'https://midbaynews.com/post/ssus-set-to-sink-lets-dive-in-to-the-process-and-preparation',
+        note: 'The $1 million purchase, the $13.47 million total, the partner funding and the tow to Mobile.',
+      },
+      {
+        label: 'Scientists are studying how ecosystems form on the world’s largest artificial reef (Woods Hole Oceanographic Institution)',
+        date: 'November 11, 2026',
+        href: 'https://www.whoi.edu/press-room/news-release/ssus-reef/',
+        note: 'The research on the reef’s new ecosystem.',
+      },
+      {
+        label: 'Farewell to America’s Flagship: SS United States sinks after 74 years (gCaptain)',
+        date: 'November 12, 2026',
+        href: 'https://gcaptain.com/farewell-to-americas-flagship-ss-united-states-sinks-after-74-years/',
+        note: 'The controlled flooding method and the time the ship went under.',
+      },
+    ],
+    sourcesNote:
+      'Costs and the landing position are Okaloosa County’s own figures. The narration also says trapped air slowed the flooding; the reports I checked attribute the delay to filling the tanks.',
+    related: [
+      {
+        href: '/videos/coast-guard-icebreaker-mackinaw-wilfred-sykes',
+        title: 'How a 240-Foot Icebreaker Freed a 678-Foot Freighter',
+        note: 'Another ship story where getting the hull to behave is the whole job.',
+      },
+      {
+        href: '/videos/southwest-assigned-seating-extra-legroom',
+        title: 'Why Southwest Gave Up Open Seating',
+        note: 'Another travel business reshaped by what passengers would pay for.',
+      },
+    ],
+    credits:
+      'Deployment video by Destin-Fort Walton Beach, Florida. Photos courtesy of Okaloosa County, by Kirstin Meyer-Kaiser (Woods Hole Oceanographic Institution) and by Alex Chequer. Archival photos from Wikimedia Commons, the Library of Congress and DVIDS, under public domain, CC BY 2.0, CC BY 3.0, CC BY-SA 3.0 and CC BY 4.0 licenses as listed on YouTube, framed, scaled and cropped. Use of U.S. Department of Defense imagery does not imply endorsement. Maps use Natural Earth data. Music by Scott Buckley, CC BY 4.0, and ocean sound by Luftrum, CC BY 3.0, edited and mixed. The thumbnail is an editorial reconstruction inspired by the real sinking footage. Narration uses Robert Hu’s saved synthetic voice.',
+    feature: {
+      eyebrow: 'Featured Video',
+      title: 'Why Florida Paid Millions to Sink America’s Fastest Ocean Liner',
+      description:
+        'A Florida county bought the SS United States to turn it into a reef. The hard part was making a ship built to float land upright.',
+      cta: 'Watch the video',
+    },
+  },
+  {
+    slug: 'catl-electric-truck-battery-swap',
+    youtubeId: 'u-VfrAsAx-I',
+    youtubeTitle: 'How China Refuels Electric Trucks in 5 Minutes',
+    h1: 'How China Refuels Electric Trucks in 5 Minutes',
+    seoTitle: 'How Battery Swapping Gets Electric Trucks Moving in Minutes',
+    metaDescription:
+      'Some electric trucks in China swap a 3-ton battery in minutes instead of charging. How swap stations work, who owns the battery, and what a station costs.',
+    dek: 'The truck keeps moving freight. The battery runs on a schedule of its own, and someone has to pay for the spares.',
+    uploadDate: '2026-12-20T16:00:19-08:00',
+    duration: 'PT5M20S',
+    durationLabel: '5 min',
+    topic: 'Delivery and logistics',
+    subject: 'Electric truck battery swapping',
+    thumbnail: '/images/videos/catl-electric-truck-battery-swap.jpg',
+    thumbnailAlt: 'Video thumbnail: an overhead crane lifting a large battery pack out of an electric truck tractor inside a swap station, with the words 5 minutes?',
+    sections: [
+      {
+        paragraphs: [
+          'At a battery swap station, the whole battery comes out of an electric truck and a charged one takes its place in about five minutes. A trucking company can also buy the truck without buying the battery. The video follows a beer shipment to show why both ideas matter.',
+        ],
+      },
+      {
+        heading: 'A beer run with one stop',
+        paragraphs: [
+          'In 2024, battery maker CATL described a partnership with Budweiser China. Trucks carrying beer from Budweiser’s Putian brewery to Wenzhou would use 513 kilowatt hour batteries that can be swapped under CATL’s QIJI Energy system. CATL said a fully loaded truck could complete the 600 kilometer route with one swap, taking about five minutes.',
+        ],
+      },
+      {
+        heading: 'Why time matters for freight',
+        paragraphs: [
+          'A phone can charge overnight. A freight truck’s next pickup may depend on finishing the first delivery, and every stop has to fit into the driver’s working day. Diesel made refueling quick. A heavy electric truck needs a lot of stored energy, and sometimes charging means waiting.',
+          'China began encouraging battery swapping in 2020 and started a national pilot in October 2021. In 2022, 49.5% of the electric trucks sold in China were swap capable, according to the International Council on Clean Transportation, mostly for short routes at ports, mines and in city logistics.',
+        ],
+      },
+      {
+        heading: 'Seven batteries on the shelf',
+        paragraphs: [
+          'ICCT researchers who visited stations in 2023 watched a robotic arm lift out a depleted battery of about 3 tons from behind the cab and put in a charged one. The stations they saw typically stored seven batteries, and a depleted pack took about 40 minutes to recharge on a DC fast charger. With enough chargers and the right flow of trucks, the first returned pack is ready again by the time the next wave arrives. CATL’s QIJI design puts the swappable packs under the chassis instead.',
+        ],
+      },
+      {
+        heading: 'Buy the truck, lease the battery',
+        paragraphs: [
+          'A fleet can avoid buying batteries up front by leasing them and swapping at each stop. The provider collects rental and service payments, and in return finances the spare packs, runs the chargers and manages aging batteries. The video compares it to exchanging a propane cylinder.',
+          'The difference is the cost of the rack. Station owners told the ICCT in 2023 that a truck swap station cost about 7 million to 8 million yuan, then about $1 million to $1.1 million, and that half of that was the batteries stored there. A station that trucks rarely use, or one that can’t take the battery under a given truck, is a poor business. CATL reported more than 300 QIJI swap stations at the end of 2025.',
+        ],
+      },
+      {
+        heading: 'Australia’s test',
+        paragraphs: [
+          'On December 15, 2026, the Australian Renewable Energy Agency conditionally approved up to A$26.1 million for Janus Electric’s Battery Swap Network Project, a A$60.4 million plan for 50 converted trucks, 10 stations and 90 swappable batteries on a corridor between Melbourne and Newcastle. Janus says a swap takes about four minutes. Operators would pay a monthly battery subscription, and Janus would earn from charging and swapping.',
+          'The funding still depends on a signed agreement, and whether the stations can pay for all those spare batteries at that scale is yet to be shown.',
+        ],
+      },
+      {
+        heading: 'Two journeys, one schedule',
+        paragraphs: [
+          'By the time the beer reaches Wenzhou, the battery that came out of the truck earlier may already be leaving the station on another truck. The truck moves freight. The battery moves through a network of trucks, racks and chargers, and someone makes a business of keeping the two schedules in sync.',
+        ],
+      },
+    ],
+    takeaways: [
+      'CATL said Budweiser China’s trucks could cover a 600 kilometer route with one battery swap of about five minutes.',
+      'In 2022, 49.5% of the electric trucks sold in China were swap capable, according to the ICCT.',
+      'The swap stations ICCT researchers visited typically held seven batteries, each needing about 40 minutes to recharge.',
+      'Station owners put the cost of a truck swap station at about 7 million to 8 million yuan in 2023, half of it in batteries.',
+      'Australia has conditionally approved funding for a Janus Electric swap corridor with 50 trucks, 10 stations and 90 batteries.',
+    ],
+    chapters: [
+      { time: '0:00', label: 'The five-minute exchange' },
+      { time: '0:15', label: 'Follow the beer delivery' },
+      { time: '0:35', label: 'Why time matters' },
+      { time: '1:12', label: 'How the swap station works' },
+      { time: '1:59', label: 'Seven batteries waiting' },
+      { time: '2:29', label: 'Who buys the battery?' },
+      { time: '3:16', label: 'The cost of a station' },
+      { time: '3:52', label: 'Australia’s next test' },
+      { time: '4:40', label: 'Two journeys, one schedule' },
+    ],
+    sources: [
+      {
+        label: 'CATL joins hands with Budweiser China to promote green road freight transportation (CATL)',
+        date: 'May 24, 2024',
+        href: 'https://www.catl.com/en/news/6250.html',
+        note: 'The Putian to Wenzhou route, the 513 kWh batteries, and one five-minute swap over 600 km.',
+      },
+      {
+        label: 'China is propelling its electric truck market by embracing battery swapping (ICCT)',
+        date: 'August 9, 2023',
+        href: 'https://theicct.org/china-is-propelling-its-electric-truck-market-aug23/',
+        note: 'Policy since 2020, the 2021 pilot, the 49.5% share, station inventory, charging time and station cost.',
+      },
+      {
+        label: 'CATL 2025 annual report',
+        date: 'March 2026',
+        href: 'https://www.catl.com/en/uploads/1/file/public/202603/20260310105310_46xjbwckvn.pdf',
+        note: 'More than 300 QIJI Energy swap stations at the end of 2025.',
+      },
+      {
+        label: 'Four-minute battery swaps to keep Australian freight moving (Australian Minister for Climate Change and Energy)',
+        date: 'December 15, 2026',
+        href: 'https://minister.dcceew.gov.au/bowen/media-releases/four-minute-battery-swaps-keep-australian-freight-moving',
+        note: 'The conditional approval, the trucks, stations and batteries, and the subscription model.',
+      },
+      {
+        label: 'ARENA conditionally approves up to $26.1 million for Janus Electric’s Battery Swap Network (Janus Electric, ASX announcement)',
+        date: 'December 15, 2026',
+        href: 'https://announcements.asx.com.au/asxpdf/20261215/pdf/077vdtssg9vzy7.pdf',
+        note: 'The A$60.4 million project cost and the A$26.1 million in conditional funding.',
+      },
+    ],
+    sourcesNote:
+      'Swap times vary with equipment and operating conditions. The Australian figures describe a conditionally approved proposal, not a network in operation.',
+    related: [
+      {
+        href: '/videos/redwood-crusoe-ev-battery-ai-data-center',
+        title: 'This AI Data Center Runs on Retired EV Batteries',
+        note: 'What happens to truck and car batteries after the road.',
+      },
+      {
+        href: '/videos/panama-canal-locks-rain-water',
+        title: 'Why the Panama Canal Runs on Rain',
+        note: 'Another freight route where one resource sets the schedule.',
+      },
+    ],
+    credits:
+      'Corporate and news footage from SANY, Hubei Daily, CATL and Janus Electric is excerpted, muted and identified for editorial commentary. General freight and brewery footage is illustrative and licensed from Pexels. Maps, schematics and thumbnails are editorial illustrations. Music: “Signal to Noise” and “Filaments” by Scott Buckley, CC BY 4.0. Narration uses Robert Hu’s authorized AI voice.',
+    feature: {
+      eyebrow: 'Featured Video',
+      title: 'How China Refuels Electric Trucks in 5 Minutes',
+      description:
+        'Some electric trucks in China swap their whole battery instead of charging it. The catch is who pays for the spare batteries waiting at every station.',
+      cta: 'Watch the video',
+    },
+  },
+  {
     slug: 'southwest-assigned-seating-extra-legroom',
     youtubeId: 'Nmg5IR-s9QI',
     youtubeTitle: 'Why Southwest Gave Up Open Seating',
@@ -9672,7 +10077,7 @@ export const VIDEOS: VideoEntry[] = [
 ]
 
 /** Slug of the video shown in the homepage Featured Video slot, or null to hide it. */
-export const FEATURED_VIDEO_SLUG: string | null = 'southwest-assigned-seating-extra-legroom'
+export const FEATURED_VIDEO_SLUG: string | null = 'redwood-crusoe-ev-battery-ai-data-center'
 
 export function getVideo(slug: string): VideoEntry | undefined {
   return VIDEOS.find((v) => v.slug === slug)
@@ -9721,6 +10126,9 @@ export type ShortEntry = {
 }
 
 export const SHORTS: ShortEntry[] = [
+  { youtubeId: 'T5GqeIcr4gs', title: 'Why UPS Unpacks These Boxes Just to Pack Them Again', uploadDate: '2026-12-22T14:00:20-08:00', durationLabel: '0:38', thumbnail: '/images/shorts/T5GqeIcr4gs.jpg', related: ['ups-worldport-holiday-package-connections'] },
+  { youtubeId: 'P39GJFc2FUU', title: 'A Free App for Meta’s $799 Glasses. Worth Wearing?', uploadDate: '2026-12-21T14:00:04-08:00', durationLabel: '0:40', thumbnail: '/images/shorts/P39GJFc2FUU.jpg', related: ['meta-ray-ban-display-grocery-list'] },
+  { youtubeId: 'FoPaiqZvFho', title: 'Why Meta’s Camera Glasses Have a Tiny White Light', uploadDate: '2026-12-20T14:00:11-08:00', durationLabel: '0:40', thumbnail: '/images/shorts/FoPaiqZvFho.jpg', related: ['meta-ray-ban-display-grocery-list'] },
   { youtubeId: 'z4jq-IeqGqc', title: 'Chipotle’s App Can’t Roll Your Burrito', uploadDate: '2026-12-19T14:00:10-08:00', durationLabel: '0:25', thumbnail: '/images/shorts/z4jq-IeqGqc.jpg', related: ['chipotle-chipotlane-pickup-lane'] },
   { youtubeId: 'AXe9yWZBNas', title: '750 Products. But Whose Products?', uploadDate: '2026-12-18T14:00:21-08:00', durationLabel: '0:49', thumbnail: '/images/shorts/AXe9yWZBNas.jpg', related: ['loreal-chatgpt-beauty-counter'] },
   { youtubeId: 'Y-5ixErPQpY', title: 'The $850 Million Business Behind Keeping AI Cool', uploadDate: '2026-12-17T14:00:09-08:00', durationLabel: '0:42', thumbnail: '/images/shorts/Y-5ixErPQpY.jpg', related: ['nvidia-ai-computer-liquid-cooling-plumbing', 'schneider-motivair-ai-liquid-cooling'] },

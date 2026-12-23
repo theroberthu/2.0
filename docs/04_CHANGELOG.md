@@ -6,6 +6,46 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.52 - Videos: retired EV batteries, SS United States reef, electric truck battery swaps; three Shorts (2026-12-23)
+
+**What changed.** `src/lib/videos.ts` only, plus six thumbnails. Approved by
+Robert ("ship it", 2026-12-23).
+- Three new video pages, newest first:
+  - `/videos/redwood-crusoe-ev-battery-ai-data-center` ("This AI Data Center
+    Runs on Retired EV Batteries", 5:22, Energy and infrastructure). Now the
+    homepage featured video (`FEATURED_VIDEO_SLUG`), replacing the Southwest
+    page.
+  - `/videos/ss-united-states-artificial-reef-sinking` ("Why Florida Paid
+    Millions to Sink America's Fastest Ocean Liner", 6:12, Aviation and
+    travel). Chapters derived from transcript timestamps; the YouTube
+    description has none.
+  - `/videos/catl-electric-truck-battery-swap` ("How China Refuels Electric
+    Trucks in 5 Minutes", 5:20, Delivery and logistics).
+- Three Shorts at the top of `SHORTS` (540x960 thumbnails): UPS boxes
+  (T5GqeIcr4gs, related to the UPS Worldport page) and two Meta glasses Shorts
+  (P39GJFc2FUU, FoPaiqZvFho, related to the Meta Ray-Ban Display page; the
+  white-light Short's own description names that video as the full story).
+
+**Sourcing and boundaries.** Facts checked against the listed sources. The
+narration's "trapped air" explanation for the slow sinking is not in the
+reports checked; the page follows Okaloosa County and AP (filling 128 tanks)
+and says so in the sources note. Left out as unverified: "12 decks", the
+troop capacity, the 70,000 visitors and the 1952 crossing time (AP's average
+speed used instead). The A$60.4M project figure is sourced to Janus's ASX
+announcement because the minister's release does not state it. Rivian's
+10 MWh system is described as announced, and Crusoe's 99.2% availability as
+company reported. No blog pairing suggested.
+
+**Checks.** tsc, lint and `next build` passed. Local render with analytics
+blocked: three pages 200 with VideoObject and BreadcrumbList JSON-LD, related
+links and thumbnails render, homepage feature updated, all six items on
+`/videos`, sitemap lists the three pages, 0 dashes. Mid Bay News (403) and the
+Australian minister's release (no response) block scripted link checks; both
+open in a browser.
+
+**Follow-ups.** Search Console indexing not requested; request only on
+instruction, after Test Live URL passes.
+
 ## Release 2.51 - Stripe agentic transactions article and tracker entry (2026-12-23)
 
 **What changed.** Copy approved by Robert ("Ship it", 2026-12-23) after editorial
