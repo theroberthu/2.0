@@ -6,6 +6,35 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.51 - Stripe agentic transactions article and tracker entry (2026-12-23)
+
+**What changed.** Copy approved by Robert ("Ship it", 2026-12-23) after editorial
+PASS on the seven wording changes; figure caption, alt text, excerpt and source
+links approved separately the same day.
+- New article: `/blog/stripe-agentic-transactions-attribution` ("Stripe Is Making
+  Agentic Commerce Measurable. But Attribution Is Not Incrementality."), search
+  title "Stripe Agentic Transactions Filter: What It Counts and Misses". Cover,
+  social card, and a frame from the demo video in Stripe's December 21 post
+  (`public/images/blog/stripe-agentic-transactions-demo.png`), captioned as a
+  product demonstration, not transaction volume. Inserted by
+  `scripts/insert-stripe-agentic-transactions-post.mjs`.
+- `/ai-commerce-2027`: tracker entry for December 21 (Measurement).
+  `LAST_UPDATED` and the sitemap date moved to 2026-12-23. Signals, Shift 04 and
+  the protected sentence unchanged.
+
+**Why.** On December 21, Stripe announced an Agentic transactions filter in the
+Dashboard. It counts payments Stripe classifies as agent-initiated, which is
+attribution of who submitted the payment, not influence or incrementality.
+
+**Limits.** Stripe published no accuracy rate, availability details or volume.
+It documents originating-agent tags only for its managed agent checkout, and the
+`agent_details` API field is in private preview. The demo figures are not used
+as data.
+
+**Follow-ups.** Google indexing not requested.
+
+---
+
 ## Release 2.50 - Reflections section and first piece (2026-12-22)
 
 **What changed.** Copy approved by Robert ("Ship it", 2026-12-22) after a local

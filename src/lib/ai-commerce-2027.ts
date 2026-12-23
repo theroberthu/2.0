@@ -10,7 +10,7 @@
  */
 
 export const PUBLISHED = '2026-09-21'
-export const LAST_UPDATED = '2026-12-21'
+export const LAST_UPDATED = '2026-12-23'
 export const READING_MINUTES = 25
 
 export const HEADLINE = 'AI Commerce 2027'
@@ -969,6 +969,15 @@ export type TrackerEntry = {
  * the top of this array.
  */
 export const EVIDENCE_TRACKER: TrackerEntry[] = [
+  {
+    date: '2026-12-21',
+    org: 'Stripe',
+    development: 'Announced an Agentic transactions filter in the Dashboard payments list for payments Stripe classifies as initiated by an AI agent, using the payment credential, browser signals where Stripe.js or Radar.js runs, and identity the agent presents; Stripe Support said a recommendation alone does not put a sale in the filter',
+    affects: 'Measurement',
+    evidenceType: 'Company announcement (X post); platform documentation',
+    changed: 'A payment processor now labels agent-initiated payments inside the merchant\'s own transaction list. The label is Stripe\'s classification of who submitted the payment, not a measure of influence or incrementality. Stripe published no accuracy rate, availability details or volume. Its documentation describes originating-agent tags for orders through its managed agent checkout, and the API field for agent details is in private preview, so detection does not necessarily identify which agent made a payment',
+    href: '/blog/stripe-agentic-transactions-attribution',
+  },
   {
     date: '2026-12-21',
     org: 'Amazon and Instinct',
