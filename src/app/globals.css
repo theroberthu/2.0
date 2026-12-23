@@ -172,6 +172,14 @@ body.hide-global-chrome > button[aria-label="Back to top"] {
   border-radius: 0.5rem;
   margin: 2rem 0;
 }
+/* Captioned images. The figure carries the vertical spacing so the caption
+   does not sit flush against the next paragraph. */
+.prose-custom-dark figure {
+  margin: 2.25rem 0 2.5rem;
+}
+.prose-custom-dark figure img {
+  margin-top: 0;
+}
 .prose-custom-dark code {
   font-family: var(--font-jetbrains-mono, ui-monospace), monospace;
   font-size: 0.875em;

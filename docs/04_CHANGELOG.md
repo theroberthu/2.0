@@ -6,6 +6,23 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.54 - Spacing below captioned images in articles (2026-12-23)
+
+**What changed.** `src/app/globals.css`: `.prose-custom-dark figure` now has
+2.25rem of space above and 2.5rem below, and an image inside a figure drops
+its own top margin. No article text or Supabase content changed.
+
+**Why.** Robert flagged the screenshot in the Stripe agentic transactions
+article: Tailwind's base styles remove the default figure margin, so the
+caption sat flush against the next paragraph. The rule applies to every
+captioned image in an article body.
+
+**Expected impact.** Visual only.
+
+**Live check (2026-12-23).** Pending.
+
+---
+
 ## Release 2.53 - Universal Cart December update and UCP checkout tracker entry (2026-12-23)
 
 **What changed.** Copy approved by Robert ("ship it", 2026-12-23).
