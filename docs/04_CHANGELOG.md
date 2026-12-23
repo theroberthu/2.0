@@ -43,6 +43,11 @@ links and thumbnails render, homepage feature updated, all six items on
 Australian minister's release (no response) block scripted link checks; both
 open in a browser.
 
+**Live check (2026-12-23).** Commit 4511087 deployed. The three pages, `/videos`,
+home and sitemap 200; VideoObject JSON-LD on all three; EV page title live;
+home features the EV page; all three Shorts on `/videos`; sitemap lists the
+three pages. IndexNow 200 for the three pages, `/videos` and `/`.
+
 **Follow-ups.** Search Console indexing not requested; request only on
 instruction, after Test Live URL passes.
 
