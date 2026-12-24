@@ -61,6 +61,11 @@ both new links 200; 0 dashes. `/ai-commerce-2027` 200 with the new tracker row
 and the protected line intact; 0 dashes. IndexNow 200 for both URLs. Google
 indexing not requested (today's quota is used).
 
+**Search Console (2026-12-24).** The article was indexed but last crawled
+December 10, before the update. Test Live URL passed (page can be indexed,
+breadcrumbs valid) and indexing was requested ("URL was added to a priority
+crawl queue").
+
 ## Release 2.52 - Videos: retired EV batteries, SS United States reef, electric truck battery swaps; three Shorts (2026-12-23)
 
 **What changed.** `src/lib/videos.ts` only, plus six thumbnails. Approved by
@@ -113,6 +118,10 @@ batteries page ("URL was added to a priority crawl queue"). The SS United
 States request returned "Quota Exceeded" (the sixth request of the day), so
 that page and the truck battery swap page still need Request Indexing,
 on or after December 24.
+
+**Search Console (2026-12-24).** Rechecked before requesting: the SS United
+States and truck battery swap pages are now "URL is on Google", each with the
+page indexed and 1 video indexed, so no request was needed for either.
 
 ## Release 2.51 - Stripe agentic transactions article and tracker entry (2026-12-23)
 
