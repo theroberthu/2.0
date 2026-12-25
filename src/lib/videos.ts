@@ -19,7 +19,7 @@ export type RelatedLink = { href: string; title: string; note: string }
 
 export type VideoSection = { heading?: string; paragraphs: string[] }
 
-export const VIDEO_TOPICS = ['Retail strategy', 'Delivery and logistics', 'Manufacturing', 'AI in practice', 'Energy and infrastructure', 'Aviation and travel', 'Games and entertainment'] as const
+export const VIDEO_TOPICS = ['Retail strategy', 'Delivery and logistics', 'Manufacturing', 'AI in practice', 'Energy and infrastructure', 'Aviation and travel', 'Games and entertainment', 'Cars and driving'] as const
 
 export type VideoTopic = (typeof VIDEO_TOPICS)[number]
 
@@ -73,6 +73,336 @@ export function youtubeThumbnailUrl(id: string): string {
 }
 
 export const VIDEOS: VideoEntry[] = [
+  {
+    slug: 'thrift-store-donated-clothes-economics',
+    youtubeId: 'Qanq9gd5rew',
+    youtubeTitle: "Why Thrift Stores Can't Sell Everything You Donate",
+    h1: 'Why Thrift Stores Can’t Sell Everything You Donate',
+    seoTitle: 'What It Costs a Thrift Store to Sell a Free Pair of Jeans',
+    metaDescription:
+      'Donated clothes arrive free, but inspecting, pricing and tagging them costs money. Follow a pair of jeans from the rack to the outlet bin to the recycling bale.',
+    dek: 'Donations cost a thrift store nothing to acquire. Turning them into sales is the expensive part.',
+    uploadDate: '2026-12-24T16:00:02-08:00',
+    duration: 'PT8M16S',
+    durationLabel: '8 min',
+    topic: 'Retail strategy',
+    subject: 'Thrift store economics',
+    thumbnail: '/images/videos/thrift-store-donated-clothes-economics.jpg',
+    thumbnailAlt: 'Video thumbnail: a huge pile of donated clothes and denim beside wire carts and a forklift in a sorting warehouse, with the words Too much to sell?',
+    sections: [
+      {
+        paragraphs: [
+          'You drop off a bag of clean jeans, and for you the transaction is over. For the thrift store, it has just started. The jeans arrived for free, and now they have to earn back the work it takes to sell them.',
+        ],
+      },
+      {
+        heading: 'A business built on what people give away',
+        paragraphs: [
+          'In 1902, Edgar J. Helms, a minister in Boston, began collecting used clothing and household goods in the city’s wealthier neighborhoods. He hired people who needed work to repair them, then sold or gave away the restored goods. The idea became Goodwill. Store sales still fund its nonprofit work, which means the store has to run like a business.',
+        ],
+      },
+      {
+        heading: 'Supply you cannot order',
+        paragraphs: [
+          'A conventional store can order 100 pairs of jeans in the styles and sizes it wants and price them before they arrive. A thrift store gets whatever people bring. Before any pair reaches the rack, someone has to check the zipper, look for tears, identify the brand, set a price and hang it up. Multiply those small decisions by millions of items.',
+        ],
+      },
+      {
+        heading: 'What the handling costs',
+        paragraphs: [
+          'Savers, the for-profit company behind Value Village, buys its goods from nonprofit partners and publishes its numbers. In the 13 weeks ended October 3, 2026, it processed 298 million pounds of secondhand goods and had net sales of $463 million. Personnel costs inside its cost of merchandise alone came to $124.8 million, about $27 for every $100 of sales, before any other expense line. Net income was $23.4 million, about $5 for every $100 of sales.',
+          'Those are company totals. Each garment has its own economics, and every extra handling step costs money. The store has to find the buyer who values an item most without spending too much getting it there.',
+        ],
+      },
+      {
+        heading: 'Three weeks on the rack',
+        paragraphs: [
+          'A pair that passes inspection still needs a buyer, and new donations keep arriving. Goodwill Greater Milwaukee & Chicago says items get roughly three weeks on its sales floor. Unsold clothes can move to its outlet stores, where shoppers dig through bins and pay by weight: $1.99 a pound for clothing and textiles under 50 pounds. A pair of jeans weighing about a pound and a half brings in roughly $3.',
+          'The rack serves shoppers looking for something specific. The bins serve shoppers willing to trade their time for a lower price, and they clear space for fresh stock.',
+        ],
+      },
+      {
+        heading: 'Pricing with software',
+        paragraphs: [
+          'Savers has been working on those first decisions. In its legacy process, a worker graded each item on condition and quality, took the price from a corporate grid and tagged it by hand. At its Innovation Day in November 2026, the company said its machine learning pricing system, ThriftIQ, was running in 108 stores, and that those stores sold a higher share of their items at average prices the same as or lower than the rest of its fleet.',
+          'It also showed an automatic tagger and image capture system, which it expects to save about $10 million a year once fully deployed by cutting the number of times each item is handled.',
+        ],
+      },
+      {
+        heading: 'Clothes nobody will wear',
+        paragraphs: [
+          'Faster pricing does not fix worn-out clothes. In a 2026 study of 4,664 donated and previously rejected textile items in Nova Scotia, an estimated 47% were ready for resale and another 20% needed only minor cleaning or repair. At home, sewing on a button takes minutes. At a donation center, someone has to be paid to do it.',
+          'Clothes that do not sell in a store or outlet may be sold in bulk to other operators, turned into cleaning cloths or sent to textile recyclers. When there is no buyer at all, disposal becomes one more cost.',
+        ],
+      },
+      {
+        heading: 'The stretch problem',
+        paragraphs: [
+          'Turning old jeans into new fiber runs into a detail in the waistband. Of the 143 denim items in the Nova Scotia sample, 97, about two thirds, contained elastane, the fiber that lets jeans stretch. The study notes that elastane stretches instead of cutting cleanly and can build up in or damage mechanical recycling equipment. Two pairs of jeans that look the same can belong in different recovery streams.',
+        ],
+      },
+      {
+        heading: 'Sorting by light',
+        paragraphs: [
+          'Some sorting operations now use near-infrared scanners, which read how a material responds to light to identify its fibers. On November 30, 2026, Goodwill Northwest North Carolina and regional partners announced equipment with a combined capacity of about 4,400 pounds an hour, sorting on up to 20 attributes, including fiber and color.',
+          'Sorting is one bottleneck. The other is finding manufacturers that want the output. They need consistent fiber, and they can buy new material instead, so a buyer has to pay enough to cover the cost of recovering it.',
+        ],
+      },
+      {
+        heading: 'Finding the next buyer',
+        paragraphs: [
+          'Every route for a donated pair of jeans, the rack, the bin or the bale, depends on someone at the other end who can use it. Washing clothes and fixing small problems before you donate helps, and so does asking whether your local organization takes unwearable textiles separately. Getting the jeans for free is the easy part. Finding the next person who needs them is the business.',
+        ],
+      },
+    ],
+    takeaways: [
+      'Donated clothes cost a thrift store nothing to acquire, but every inspection, price and tag costs labor.',
+      'Savers processed 298 million pounds of goods in one 13-week period of 2026, and personnel costs inside its merchandise cost equaled about 27% of sales.',
+      'Goodwill Greater Milwaukee & Chicago gives clothing about three weeks on the floor before it can move to outlets that sell by the pound.',
+      'In a Nova Scotia sample of 4,664 items, 47% were ready for resale and 20% needed only minor cleaning or repair.',
+      'About two thirds of the denim in that sample contained elastane, which complicates mechanical recycling.',
+    ],
+    chapters: [
+      { time: '0:00', label: 'The unexpected price of free' },
+      { time: '0:27', label: 'How Goodwill began' },
+      { time: '1:21', label: 'The hidden cost of every price tag' },
+      { time: '2:36', label: 'What happens when jeans don’t sell' },
+      { time: '3:39', label: 'The technology behind thrift pricing' },
+      { time: '4:41', label: 'The problem with worn-out clothes' },
+      { time: '5:44', label: 'The detail inside the waistband' },
+      { time: '6:57', label: 'Finding the next buyer' },
+    ],
+    sources: [
+      {
+        label: 'Savers Value Village quarterly report, Form 10-Q (SEC)',
+        date: 'Quarter ended October 3, 2026',
+        href: 'https://www.sec.gov/Archives/edgar/data/1883313/000188331326000074/svv-20261003.htm',
+        note: 'Pounds processed, net sales, personnel costs in cost of merchandise, net income and the nonprofit partner model.',
+      },
+      {
+        label: 'Savers Innovation Day presentation (SEC)',
+        date: 'November 2026',
+        href: 'https://www.sec.gov/Archives/edgar/data/1883313/000188331326000077/svvinnovationdaydeckdraf.htm',
+        note: 'The legacy grading process, ThriftIQ in 108 stores and the expected savings from automatic tagging and image capture.',
+      },
+      {
+        label: 'What really happens to your donated clothes at Goodwill (Goodwill Greater Milwaukee & Chicago)',
+        date: 'September 23, 2025',
+        href: 'https://www.goodwillgreatermc.org/our-mission/latest-info/blog-detail/blog/2025/09/23/what-really-happens-to-your-donated-clothes-at-goodwill',
+        note: 'About three weeks on the sales floor, then outlets and recycling partners.',
+      },
+      {
+        label: 'Outlet store pricing (Goodwill Greater Milwaukee & Chicago)',
+        date: 'Goodwill Greater Milwaukee & Chicago',
+        href: 'https://www.goodwillgreatermc.org/shopping/outlet-stores',
+        note: 'Clothing and textiles at $1.99 a pound under 50 pounds.',
+      },
+      {
+        label: 'Textile Transformation Nova Scotia, Phase II: Waste Characterization Study',
+        date: 'October 2026',
+        href: 'https://nactr.ca/wp-content/uploads/2026/11/TTNS-II-01-Waste-Characterization-Study.pdf',
+        note: 'The 4,664-item sample, resale and repair shares, and elastane in 97 of 143 denim items.',
+      },
+      {
+        label: 'Regional partners add new textile sorting equipment (Goodwill Northwest North Carolina)',
+        date: 'November 30, 2026',
+        href: 'https://www.goodwillnwnc.org/building-the-textile-to-textile-circularity-ecosystem-regional-partners-add-new-equipment-to-ultimately-reduce-textile-waste/',
+        note: 'Near-infrared sorting with a combined capacity of about 4,400 pounds an hour.',
+      },
+      {
+        label: 'Goodwill history (Goodwill of Greater Washington)',
+        date: 'Goodwill of Greater Washington',
+        href: 'https://dcgoodwill.org/about/goodwill-history/',
+        note: 'Edgar J. Helms and the founding in Boston in 1902.',
+      },
+    ],
+    sourcesNote:
+      'Financial results are for Savers, a for-profit company, and outlet prices are one Goodwill affiliate’s. The study figures describe the Nova Scotia sample only, and the garment journey in the video is illustrative.',
+    related: [
+      {
+        href: '/videos/nike-aero-fit-jersey-textile-waste',
+        title: 'Why Nike’s $175 Match Jersey Starts With Textile Waste',
+        note: 'The other end of the problem: a brand trying to make new clothing from textile waste.',
+      },
+      {
+        href: '/videos/amazon-returns-after-refund',
+        title: 'What Happens to Your Amazon Return After the Refund?',
+        note: 'Another business where handling costs decide whether an item is worth reselling.',
+      },
+    ],
+    credits:
+      'Textile sorting plant footage © European Union 2025, used for information and education. Brief muted and directly analyzed excerpts from the Savers Investor Day sizzle reel (Savers / Cardboard Spaceship, November 2026). Archive photo by the Boston Transit Department, City of Boston Archives, CC BY 2.0. Illustrative stock footage from Mixkit under its free license. Music by Scott Buckley, CC BY 4.0, edited, faded and mixed. The garment journey, weights and care label example are illustrative. The thumbnail is an AI-assisted editorial illustration inspired by real textile sorting footage. Narration uses Robert Hu’s AI voice.',
+    feature: {
+      eyebrow: 'Featured Video',
+      title: 'Why Thrift Stores Can’t Sell Everything You Donate',
+      description:
+        'Donated jeans arrive free. Inspecting, pricing, tagging and finally recycling them is where a thrift store’s costs pile up.',
+      cta: 'Watch the video',
+    },
+  },
+  {
+    slug: 'adaptive-driving-beam-headlight-glare',
+    youtubeId: 'UwqQjDudaFM',
+    youtubeTitle: 'Why Car Headlights Got So Blinding',
+    h1: 'Why Car Headlights Got So Blinding',
+    seoTitle: 'Adaptive Driving Beams: How Headlights Dim Around Other Cars',
+    metaDescription:
+      'Six in ten drivers in a AAA survey call headlight glare a problem. How adaptive headlights keep the high beam on but dim around other cars, and why the U.S. waited.',
+    dek: 'One fix for blinding headlights leaves most of the high beam on and puts a moving shadow around the other car.',
+    uploadDate: '2026-12-23T16:00:17-08:00',
+    duration: 'PT4M10S',
+    durationLabel: '4 min',
+    topic: 'Cars and driving',
+    subject: 'Adaptive headlights',
+    thumbnail: '/images/videos/adaptive-driving-beam-headlight-glare.jpg',
+    thumbnailAlt: 'Video thumbnail: an oncoming car with bright white headlights on a wet, dark country road, seen through a windshield, with the words High beams still on?',
+    sections: [
+      {
+        paragraphs: [
+          'In a March 2026 AAA survey, six in ten drivers said headlight glare is a problem when they drive at night. One of the more promising fixes sounds backwards: it keeps most of the high beam on.',
+        ],
+      },
+      {
+        heading: 'The two-beam tradeoff',
+        paragraphs: [
+          'For decades, drivers had two settings. Low beams aim light down at the road and limit how much reaches oncoming drivers. High beams reach farther ahead. When another car appears, you switch back, and on a dark country road that means giving up part of your view just when a deer could be standing at the edge of the trees.',
+        ],
+      },
+      {
+        heading: 'Brighter lamps, new glare',
+        paragraphs: [
+          'Meanwhile, the light sources changed. Halogen bulbs heat a filament until it glows, xenon lamps use an electric arc, and LEDs gave engineers a compact, efficient source and more freedom over the lamp’s shape. Better lamps gave drivers a better view and automakers a distinctive look. But a taller vehicle, a hill or a misaimed headlight changes where the beam lands, and small, intense white sources can feel harsh on a dark road.',
+          'Glare from new cars has improved. For the 2017 model year, 21% of the headlight systems IIHS tested produced excessive glare. For 2026 models, 5% did. The older cars are still on the road.',
+        ],
+      },
+      {
+        heading: 'A shadow that follows the other car',
+        paragraphs: [
+          'In 2013, Audi introduced Matrix LED headlights on the A8. The headlight works like a set of small light sources. A camera detects vehicles ahead, and software dims the segments that would shine into other drivers’ eyes. The effect is a moving shadow around each car while the rest of the road stays lit. This is called an adaptive driving beam.',
+        ],
+      },
+      {
+        heading: 'Why the U.S. waited',
+        paragraphs: [
+          'The function reached European roads years before American drivers could use it, because U.S. headlight standards were written around a defined low beam and high beam. On February 15, 2022, NHTSA issued a final rule allowing adaptive driving beams on new vehicles, with new performance tests that automakers had to meet.',
+          'Rivian launched its own matrix headlight system in 2025, and eligible Teslas with matrix headlights received the feature through a software update that spring. One owner documented the change on a 2023 Model 3 that already had the hardware: the same headlights, with new software, lit the road differently.',
+        ],
+      },
+      {
+        heading: 'Rules still being written',
+        paragraphs: [
+          'On October 6, 2026, NHTSA announced it would modernize its vehicle lighting standard, looking at headlight glare and at how headlamp height and aim affect visibility. On December 15, Rivian introduced an R2 Premium trim that includes matrix LED headlights with adaptive high beams.',
+        ],
+      },
+      {
+        heading: 'What the road test shows',
+        paragraphs: [
+          'In Porsche’s 2022 road test footage, the trees along the right side are lit before an oncoming car arrives, and they stay lit as it comes into view while the part of the beam pointed at that car dims. Behind a car ahead, its taillights stay visible along with much of the road beside it. As the cars move, the light pattern shifts with them.',
+        ],
+      },
+      {
+        heading: 'Why headlight performance matters',
+        paragraphs: [
+          'IIHS found that vehicles with good ratings for visibility in its headlight test have 19% fewer nighttime single-vehicle crashes than vehicles with poor ratings. That finding is about headlight ratings, not adaptive beams alone, and conventional and adaptive lights both depend on design, aim and conditions. The cleverest improvement for the next generation of headlights may be knowing exactly where to stop the light.',
+        ],
+      },
+    ],
+    takeaways: [
+      'Six in ten drivers in a March 2026 AAA survey said headlight glare is a problem at night.',
+      'Adaptive driving beams use a camera and individually controlled LEDs to dim only the part of the high beam aimed at other vehicles.',
+      'Audi introduced Matrix LED headlights on the A8 in 2013. NHTSA allowed adaptive driving beams on new U.S. vehicles in February 2022.',
+      'Among headlight systems IIHS tested, the share with excessive glare fell from 21% for 2017 models to 5% for 2026 models.',
+      'Vehicles with good IIHS headlight visibility ratings have 19% fewer nighttime single-vehicle crashes than poor-rated ones.',
+    ],
+    chapters: [
+      { time: '0:00', label: 'Why headlights feel so bright' },
+      { time: '0:20', label: 'The two-beam tradeoff' },
+      { time: '0:47', label: 'From halogen to LED' },
+      { time: '1:41', label: 'How selective dimming works' },
+      { time: '2:11', label: 'Why US approval took so long' },
+      { time: '3:02', label: 'The real road test' },
+      { time: '3:31', label: 'Why headlight performance matters' },
+    ],
+    sources: [
+      {
+        label: 'New AAA survey: six in ten drivers struggle with headlight glare (AAA)',
+        date: 'March 24, 2026',
+        href: 'https://newsroom.aaa.com/2026/03/new-aaa-survey-six-in-ten-drivers-struggle-with-headlight-glare/',
+        note: 'The survey finding on glare.',
+      },
+      {
+        label: 'Headlights (Insurance Institute for Highway Safety)',
+        date: 'IIHS',
+        href: 'https://www.iihs.org/research-areas/headlights',
+        note: 'Excessive glare in 21% of 2017 systems and 5% of 2026 systems, and the 19% crash finding for good visibility ratings.',
+      },
+      {
+        label: 'Audi lighting technology (Audi of America)',
+        date: 'Audi of America',
+        href: 'https://www.audiusa.com/en/inside-the-rings/audi-lighting/',
+        note: 'Matrix LED headlights on the A8 in 2013.',
+      },
+      {
+        label: 'NHTSA to allow adaptive driving beam headlights on new vehicles (NHTSA)',
+        date: 'February 15, 2022',
+        href: 'https://www.nhtsa.gov/press-releases/nhtsa-allow-adaptive-driving-beam-headlights-new-vehicles-improving-safety-drivers',
+        note: 'The final rule allowing adaptive driving beams.',
+      },
+      {
+        label: 'New regulations will examine headlight glare (NHTSA)',
+        date: 'October 6, 2026',
+        href: 'https://www.nhtsa.gov/press-releases/modernize-outdated-vehicle-lighting-standards',
+        note: 'The review of the lighting standard, including glare and headlamp aim.',
+      },
+      {
+        label: 'A visual look at Tesla’s 2025 Spring Update features (Not a Tesla App)',
+        date: 'April 2025',
+        href: 'https://www.notateslaapp.com/news/2667/a-visual-look-at-teslas-2025-spring-update-features',
+        note: 'Adaptive headlights for eligible North American Teslas with matrix headlights.',
+      },
+      {
+        label: 'Rivian Dynamic Adventure Lighting (Rivian)',
+        date: 'December 17, 2026',
+        href: 'https://rivian.com/stories/rivian-dynamic-adventure-lighting-matrix-headlights',
+        note: 'Rivian’s in-house matrix headlights, launched in 2025.',
+      },
+      {
+        label: 'R2 Premium is here (Rivian)',
+        date: 'December 15, 2026',
+        href: 'https://rivian.com/stories/r2-premium-is-here-starting-at-51990',
+        note: 'Matrix LED headlights with adaptive high beams on the new trim.',
+      },
+      {
+        label: 'Porsche LED main headlights with HD matrix beam technology (Porsche Newsroom)',
+        date: '2022',
+        href: 'https://newsroom.porsche.com/en/2022/innovation/porsche-led-main-headlights-with-hd-matrix-beam-light-technology-30770.html',
+        note: 'The road test footage used to show the beam pattern.',
+      },
+    ],
+    sourcesNote:
+      'The road footage demonstrates the beam pattern. The IIHS crash finding is for headlight visibility ratings, not adaptive beams alone.',
+    related: [
+      {
+        href: '/videos/golden-gate-bridge-zipper-truck',
+        title: 'Why the Golden Gate Bridge Moves Its Lanes',
+        note: 'Another piece of road engineering built to keep two directions of traffic safely apart.',
+      },
+      {
+        href: '/videos/nasa-x59-no-front-window',
+        title: 'Why NASA Built a Jet With No Front Window',
+        note: 'Another design problem solved with cameras and software deciding what the driver sees.',
+      },
+    ],
+    credits:
+      'Edited editorial excerpts from Porsche AG’s 2022 HD matrix road test and headlight design film. Pexels footage by Erik Mclean, Rholdan Ortiz, Antônio Luiz Marchi and Nui MALAMA. Photos via Wikimedia Commons by Robert Basic, HJUdall, Lcaa9, Beemwej, Rolf Süssbrich and MyXyloto, under CC BY 2.0, CC BY 3.0, CC BY-SA 3.0, CC BY-SA 4.0 and CC0 as listed on YouTube, some cropped. Music by Scott Buckley, CC BY 4.0. Original illustrative graphics and sound design. Thumbnail variants are editorial illustrations inspired by the road test footage. Narration uses Robert Hu’s authorized AI voice.',
+    feature: {
+      eyebrow: 'Featured Video',
+      title: 'Why Car Headlights Got So Blinding',
+      description:
+        'One fix for headlight glare keeps the high beam on and dims only the part aimed at other drivers.',
+      cta: 'Watch the video',
+    },
+  },
   {
     slug: 'redwood-crusoe-ev-battery-ai-data-center',
     youtubeId: 'v0ekdeWieDg',
@@ -10077,7 +10407,7 @@ export const VIDEOS: VideoEntry[] = [
 ]
 
 /** Slug of the video shown in the homepage Featured Video slot, or null to hide it. */
-export const FEATURED_VIDEO_SLUG: string | null = 'redwood-crusoe-ev-battery-ai-data-center'
+export const FEATURED_VIDEO_SLUG: string | null = 'thrift-store-donated-clothes-economics'
 
 export function getVideo(slug: string): VideoEntry | undefined {
   return VIDEOS.find((v) => v.slug === slug)
@@ -10126,6 +10456,8 @@ export type ShortEntry = {
 }
 
 export const SHORTS: ShortEntry[] = [
+  { youtubeId: '5bQ_b_FcEqM', title: 'This NVIDIA AI Computer Needs Plumbing', uploadDate: '2026-12-24T14:00:39-08:00', durationLabel: '0:51', thumbnail: '/images/shorts/5bQ_b_FcEqM.jpg', related: ['nvidia-ai-computer-liquid-cooling-plumbing', 'schneider-motivair-ai-liquid-cooling'] },
+  { youtubeId: 'KJs49yUn1uY', title: 'Disney’s Robot Snowman Had a Heat Problem', uploadDate: '2026-12-23T14:00:12-08:00', durationLabel: '0:51', thumbnail: '/images/shorts/KJs49yUn1uY.jpg', related: ['disney-olaf-robot-walking'] },
   { youtubeId: 'T5GqeIcr4gs', title: 'Why UPS Unpacks These Boxes Just to Pack Them Again', uploadDate: '2026-12-22T14:00:20-08:00', durationLabel: '0:38', thumbnail: '/images/shorts/T5GqeIcr4gs.jpg', related: ['ups-worldport-holiday-package-connections'] },
   { youtubeId: 'P39GJFc2FUU', title: 'A Free App for Meta’s $799 Glasses. Worth Wearing?', uploadDate: '2026-12-21T14:00:04-08:00', durationLabel: '0:40', thumbnail: '/images/shorts/P39GJFc2FUU.jpg', related: ['meta-ray-ban-display-grocery-list'] },
   { youtubeId: 'FoPaiqZvFho', title: 'Why Meta’s Camera Glasses Have a Tiny White Light', uploadDate: '2026-12-20T14:00:11-08:00', durationLabel: '0:40', thumbnail: '/images/shorts/FoPaiqZvFho.jpg', related: ['meta-ray-ban-display-grocery-list'] },

@@ -6,6 +6,48 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.55 - Videos: thrift store economics, adaptive headlights; two Shorts (2026-12-25)
+
+**What changed.** `src/lib/videos.ts` only, plus four thumbnails. Approved by
+Robert ("ship it", 2026-12-25).
+- Two new video pages, newest first:
+  - `/videos/thrift-store-donated-clothes-economics` ("Why Thrift Stores
+    Can't Sell Everything You Donate", 8:16, Retail strategy). Now the
+    homepage featured video (`FEATURED_VIDEO_SLUG`), replacing the EV
+    batteries page.
+  - `/videos/adaptive-driving-beam-headlight-glare` ("Why Car Headlights Got
+    So Blinding", 4:10). New topic "Cars and driving" added to
+    `VIDEO_TOPICS`, since no existing topic fit.
+- Two Shorts at the top of `SHORTS` (540x960 thumbnails): NVIDIA plumbing
+  (5bQ_b_FcEqM, related to the NVIDIA cooling and Schneider Motivair pages)
+  and Disney's robot snowman (KJs49yUn1uY, related to the Disney robot page).
+
+**Sourcing and boundaries.** Checked against primary sources: Savers' Form
+10-Q for the quarter ended October 3, 2026 (298 million pounds, $463.1
+million net sales, $124.8 million personnel costs in cost of merchandise,
+$23.4 million net income) and its November 2026 Innovation Day deck
+(ThriftIQ in 108 stores, about $10 million expected annual savings); Goodwill
+Greater Milwaukee & Chicago (about three weeks on the floor, $1.99 a pound
+under 50 pounds); the Nova Scotia study (4,664 items, 47% resale ready, 20%
+minor repair, elastane in 97 of 143 denim items); Goodwill Northwest North
+Carolina (November 30, about 4,400 pounds an hour); AAA (March 24, 2026);
+IIHS (excessive glare 21% for 2017 systems, 5% for 2026; 19% crash finding
+for visibility ratings); Audi (A8, 2013); NHTSA (February 15, 2022 rule;
+October 6, 2026 review); Rivian (December 15 and 17, 2026). The GAO review
+and Goodwill donor tips in the YouTube description were not opened and are
+not cited. The pages carry the descriptions' caveats: the garment journey is
+illustrative, and the IIHS crash finding is about headlight ratings, not
+adaptive beams alone. No blog pairing suggested.
+
+**Checks.** tsc, lint and `next build` passed. Local render with analytics
+blocked: both pages 200 with self canonicals, VideoObject, Clip and
+BreadcrumbList JSON-LD, 0 dashes; homepage features the thrift page;
+"Cars and driving" and both Shorts on `/videos`; sitemap lists both pages.
+
+**Live check (2026-12-25).** Pending.
+
+---
+
 ## Release 2.54 - Spacing below captioned images in articles (2026-12-23)
 
 **What changed.** `src/app/globals.css`: `.prose-custom-dark figure` now has
