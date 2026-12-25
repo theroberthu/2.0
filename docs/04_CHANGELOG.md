@@ -49,8 +49,10 @@ VideoObject JSON-LD; home features the thrift page; `/videos` shows "Cars and
 driving" and both Shorts; sitemap lists both pages. IndexNow 200 for the two
 pages, `/videos` and `/`.
 
-**Follow-ups.** Search Console indexing not requested; request only on
-instruction, after Test Live URL passes.
+**Search Console (2026-12-25).** Both pages were "URL is unknown to Google".
+Test Live URL passed for each (page can be indexed, video detected,
+breadcrumbs and video items valid), and indexing was requested for both
+("URL was added to a priority crawl queue").
 
 ---
 
