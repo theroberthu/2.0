@@ -44,7 +44,13 @@ blocked: both pages 200 with self canonicals, VideoObject, Clip and
 BreadcrumbList JSON-LD, 0 dashes; homepage features the thrift page;
 "Cars and driving" and both Shorts on `/videos`; sitemap lists both pages.
 
-**Live check (2026-12-25).** Pending.
+**Live check (2026-12-25).** Commit 38e8d2e deployed. Both pages 200 with
+VideoObject JSON-LD; home features the thrift page; `/videos` shows "Cars and
+driving" and both Shorts; sitemap lists both pages. IndexNow 200 for the two
+pages, `/videos` and `/`.
+
+**Follow-ups.** Search Console indexing not requested; request only on
+instruction, after Test Live URL passes.
 
 ---
 
