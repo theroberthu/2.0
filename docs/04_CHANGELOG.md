@@ -6,6 +6,39 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.56 - Shop agent spend permissions article and tracker entry (2026-12-27)
+
+**What changed.** Copy approved by Robert ("Ship it after making these edits",
+2026-12-27) after editorial PASS with three final copy edits, all applied.
+- New article: `/blog/shop-agent-spend-permissions-refunds` ("Shop Lets AI Agents
+  Buy Within a Budget. A Refund Doesn't Restore It."), search title "Shop Agent
+  Spend Permissions: Why a Refund Doesn't Reset It". Cover and social card use
+  only approved copy (the H1 and "The money is back. The allowance is not.").
+  Inserted by `scripts/insert-shop-agent-spend-permissions-post.mjs`.
+- `/ai-commerce-2027`: tracker entry for December 17 (Trust), dated to the Shop
+  skill v1.4.0 developer release, not a consumer launch. `LAST_UPDATED` and the
+  sitemap date moved to 2026-12-27. Thesis, Signals and the protected sentence
+  unchanged.
+
+**Why.** Shop's help center documents spend permissions for personal agents:
+weekly, monthly or total limits where refunded and failed payments are not added
+back, so a refund returns money to the card but not to the agent's allowance.
+Shopify's merchant documentation does not show where support staff can check
+the remaining allowance, and its admin does not show how a dots order was
+approved. No TRH article covered this.
+
+**Sourcing and limits.** The Shop help page is undated and lists no eligible
+countries, so the article does not call it a launch or claim U.S. eligibility.
+The December 17 release and the total-limit reset rule are cited to sources
+pinned to tag v1.4.0 of Shopify's public repository. Twin (Checkout.com,
+December 22) appears only as a European contrast with per-purchase approval.
+
+**Checks.** `npx tsc --noEmit` clean, `npx next lint` clean, `npx next build`
+exit 0. Zero em or en dashes; four site-relative internal links (Walmart Agent
+Profiles, ChatGPT Wallet, Stripe agentic transactions, AI Commerce 2027).
+
+---
+
 ## Release 2.55 - Videos: thrift store economics, adaptive headlights; two Shorts (2026-12-25)
 
 **What changed.** `src/lib/videos.ts` only, plus four thumbnails. Approved by

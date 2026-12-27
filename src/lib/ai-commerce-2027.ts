@@ -10,7 +10,7 @@
  */
 
 export const PUBLISHED = '2026-09-21'
-export const LAST_UPDATED = '2026-12-23'
+export const LAST_UPDATED = '2026-12-27'
 export const READING_MINUTES = 25
 
 export const HEADLINE = 'AI Commerce 2027'
@@ -995,6 +995,15 @@ export const EVIDENCE_TRACKER: TrackerEntry[] = [
     evidenceType: 'Platform documentation (private preview); press reporting',
     changed: 'A payment credential can now carry the agent\'s commercial terms. The field accepts 0 to 50 percent, a technical range and not a standard rate. Stripe disclosed no merchants, negotiated rates or volume, and nothing shows whether the fee changes what an agent recommends',
     href: '/blog/stripe-referral-fees-ai-shopping-agents',
+  },
+  {
+    date: '2026-12-17',
+    org: 'Shop (Shopify)',
+    development: 'Shop skill release v1.4.0 added agent tools to create and manage standing spend permissions; Shop\'s help center documents weekly, monthly or total limits with an optional per-purchase cap, purchases over the limit need the shopper\'s approval, and refunded or failed payments are not added back to the limit',
+    affects: 'Trust',
+    evidenceType: 'Developer release notes; help documentation',
+    changed: 'Standing approval for agent purchases is documented on a consumer wallet used by several personal agents. The date marks the developer release, not a consumer launch, and the help page is undated. Shop disclosed no usage or eligible countries, and Shopify says its admin does not show whether a dots order was approved at checkout or in advance',
+    href: '/blog/shop-agent-spend-permissions-refunds',
   },
   {
     date: '2026-12-16',
