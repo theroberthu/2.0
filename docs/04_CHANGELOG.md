@@ -37,6 +37,17 @@ December 22) appears only as a European contrast with per-purchase approval.
 exit 0. Zero em or en dashes; four site-relative internal links (Walmart Agent
 Profiles, ChatGPT Wallet, Stripe agentic transactions, AI Commerce 2027).
 
+**Live check (2026-12-27).** Article 200 with self canonical, search title and
+approved meta description, Article and BreadcrumbList JSON-LD, social image 200,
+zero dashes, all three final copy edits present and the cut sentence absent. All
+4 internal and 7 external links return 200. Listed on `/` and `/blog`;
+`/ai-commerce-2027` shows the December 17 entry and links to the article.
+IndexNow 200 for the article, `/ai-commerce-2027` and `/blog`. The sitemap is
+generated at build time, so this docs commit redeploys it to include the article.
+
+**Follow-ups.** Search Console: Test Live URL and Request Indexing only on
+Robert's instruction.
+
 ---
 
 ## Release 2.55 - Videos: thrift store economics, adaptive headlights; two Shorts (2026-12-25)
