@@ -45,8 +45,12 @@ zero dashes, all three final copy edits present and the cut sentence absent. All
 IndexNow 200 for the article, `/ai-commerce-2027` and `/blog`. The sitemap is
 generated at build time, so this docs commit redeploys it to include the article.
 
-**Follow-ups.** Search Console: Test Live URL and Request Indexing only on
-Robert's instruction.
+**Search Console (2026-12-27).** On Robert's instruction, both URLs passed Test
+Live URL and were requested for indexing ("URL was added to a priority crawl
+queue"). The article was unknown to Google; its live test showed the page can be
+indexed with 1 valid Breadcrumbs item. `/ai-commerce-2027` was already indexed and
+was requested again for the new tracker entry; its live test showed the page can
+be indexed.
 
 ---
 
