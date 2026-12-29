@@ -6,6 +6,43 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.57 - AI agent reorder vs subscription article (2026-12-28)
+
+**What changed.** Copy approved by Robert ("Ship it", 2026-12-28) after editorial
+PASS on the third revision.
+- New article: `/blog/ai-agent-reorder-vs-subscription` ("When Does a Reorder
+  Need an AI Agent Instead of a Subscription?"), search title "When to Use an AI
+  Agent Instead of a Subscription to Reorder". Cover and social card use only
+  approved copy (the H1 and "A subscription can repeat an order."). Inserted by
+  `scripts/insert-ai-agent-reorder-vs-subscription-post.mjs`.
+- `/ai-commerce-2027`: no change. McKinsey's December 28 piece is a forecast, not
+  a development, and its "well under 5%" estimate gives no source, definition or
+  denominator, so it does not meet the bar for the agent share of orders signal.
+
+**Why.** McKinsey (December 28) predicted agent buying will start in routine
+business restocking. The article separates three tools: a subscription repeats
+an order, a purchasing rule picks the cheapest approved offer that arrives on
+time, and the case for an agent is the work of finding and verifying offers. A
+hypothetical box order with explicit buyer rules and a tie-breaker shows when the
+agent buys, switches pack size or supplier, or asks. No TRH article covered the
+subscription versus agent test.
+
+**Sourcing and limits.** McKinsey's 30% figure is quoted as a ceiling for some
+platforms or purchase types, not a U.S. ecommerce forecast. Salesforce's 20% is
+cited to its own January 2026 release as influence, not agent-placed orders.
+Amazon Business pages are cited for scheduled delivery and replenishment; Amazon
+auto-buy and Shop spend permissions appear as consumer examples only, with Shop's
+personal-use restriction stated. The box scenario and its rules are labeled as
+the author's proposal, not a platform feature. Body text is unchanged from the
+approved copy; existing phrases link to their primary sources.
+
+**Checks.** `npx tsc --noEmit` clean, `npx next lint` clean, `npx next build`
+exit 0. Zero em or en dashes; one closing question; four site-relative internal
+links (Stripe agentic transactions, Shop spend permissions, Visa BILL Billtrust,
+AI Commerce 2027).
+
+---
+
 ## Release 2.56 - Shop agent spend permissions article and tracker entry (2026-12-27)
 
 **What changed.** Copy approved by Robert ("Ship it after making these edits",
