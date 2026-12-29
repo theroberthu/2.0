@@ -50,6 +50,13 @@ the same day. Listed on `/` and `/blog` after the ISR window. IndexNow submitted
 for the article and `/blog`. The sitemap is generated at build time, so this docs
 commit redeploys it to include the article.
 
+**Search Console (2026-12-29).** Google had already indexed the article ("URL
+is on Google", 1 valid Breadcrumbs item). Test Live URL passed (page can be
+indexed, 1 valid Breadcrumbs item), then Request Indexing returned "URL was added
+to a priority crawl queue." `/ai-commerce-2027` was not changed in this release,
+so it was not resubmitted. From this release on, Test Live URL followed by Request
+Indexing is a standard step after every new blog or video post.
+
 ---
 
 ## Release 2.56 - Shop agent spend permissions article and tracker entry (2026-12-27)
