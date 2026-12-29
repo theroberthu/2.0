@@ -6,10 +6,11 @@ thematic, not strict semver.
 
 ---
 
-## Release 2.58 - Editor's notes on four 2026 posts (2026-12-29)
+## Release 2.58 - Editor's notes on five 2026 posts (2026-12-29)
 
-**What changed.** Dated "Editor's note, December 2026" callouts prepended to four
-posts, text approved by Robert ("approve the four editor's notes", 2026-12-29).
+**What changed.** Dated "Editor's note, December 2026" callouts prepended to five
+posts, text approved by Robert ("approve the four editor's notes" and "approve the
+fifth note", 2026-12-29).
 Article text, URLs and publication dates unchanged; `updated_at` moved, so
 `dateModified` and the Open Graph modified time now read 2026-12-29. Applied by
 `scripts/note-most-read-2026-corrections.mjs`.
@@ -24,15 +25,18 @@ Article text, URLs and publication dates unchanged; `updated_at` moved, so
   were Marketplace Pulse estimates from June 2025, nine months before the post,
   and Marketplace Pulse's reporting on China-based sellers cuts against the
   post's thesis.
+- `/blog/rufus-alexa-for-shopping-rebrand-marketplace-sellers`: the post said
+  Rufus had already driven $10 billion in incremental sales, beyond Amazon's own
+  claim of a pace for that figure in annualized sales; links the Target article.
 
 **Why.** The senior editor review of the 2026 most-read look-back draft found
-that these four posts, all among the year's most-read, made claims the site
+that these five posts, all among the year's most-read, made claims the site
 later revised or rested on unattributed, dated figures. The look-back says the
 originals carry notes, so the notes ship first.
 
 **Checks.** Each note renders once at the top of its article, zero dashes, links
 return 200, publication dates and canonicals unchanged. IndexNow submitted for
-all four URLs. Not resubmitted in Search Console: these are corrections to
+all five URLs. Not resubmitted in Search Console: these are corrections to
 existing posts, not new posts.
 
 ---
