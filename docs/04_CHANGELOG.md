@@ -6,6 +6,37 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.58 - Editor's notes on four 2026 posts (2026-12-29)
+
+**What changed.** Dated "Editor's note, December 2026" callouts prepended to four
+posts, text approved by Robert ("approve the four editor's notes", 2026-12-29).
+Article text, URLs and publication dates unchanged; `updated_at` moved, so
+`dateModified` and the Open Graph modified time now read 2026-12-29. Applied by
+`scripts/note-most-read-2026-corrections.mjs`.
+- `/blog/rufus-sparky-ai-revenue-impact`: the $10 billion and 35% figures do not
+  show the assistants' effect; links the Target article.
+- `/blog/walmart-sparky-35-percent-higher-aov`: "first hard revenue proof" does
+  not hold because assistant users self-select; links the Albertsons article.
+- `/blog/amazon-rufus-optimization`: the 13% share of searches was a
+  third-party estimate for October 2024 (Ecomtent, via Intentwise), not an
+  Amazon figure; links the Alexa for Shopping article.
+- `/blog/walmart-marketplace-200k-sellers`: the 200,000-seller and 60% figures
+  were Marketplace Pulse estimates from June 2025, nine months before the post,
+  and Marketplace Pulse's reporting on China-based sellers cuts against the
+  post's thesis.
+
+**Why.** The senior editor review of the 2026 most-read look-back draft found
+that these four posts, all among the year's most-read, made claims the site
+later revised or rested on unattributed, dated figures. The look-back says the
+originals carry notes, so the notes ship first.
+
+**Checks.** Each note renders once at the top of its article, zero dashes, links
+return 200, publication dates and canonicals unchanged. IndexNow submitted for
+all four URLs. Not resubmitted in Search Console: these are corrections to
+existing posts, not new posts.
+
+---
+
 ## Release 2.57 - AI agent reorder vs subscription article (2026-12-28)
 
 **What changed.** Copy approved by Robert ("Ship it", 2026-12-28) after editorial
