@@ -5,6 +5,8 @@
 //   /blog/walmart-sparky-35-percent-higher-aov
 //   /blog/amazon-rufus-optimization
 //   /blog/walmart-marketplace-200k-sellers
+// Fifth note approved 2026-12-29 ("approve the fifth note"):
+//   /blog/rufus-alexa-for-shopping-rebrand-marketplace-sellers
 // Notes are prepended; article text, URLs and publication dates are unchanged.
 // updated_at moves, which updates dateModified and og modifiedTime.
 // Dry run by default; pass --apply to write.
@@ -37,6 +39,7 @@ const NOTES = {
   'rufus-sparky-ai-revenue-impact': box(`This post treated Amazon's $10 billion Rufus figure and Walmart's 35% Sparky order-value figure as settling whether AI shopping assistants raise sales. Neither company has published how those figures isolate the assistant's effect. For how I now read claims like these, see <a href="/blog/target-ask-target-ai-shopping-assistant-purchase-rate">Target Says Ask Target Shoppers Move to Purchase at Twice the Rate</a>.`),
   'walmart-sparky-35-percent-higher-aov': box(`This post called Walmart's 35% figure the first hard revenue proof that AI shopping assistants increase sales. Shoppers who choose to use Sparky may already differ from those who do not, so the gap does not show the assistant caused it. See <a href="/blog/albertsons-ai-planning-task-depth">Albertsons' AI Results Suggest the Real Value Is in Planning, Not Search</a>.`),
   'amazon-rufus-optimization': box(`The 13% figure in the opening was a <a href="${IW}" target="_blank" rel="noopener noreferrer">third-party estimate for October 2024</a>, not a share Amazon published. Amazon renamed Rufus to Alexa for Shopping on May 13, 2026; see <a href="/blog/rufus-alexa-for-shopping-rebrand-marketplace-sellers">Rufus Is Dead. Long Live Alexa for Shopping.</a>`),
+  'rufus-alexa-for-shopping-rebrand-marketplace-sellers': box(`This post said Rufus had already driven $10 billion in incremental Amazon sales. Amazon said Rufus was on pace for that figure in annualized sales and has not published how it measured incremental sales. For how I now read claims like these, see <a href="/blog/target-ask-target-ai-shopping-assistant-purchase-rate">Target Says Ask Target Shoppers Move to Purchase at Twice the Rate</a>.`),
   'walmart-marketplace-200k-sellers': box(`The 200,000-seller and 60% figures in this post are <a href="${MP25}" target="_blank" rel="noopener noreferrer">Marketplace Pulse estimates from June 2025</a>, not figures Walmart published, and the milestone predates this post by nine months. Marketplace Pulse's <a href="${MPCN}" target="_blank" rel="noopener noreferrer">reporting on the rising share of China-based sellers</a> cuts against this post's argument that the trend favors U.S. brands.`),
 }
 
