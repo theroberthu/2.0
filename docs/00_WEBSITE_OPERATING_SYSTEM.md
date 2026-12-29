@@ -111,7 +111,7 @@ rather than through promotion or lead capture.
 6. Commit with a clear message; push to `main` (Vercel deploys). Once the
    deploy is live, submit new or materially updated URLs to IndexNow (Bing and
    other participating engines): `node scripts/indexnow.mjs /path/one /path/two`.
-   Google does not use IndexNow; Search Console Request Indexing stays separate.
+   Google does not use IndexNow; Search Console Request Indexing is step 9.
 7. **Living research gate.** If the change is a new AI commerce article, check
    whether it materially updates one of the eight shifts on
    [/ai-commerce-2027](../src/app/ai-commerce-2027/page.tsx). If it does, update
@@ -122,6 +122,16 @@ rather than through promotion or lead capture.
    Then bump `LAST_UPDATED` and `STATIC_LAST_MODIFIED.aiCommerce2027` in
    `src/app/sitemap.ts`. A flagship that goes stale stops being living research.
 8. Record the change in [04_CHANGELOG.md](04_CHANGELOG.md) and update the backlog.
+9. **Search Console after every new post.** Once a new blog article or video page
+   is live and has passed the checks in step 5, inspect it in Google Search
+   Console, run **Test Live URL**, and confirm the page can be indexed with any
+   enhancements (Breadcrumbs, Videos) valid. Only then click **Request Indexing**
+   from the Live Test view. Do the same for a hub page the release changed, such
+   as `/ai-commerce-2027` when its tracker gets a new row. If the live test fails,
+   do not request indexing; fix the page first. Record the live-test result and
+   the request outcome in a "Search Console" paragraph of the release's changelog
+   entry. The daily Request Indexing quota can be as low as 6; count the day's
+   earlier requests first, and carry any URL stopped by the quota to the next day.
 
 Releases are grouped thematically (e.g. "Editorial Foundation", "Consulting
 Cleanup"), not by rigid versioning.
