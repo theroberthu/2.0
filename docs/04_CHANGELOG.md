@@ -41,6 +41,15 @@ exit 0. Zero em or en dashes; one closing question; four site-relative internal
 links (Stripe agentic transactions, Shop spend permissions, Visa BILL Billtrust,
 AI Commerce 2027).
 
+**Live check (2026-12-28).** Article 200 with self canonical, search title and
+approved meta description, Article and BreadcrumbList JSON-LD, social image 200,
+zero dashes, and all four revision passages present. Cover was deployed before
+the insert. All 4 internal links and 7 of 9 external links return 200 to curl;
+McKinsey and the Shopify help center block curl and were confirmed in a browser
+the same day. Listed on `/` and `/blog` after the ISR window. IndexNow submitted
+for the article and `/blog`. The sitemap is generated at build time, so this docs
+commit redeploys it to include the article.
+
 ---
 
 ## Release 2.56 - Shop agent spend permissions article and tracker entry (2026-12-27)
