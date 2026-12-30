@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#1a2a32"/>
+  <rect x="0" y="0" width="1200" height="4" fill="#2d7d9a" opacity="0.6"/>
+  <line x1="610" y1="60" x2="610" y2="570" stroke="#2d7d9a" stroke-opacity="0.15" stroke-width="1"/>
+  <rect x="72" y="60" width="4" height="510" rx="2" fill="#2d7d9a" opacity="0.3"/>
+
+  <rect x="88" y="72" width="215" height="28" rx="4" fill="#2d7d9a" opacity="0.2"/>
+  <text x="195.5" y="91" font-family="'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#2d7d9a" text-anchor="middle" letter-spacing="2">E-COMMERCE STRATEGY</text>
+
+  <text x="88" y="168" font-family="'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" fill="#ffffff" letter-spacing="-1">My 10 Most-Read</text>
+  <text x="88" y="212" font-family="'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" fill="#ffffff" letter-spacing="-1">Articles of 2026,</text>
+  <text x="88" y="256" font-family="'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" fill="#42a5c8" letter-spacing="-1">and the Claims That</text>
+  <text x="88" y="300" font-family="'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" fill="#42a5c8" letter-spacing="-1">Didn&#8217;t Hold Up</text>
+
+  <line x1="88" y1="353" x2="570" y2="353" stroke="#2d7d9a" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="88" y="393" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#2d7d9a" font-weight="600" letter-spacing="1">ROBERT HU</text>
+  <text x="88" y="413" font-family="'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#4a6a7a">theroberthu.com</text>
+
+  <text x="652" y="140" font-family="'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600" fill="#8a9aa2" letter-spacing="2.5">2026 SCORECARD</text>
+  <rect x="652" y="178" width="86" height="86" rx="12" fill="#22343d" stroke="#ffffff" stroke-opacity="0.08"/>
+  <rect x="652" y="192" width="4" height="58" rx="2" fill="#e8836b"/>
+  <text x="666" y="202" font-family="'JetBrains Mono', monospace" font-size="12" fill="#8a9aa2" letter-spacing="1">01</text>
+  <circle cx="699.0" cy="229.0" r="16" fill="#e8836b"/>
+  <text x="699.0" y="235.0" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#1a2a32">&#10005;</text>
+  <rect x="750" y="178" width="86" height="86" rx="12" fill="#22343d" stroke="#ffffff" stroke-opacity="0.08"/>
+  <rect x="750" y="192" width="4" height="58" rx="2" fill="#e8836b"/>
+  <text x="764" y="202" font-family="'JetBrains Mono', monospace" font-size="12" fill="#8a9aa2" letter-spacing="1">02</text>
+  <circle cx="797.0" cy="229.0" r="16" fill="#e8836b"/>
+  <text x="797.0" y="235.0" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#1a2a32">&#10005;</text>
+  <rect x="848" y="178" width="86" height="86" rx="12" fill="#22343d" stroke="#ffffff" stroke-opacity="0.08"/>
+  <rect x="848" y="192" width="4" height="58" rx="2" fill="#e8836b"/>
+  <text x="862" y="202" font-family="'JetBrains Mono', monospace" font-size="12" fill="#8a9aa2" letter-spacing="1">03</text>
+  <circle cx="895.0" cy="229.0" r="16" fill="#e8836b"/>
+  <text x="895.0" y="235.0" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#1a2a32">&#10005;</text>
+  <rect x="946" y="178" width="86" height="86" rx="12" fill="#22343d" stroke="#ffffff" stroke-opacity="0.08"/>
+  <rect x="946" y="192" width="4" height="58" rx="2" fill="#c5a94e"/>
+  <text x="960" y="202" font-family="'JetBrains Mono', monospace" font-size="12" fill="#8a9aa2" letter-spacing="1">04</text>
+  <circle cx="993.0" cy="229.0" r="16" fill="#c5a94e"/>
+  <text x="993.0" y="235.0" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#1a2a32">!</text>
+  <rect x="1044" y="178" width="86" height="86" rx="12" fill="#22343d" stroke="#ffffff" stroke-opacity="0.08"/>
+  <rect x="1044" y="192" width="4" height="58" rx="2" fill="#e8836b"/>
+  <text x="1058" y="202" font-family="'JetBrains Mono', monospace" font-size="12" fill="#8a9aa2" letter-spacing="1">05</text>
+  <circle cx="1091.0" cy="229.0" r="16" fill="#e8836b"/>
+  <text x="1091.0" y="235.0" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#1a2a32">&#10005;</text>
+  <rect x="652" y="276" width="86" height="86" rx="12" fill="#22343d" stroke="#ffffff" stroke-opacity="0.08"/>
+  <rect x="652" y="290" width="4" height="58" rx="2" fill="#e8836b"/>
+  <text x="666" y="300" font-family="'JetBrains Mono', monospace" font-size="12" fill="#8a9aa2" letter-spacing="1">06</text>
+  <circle cx="699.0" cy="327.0" r="16" fill="#e8836b"/>
+  <text x="699.0" y="333.0" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#1a2a32">&#10005;</text>
+  <rect x="750" y="276" width="86" height="86" rx="12" fill="#22343d" stroke="#ffffff" stroke-opacity="0.08"/>
+  <rect x="750" y="290" width="4" height="58" rx="2" fill="#5cc3b2"/>
+  <text x="764" y="300" font-family="'JetBrains Mono', monospace" font-size="12" fill="#8a9aa2" letter-spacing="1">07</text>
+  <circle cx="797.0" cy="327.0" r="16" fill="#5cc3b2"/>
+  <text x="797.0" y="333.0" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#1a2a32">&#10003;</text>
+  <rect x="848" y="276" width="86" height="86" rx="12" fill="#22343d" stroke="#ffffff" stroke-opacity="0.08"/>
+  <rect x="848" y="290" width="4" height="58" rx="2" fill="#c5a94e"/>
+  <text x="862" y="300" font-family="'JetBrains Mono', monospace" font-size="12" fill="#8a9aa2" letter-spacing="1">08</text>
+  <circle cx="895.0" cy="327.0" r="16" fill="#c5a94e"/>
+  <text x="895.0" y="333.0" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#1a2a32">!</text>
+  <rect x="946" y="276" width="86" height="86" rx="12" fill="#22343d" stroke="#ffffff" stroke-opacity="0.08"/>
+  <rect x="946" y="290" width="4" height="58" rx="2" fill="#5cc3b2"/>
+  <text x="960" y="300" font-family="'JetBrains Mono', monospace" font-size="12" fill="#8a9aa2" letter-spacing="1">09</text>
+  <circle cx="993.0" cy="327.0" r="16" fill="#5cc3b2"/>
+  <text x="993.0" y="333.0" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#1a2a32">&#10003;</text>
+  <rect x="1044" y="276" width="86" height="86" rx="12" fill="#22343d" stroke="#ffffff" stroke-opacity="0.08"/>
+  <rect x="1044" y="290" width="4" height="58" rx="2" fill="#e8836b"/>
+  <text x="1058" y="300" font-family="'JetBrains Mono', monospace" font-size="12" fill="#8a9aa2" letter-spacing="1">10</text>
+  <circle cx="1091.0" cy="327.0" r="16" fill="#e8836b"/>
+  <text x="1091.0" y="333.0" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#1a2a32">&#10005;</text>
+  <circle cx="659" cy="402" r="7" fill="#e8836b"/>
+  <text x="672" y="406" font-family="'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#b8c4ca" letter-spacing="1.5">6 DID NOT HOLD</text>
+  <circle cx="833.8" cy="402" r="7" fill="#c5a94e"/>
+  <text x="846.8" y="406" font-family="'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#b8c4ca" letter-spacing="1.5">2 WEAK FIGURES</text>
+  <circle cx="1008.5999999999999" cy="402" r="7" fill="#5cc3b2"/>
+  <text x="1021.5999999999999" y="406" font-family="'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#b8c4ca" letter-spacing="1.5">2 STAND</text>
+
+  <text x="1150" y="605" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="500" fill="#8a9aa2" opacity="0.5">HU</text>
+</svg>
