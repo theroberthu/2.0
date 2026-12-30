@@ -6,6 +6,38 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.60 - My 10 most-read articles of 2026 (2026-12-30)
+
+**What changed.** New article `/blog/most-read-articles-2026`, "My 10 Most-Read
+Articles of 2026, and the Claims That Didn't Hold Up" (1,477 words, E-commerce
+Strategy, 7 min). Inserted by `scripts/insert-most-read-articles-2026-post.mjs`;
+cover `public/images/blog/most-read-articles-2026.svg` with PNG in
+`public/images/blog-og/`. Uses the Release 2.59 scorecard and verdict styles:
+a count row, ten linked scorecard cards, a verdict pill under each item heading,
+"What I wrote / What happened" pairs, two pull quotes and a four-checks callout.
+Key findings ship in `schema_json.key_findings`. Also added
+`.prose-custom-dark h3[id] { scroll-margin-top: 6rem; }` so scorecard links land
+below the sticky header, matching the existing H2 rule.
+
+**Why.** Robert asked for a look-back at the year's top-performing articles.
+Ranked by GA4 views from all sources (property 514059360, January 1 to December
+28, 2026), counting only articles published in 2026, rank only, no traffic
+numbers. Amazon Shop Direct (would have ranked fourth) is left out while under
+review, and the article says so. Senior editor review verdict REVISE; fixes
+applied, five editor's notes shipped first (Release 2.58) so every claim about
+the originals is true. Visual revision and copy approved ("ship it",
+2026-12-30).
+
+**Sourcing.** 15 internal links, 4 external (three Marketplace Pulse articles,
+one Intentwise). All 18 unique URLs returned 200 before publishing.
+
+**Checks.** tsc, lint and build pass. Live: 200, title, canonical, Article and
+BreadcrumbList JSON-LD, OG image 200, zero dashes, key findings box renders,
+scorecard renders on a narrow viewport with no horizontal scroll, card links
+jump to their sections.
+
+---
+
 ## Release 2.59 - Scorecard and verdict styles (2026-12-30)
 
 **What changed.** About 95 lines of CSS added to `src/app/globals.css`, after the

@@ -552,6 +552,7 @@ body.hide-global-chrome > button[aria-label="Back to top"] {
   font-weight: 700;
 }
 .prose-custom-dark p:has(> .verdict:only-child) { margin: -0.25rem 0 0.75rem; }
+.prose-custom-dark h3[id] { scroll-margin-top: 6rem; }
 .prose-custom-dark .verdict-stands { --status: #5cc3b2; }
 .prose-custom-dark .verdict-weak { --status: #c5a94e; }
 .prose-custom-dark .verdict-miss { --status: #e8836b; }
