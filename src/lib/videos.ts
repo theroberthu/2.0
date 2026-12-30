@@ -74,6 +74,161 @@ export function youtubeThumbnailUrl(id: string): string {
 
 export const VIDEOS: VideoEntry[] = [
   {
+    slug: 'dulles-mobile-lounge-plane-mate',
+    youtubeId: 'CiAee9g_cec',
+    youtubeTitle: 'Why This Airport Still Needs Gates on Wheels',
+    h1: 'Why Dulles Still Needs Gates on Wheels',
+    seoTitle: 'Why Dulles Airport Still Runs Mobile Lounges and Plane Mates',
+    metaDescription:
+      'Dulles opened an underground train in 2010, then hired a contractor to rebuild two 1960s-style shuttles. The two jobs those vehicles still do, and what replaces them.',
+    dek: 'A billion-dollar train took over most of the trips. Two jobs kept the old boarding vehicles running.',
+    uploadDate: '2026-12-27T16:00:26-08:00',
+    duration: 'PT6M50S',
+    durationLabel: '7 min',
+    topic: 'Aviation and travel',
+    subject: 'Dulles mobile lounges',
+    thumbnail: '/images/videos/dulles-mobile-lounge-plane-mate.jpg',
+    thumbnailAlt: 'Video thumbnail: a white Plane Mate boarding vehicle with two tall towers on its roof, parked outside a curved airport terminal, with the words The gate moves?',
+    sections: [
+      {
+        paragraphs: [
+          'Washington Dulles opened an automated underground train in 2010. More than a decade later, the airport authority hired a contractor to rebuild two of the boxy vehicles the train was supposed to replace: a mobile lounge and a Plane Mate. To see why, start with how Dulles was designed.',
+        ],
+      },
+      {
+        heading: 'A waiting room that drives to the plane',
+        paragraphs: [
+          'President John F. Kennedy dedicated Dulles on November 17, 1962. Eero Saarinen designed a compact terminal, and instead of long piers of gates, the airport carried passengers to aircraft parked about half a mile away. The mobile lounge, designed by Chrysler with the Budd Company, was 54 feet long and carried 102 passengers, 71 of them seated, sheltered from weather, jet noise and blast.',
+          'A later vehicle, the Plane Mate, can raise its whole passenger cabin. The towers on its roof are what let its doorway reach the much higher door of a wide-body jet. The gate drove out to the airplane, so the terminal could stay small.',
+        ],
+      },
+      {
+        heading: 'What the train changed',
+        paragraphs: [
+          'Then Dulles grew. A temporary concourse opened in 1983, permanent concourses followed, and in 1999 the airport served 19.8 million passengers. Every shuttle trip needs a driver, a dock and a route across the airfield. A train moves larger groups on its own track.',
+          'AeroTrain has carried passengers since 2010. An airports authority paper put its design and construction cost, including stations, tunnels, vehicles and guideway, at $1.3 billion. It took over most of the trips between the main terminal and the midfield concourses. Concourse D was left without a station, and the shuttles still serve it.',
+        ],
+      },
+      {
+        heading: 'The trip customs requires',
+        paragraphs: [
+          'The second job is harder to replace. A passenger arriving from overseas whose trip ends in Washington has to clear U.S. customs before mixing with departing passengers, even if the departure area is on the other side of a door. Dulles says most arriving international passengers do not ride AeroTrain for that reason. They need a separate, controlled route to the International Arrivals Building, and at many gates that route is a mobile lounge or, at a remote stand, a Plane Mate that meets the aircraft.',
+        ],
+      },
+      {
+        heading: 'Rebuilding two prototypes',
+        paragraphs: [
+          'On November 2, 2023, the airports authority gave Brookville Equipment Corporation notice to proceed on a $16.4 million contract to rehabilitate and upgrade one mobile lounge and one Plane Mate. Brookville said the work would reimagine the vehicles, with the expectation that they could stay in service for decades. The rebuilt prototypes could guide upgrades to the rest of the fleet if the airport chooses to go ahead.',
+          'The $16.4 million is the contract figure, not verified spending, and this page does not confirm that both vehicles have been finished.',
+        ],
+      },
+      {
+        heading: 'A new concourse, the same ride to customs',
+        paragraphs: [
+          'A passenger landing tonight needs to reach customs tonight. Concourse E opened on November 10, 2026, with 14 United gates and a direct AeroTrain connection. Domestic travelers can ride the train. Arriving international passengers still board shuttles to reach customs.',
+        ],
+      },
+      {
+        heading: 'Two missing connections',
+        paragraphs: [
+          'The airport’s plan for retiring the vehicles is called Package T, with an estimated cost of $3.75 billion and construction expected to begin in early 2028. It would extend AeroTrain to the west ends of Concourses C and D, and build a center spine of underground passages connecting the main terminal and the concourses for passengers and baggage, which also gives the airport a second way through if the train is down.',
+          'The spine would include a sterile connection for arriving international passengers to a new customs facility. In its October 21, 2026 request for information, the airports authority says that with Package T complete, mobile lounges and Plane Mates will no longer be required to carry passengers. That request was market research. Procurement, design and construction are still ahead.',
+        ],
+      },
+      {
+        heading: 'Replace the job first',
+        paragraphs: [
+          'In 1962, Dulles promised that the gate would come to you. The trips these vehicles still make explain why the airport paid to rebuild prototypes years after the train arrived. Before a business can replace a machine, it has to replace the job that machine does. At Dulles, both jobs are planned to move underground.',
+        ],
+      },
+    ],
+    takeaways: [
+      'Dulles was designed around mobile lounges that drove passengers from a compact terminal to aircraft parked about half a mile away.',
+      'AeroTrain, open since 2010, took over most trips, but Concourse D has no station and the shuttles still serve it.',
+      'Arriving international passengers who end their trip in Washington need a separate route to customs, and mobile lounges and Plane Mates still provide it.',
+      'Brookville received notice to proceed on a $16.4 million contract in November 2023 to rebuild one mobile lounge and one Plane Mate as prototypes.',
+      'The airports authority says that once Package T is complete, estimated at $3.75 billion, the vehicles will no longer be needed to carry passengers.',
+    ],
+    chapters: [
+      { time: '0:00', label: 'The billion-dollar train paradox' },
+      { time: '0:30', label: 'The terminal that came to you' },
+      { time: '1:48', label: 'What the AeroTrain changed' },
+      { time: '2:20', label: 'The separate customs route' },
+      { time: '3:15', label: 'Why the fleet still matters' },
+      { time: '3:37', label: 'The prototype contract' },
+      { time: '4:38', label: 'The new concourse' },
+      { time: '5:23', label: 'Two missing connections' },
+      { time: '6:12', label: 'The business lesson' },
+    ],
+    sources: [
+      {
+        label: 'Dulles airport history (Metropolitan Washington Airports Authority)',
+        date: 'flydulles.com',
+        href: 'https://www.flydulles.com/about-airport/history',
+        note: 'The 1962 dedication, Saarinen’s terminal, mobile lounge dimensions and capacity, the 1983 temporary concourse and 19.8 million passengers in 1999.',
+      },
+      {
+        label: 'AeroTrain at Washington Dulles (Metropolitan Washington Airports Authority)',
+        date: 'flydulles.com',
+        href: 'https://www.flydulles.com/travel-information/services-amenities/aerotrain-washington-dulles-international-airport',
+        note: 'In operation since 2010; most arriving international passengers do not ride it because they must first clear customs.',
+      },
+      {
+        label: 'AeroTrain design and construction paper (Metropolitan Washington Airports Authority)',
+        date: 'MWAA',
+        href: 'https://www.flydulles.com/sites/mwaa.com/files/legacyfiles/archive/mwaa.com/file/aerotrain_paper.pdf',
+        note: 'Total design and construction cost of $1.3 billion, including stations, tunnels, vehicles, guideway and power systems.',
+      },
+      {
+        label: 'Brookville to rehabilitate Mobile Lounge and Plane Mate prototype vehicles (Brookville Equipment Corporation)',
+        date: 'April 2024',
+        href: 'https://www.brookvillecorp.com/brookville-to-rehabilitate-mobile-lounge-and-plane-mate-prototype-vehicles-for-metropolitan-washington-airports-authority/',
+        note: 'Notice to proceed on November 2, 2023, for a $16.4 million contract; Concourse D is not connected to AeroTrain.',
+      },
+      {
+        label: 'RFI: Automated People Mover Extension and Center Spine, IAD (Package T)',
+        date: 'October 21, 2026',
+        href: 'https://www.mwaa.com/contracting-opportunity/rfi-automated-people-mover-apm-extension-and-center-spine-iad-package-t',
+        note: 'Market research for the AeroTrain extension and center spine, including the sterile international connection and the statement that the vehicles will no longer be required.',
+      },
+      {
+        label: 'IAD Global Gateway (Metropolitan Washington Airports Authority)',
+        date: 'flydulles.com',
+        href: 'https://www.flydulles.com/transformation',
+        note: 'Package T estimated at $3.75 billion, with construction expected to begin in early 2028.',
+      },
+      {
+        label: 'Dulles’ new Concourse E opens (Axios Washington D.C.)',
+        date: 'November 9, 2026',
+        href: 'https://www.axios.com/local/washington-dc/2026/11/09/dulles-airport-concourse-e-united-airlines',
+        note: 'Opening on November 10 with 14 United gates and direct AeroTrain access; international arrivals still take shuttles to customs.',
+      },
+    ],
+    sourcesNote:
+      'Costs are estimates or contract figures, not verified spending. Package T has not been awarded, and the maps and passenger journeys in the video are schematic.',
+    related: [
+      {
+        href: '/videos/airport-runway-snow-removal-condition-codes',
+        title: 'How an Airport Gets Its Runway Back in a Snowstorm',
+        note: 'Another look at the airfield work that keeps an airport running.',
+      },
+      {
+        href: '/videos/southwest-assigned-seating-extra-legroom',
+        title: 'Why Southwest Gave Up Open Seating',
+        note: 'An airline changing a decades-old way of boarding passengers.',
+      },
+    ],
+    credits:
+      'Visual credits: Christopher Ziemnowicz (public domain); Balthazar Korab, Library of Congress; Donald A. Bailey and Cjbwvuit (CC0); Ad Meskens (CC BY-SA 3.0); Antony-22 (CC BY-SA 4.0); Mobilus In Mobili (CC BY-SA 2.0); Jonathan Eisen (AeroTrain motion, CC BY 3.0). Archive photos and footage are cropped and adapted. Illustrative airport footage from Mixkit, Stock Video Free License, muted and edited. The thumbnail is an illustrative composite based on a public-domain Dulles vehicle photograph by Christopher Ziemnowicz. Original maps are schematic. Music: Filaments by Scott Buckley, CC BY 4.0. Narration uses Robert Hu’s authorized AI voice.',
+    feature: {
+      eyebrow: 'Featured Video',
+      title: 'Why Dulles Still Needs Gates on Wheels',
+      description:
+        'A billion-dollar train took over most of the trips. A ride to customs and a concourse without a station kept the 1960s boarding vehicles running.',
+      cta: 'Watch the video',
+    },
+  },
+  {
     slug: 'thrift-store-donated-clothes-economics',
     youtubeId: 'Qanq9gd5rew',
     youtubeTitle: "Why Thrift Stores Can't Sell Everything You Donate",
@@ -10407,7 +10562,7 @@ export const VIDEOS: VideoEntry[] = [
 ]
 
 /** Slug of the video shown in the homepage Featured Video slot, or null to hide it. */
-export const FEATURED_VIDEO_SLUG: string | null = 'thrift-store-donated-clothes-economics'
+export const FEATURED_VIDEO_SLUG: string | null = 'dulles-mobile-lounge-plane-mate'
 
 export function getVideo(slug: string): VideoEntry | undefined {
   return VIDEOS.find((v) => v.slug === slug)
@@ -10456,6 +10611,11 @@ export type ShortEntry = {
 }
 
 export const SHORTS: ShortEntry[] = [
+  { youtubeId: '0jOmq8YWSkQ', title: 'Why Southwest Took Out Six Seats', uploadDate: '2026-12-29T14:00:34-08:00', durationLabel: '0:45', thumbnail: '/images/shorts/0jOmq8YWSkQ.jpg', related: ['southwest-assigned-seating-extra-legroom'] },
+  { youtubeId: 'H_sP_qXWTPw', title: 'The Small Icebreaker That Freed a 678-Foot Freighter', uploadDate: '2026-12-28T14:00:39-08:00', durationLabel: '0:35', thumbnail: '/images/shorts/H_sP_qXWTPw.jpg', related: ['coast-guard-icebreaker-mackinaw-wilfred-sykes'] },
+  { youtubeId: 'btPP3QoyAkA', title: 'Why 3M Gave Away Post-it Notes', uploadDate: '2026-12-27T14:00:33-08:00', durationLabel: '0:35', thumbnail: '/images/shorts/btPP3QoyAkA.jpg' },
+  { youtubeId: '1wVOZwr7FLg', title: 'Why Churu Comes in a Tube', uploadDate: '2026-12-26T14:00:22-08:00', durationLabel: '1:03', thumbnail: '/images/shorts/1wVOZwr7FLg.jpg' },
+  { youtubeId: 'O6b5dtFc7Ro', title: 'Nike Put Textile Waste Into a $175 Match Shirt', uploadDate: '2026-12-25T14:00:15-08:00', durationLabel: '0:52', thumbnail: '/images/shorts/O6b5dtFc7Ro.jpg', related: ['nike-aero-fit-jersey-textile-waste'] },
   { youtubeId: '5bQ_b_FcEqM', title: 'This NVIDIA AI Computer Needs Plumbing', uploadDate: '2026-12-24T14:00:39-08:00', durationLabel: '0:51', thumbnail: '/images/shorts/5bQ_b_FcEqM.jpg', related: ['nvidia-ai-computer-liquid-cooling-plumbing', 'schneider-motivair-ai-liquid-cooling'] },
   { youtubeId: 'KJs49yUn1uY', title: 'Disney’s Robot Snowman Had a Heat Problem', uploadDate: '2026-12-23T14:00:12-08:00', durationLabel: '0:51', thumbnail: '/images/shorts/KJs49yUn1uY.jpg', related: ['disney-olaf-robot-walking'] },
   { youtubeId: 'T5GqeIcr4gs', title: 'Why UPS Unpacks These Boxes Just to Pack Them Again', uploadDate: '2026-12-22T14:00:20-08:00', durationLabel: '0:38', thumbnail: '/images/shorts/T5GqeIcr4gs.jpg', related: ['ups-worldport-holiday-package-connections'] },

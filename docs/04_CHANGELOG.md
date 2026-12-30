@@ -6,6 +6,36 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.61 - Dulles gates-on-wheels video page and five Shorts (2026-12-30)
+
+**What changed.** New documentary companion page
+`/videos/dulles-mobile-lounge-plane-mate` ("Why Dulles Still Needs Gates on
+Wheels", YouTube CiAee9g_cec, uploaded December 27, 6:50, topic Aviation and
+travel), now the homepage featured video (`FEATURED_VIDEO_SLUG`, replacing the
+thrift store page). Five new Shorts added to the top of `SHORTS`: Southwest six
+seats (related: Southwest seating page), the Mackinaw icebreaker (related:
+icebreaker page), 3M Post-it Notes, Churu, and Nike's textile-waste match shirt
+(related: Nike Aero-FIT page). Local thumbnails in `public/images/videos/` and
+`public/images/shorts/` (540x960).
+
+**Sourcing.** Page text written from the narration (Robert's Dec 22 caption file,
+which matches the published chapters) and checked against MWAA's Dulles history
+and AeroTrain pages, the MWAA AeroTrain paper ($1.3 billion design and
+construction, used instead of the narration's unsourced $1.4 billion), the
+Brookville announcement (NTP November 2, 2023, $16.4 million), the October 21,
+2026 Package T RFI (vehicles no longer required once complete), the IAD Global
+Gateway page ($3.75 billion, construction early 2028) and Axios on Concourse E
+(November 10, 14 gates, international arrivals still shuttle to customs). Left
+off the page as unsourced: daily trip counts, the June 2026 B-75/B-79 corridor
+and July 2023 board document details. No blog pairing suggested.
+
+**Checks.** tsc, lint and build pass. On a production build: page 200, title,
+canonical, VideoObject and BreadcrumbList JSON-LD, zero dashes, /videos lists the
+page and all five Shorts (77 documentaries, 121 Shorts), homepage features the
+new video, all six thumbnails 200.
+
+---
+
 ## Release 2.60 - My 10 most-read articles of 2026 (2026-12-30)
 
 **What changed.** New article `/blog/most-read-articles-2026`, "My 10 Most-Read
