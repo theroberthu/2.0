@@ -34,7 +34,12 @@ one Intentwise). All 18 unique URLs returned 200 before publishing.
 **Checks.** tsc, lint and build pass. Live: 200, title, canonical, Article and
 BreadcrumbList JSON-LD, OG image 200, zero dashes, key findings box renders,
 scorecard renders on a narrow viewport with no horizontal scroll, card links
-jump to their sections.
+jump to their sections. Card links now land below the sticky header (heading top 96px,
+header bottom 73px).
+
+**Search Console (2026-12-30).** Test Live URL passed: URL is available to Google,
+page can be indexed, 1 valid Breadcrumbs item. Request Indexing accepted ("URL was
+added to a priority crawl queue"). IndexNow 200 for the article and /blog.
 
 ---
 
