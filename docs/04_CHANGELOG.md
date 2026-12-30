@@ -6,6 +6,27 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.59 - Scorecard and verdict styles (2026-12-30)
+
+**What changed.** About 95 lines of CSS added to `src/app/globals.css`, after the
+callout styles: a scorecard card grid (`.scorecard`, `.scorecard-card`,
+`.scorecard-rank`, `.scorecard-title`), a count row (`.scorecard-tally`) and
+verdict pills (`.verdict` with `.verdict-stands`, `.verdict-weak`,
+`.verdict-miss`), all scoped under `.prose-custom-dark`. Status colors #5cc3b2,
+#c5a94e and #e8836b, each above 4.3:1 contrast on the card surface; every pill
+carries an icon and a text label, so status is never color alone. Approved by
+Robert ("add the 80 lines of new CSS as long as it doesn't break the other
+blogs", 2026-12-30) for the 2026 most-read look-back, which is still a draft.
+
+**Checks.** No post in Supabase and no component uses any of these class names,
+so existing articles are untouched. tsc, lint and production build pass. On the
+production build, six existing articles (including the Visa chart article, a
+table article and three with callouts) return 200, match none of the new
+selectors and have no horizontal scroll; a test snippet confirmed the new
+styles apply.
+
+---
+
 ## Release 2.58 - Editor's notes on five 2026 posts (2026-12-29)
 
 **What changed.** Dated "Editor's note, December 2026" callouts prepended to five
