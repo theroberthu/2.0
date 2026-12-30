@@ -32,7 +32,17 @@ and July 2023 board document details. No blog pairing suggested.
 **Checks.** tsc, lint and build pass. On a production build: page 200, title,
 canonical, VideoObject and BreadcrumbList JSON-LD, zero dashes, /videos lists the
 page and all five Shorts (77 documentaries, 121 Shorts), homepage features the
-new video, all six thumbnails 200.
+new video, all six thumbnails 200. Live: page 200 with VideoObject and
+BreadcrumbList JSON-LD, homepage featured card, /videos lists the page and all
+five Shorts, thumbnails 200, in the sitemap. IndexNow 200 for the page, /videos
+and /.
+
+**Search Console (2026-12-30).** Test Live URL passed for the video page (video
+detected, 1 valid Breadcrumbs, 1 valid Videos item), /videos and / (both
+available and indexable). Request Indexing accepted for all three. Note: before
+this request, /videos was "Crawled - currently not indexed" (last crawl October
+14, 2026); recheck in January. Requests used on 2026-12-30: four (look-back
+article, video page, /videos, /).
 
 ---
 
