@@ -37,7 +37,17 @@ statement. No blog pairing suggested.
 **Checks.** tsc, lint and build pass. On a production build: page 200, title,
 VideoObject and BreadcrumbList JSON-LD, zero dashes, /videos lists the page and
 the Short, homepage features the new video, Dulles page shows the new YouTube
-title, both thumbnails 200.
+title, both thumbnails 200. Live (commit 15a55be): page 200 with VideoObject and
+BreadcrumbList JSON-LD, homepage featured card, /videos lists the page and the
+Short, Dulles page shows the new title, thumbnails 200, in the sitemap. IndexNow
+200 for the page, /videos and /.
+
+**Search Console (2027-01-01).** Test Live URL passed for the video page (video
+detected, 1 valid Videos item, 1 valid Breadcrumbs), /videos (1 valid item) and /
+(both available and indexable). Request Indexing accepted for all three. /videos
+is still "Crawled - currently not indexed" with last crawl October 14, 2026, so
+the December 30 request has not produced a recrawl yet; recheck later in January.
+Requests used on 2027-01-01: three.
 
 **Follow-ups.** Robert may soften the Dulles YouTube title's $1.4 billion (the
 page's source says $1.3 billion). Add the ketchup example back if the
