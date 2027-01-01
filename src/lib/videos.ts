@@ -74,9 +74,190 @@ export function youtubeThumbnailUrl(id: string): string {
 
 export const VIDEOS: VideoEntry[] = [
   {
+    slug: 'grocery-price-tests-same-cart-different-price',
+    youtubeId: 'l-uNq89uJOg',
+    youtubeTitle: 'Why the Same Groceries Can Cost You More',
+    h1: 'Why the Same Groceries Can Cost You More',
+    seoTitle: 'Same Cart, Different Price: Inside Online Grocery Price Tests',
+    metaDescription:
+      'Volunteers filling the same Instacart basket at one Seattle Safeway saw totals from $114.34 to $123.93. What retailers learn from price tests, and how to compare.',
+    dek: 'Thirty-nine shoppers built the same basket at the same store. Instacart showed them five different totals.',
+    uploadDate: '2026-12-30T16:00:40-08:00',
+    duration: 'PT6M30S',
+    durationLabel: '7 min',
+    topic: 'Retail strategy',
+    subject: 'Online grocery price tests',
+    thumbnail: '/images/videos/grocery-price-tests-same-cart-different-price.jpg',
+    thumbnailAlt: 'Video thumbnail: two identical baskets of groceries side by side in a supermarket aisle, one tagged $114.34 and the other $123.93, under the words Same cart?',
+    sections: [
+      {
+        paragraphs: [
+          'Same groceries, same store, same evening. One online basket came to $114.34. Another came to $123.93. The shoppers were not doing anything wrong. They were part of a pricing experiment, and the gap is a window into what a retailer is trying to learn.',
+        ],
+      },
+      {
+        heading: 'The grocery experiment',
+        paragraphs: [
+          'In September 2025, Consumer Reports, Groundwork Collaborative and More Perfect Union asked volunteers to fill identical baskets on Instacart, from the same Safeway and Target stores, at the same time, and record the prices before checking out. Of 437 volunteers, 193 submissions were complete enough to analyze.',
+          'On September 4, 39 volunteers built the same 20-item basket at a Safeway in Seattle. Instacart showed them five different basket totals, from $114.34 to $123.93, a gap of $9.59, or 8.4%. Only 8% of those shoppers got the lowest total. Across the study, about three-quarters of the products checked were offered at more than one price. At a Safeway in Washington, D.C., a dozen Lucerne eggs appeared at five prices, from $3.99 to $4.79.',
+        ],
+      },
+      {
+        heading: 'Why retailers test prices',
+        paragraphs: [
+          'Imagine a store selling 100 boxes of cereal at $3. That is $300. Raise the price to $3.50 and sell 90 boxes, and revenue rises to $315 even though less cereal left the shelf. If only 50 people buy at the higher price, revenue falls to $175. Where that line sits depends on how sensitive customers are to price, and a store cannot know without testing.',
+          'Changing thousands of shelf tags by hand is slow. Online, a retailer can show different groups different prices and watch how demand responds.',
+        ],
+      },
+      {
+        heading: 'Instacart and Eversight',
+        paragraphs: [
+          'On September 1, 2022, Instacart announced it had acquired Eversight, an AI pricing and promotions platform for consumer brands and retailers. The announcement described one retailer using five weeks of price experiments across 30 categories to find new price points, with a 6% margin lift.',
+          'Scale makes small changes matter. Instacart reported 338.8 million orders in 2025. Instacart said retail partners set their own prices, that shoppers in the tests were randomly assigned to groups by product category and store location, and that retail partners never use personal information to set prices on Instacart.',
+        ],
+      },
+      {
+        heading: 'Three ways a digital price can change',
+        paragraphs: [
+          'Dynamic pricing moves with demand and supply, like airfares on a holiday weekend. A randomized price test shows different groups different prices to learn how they respond. Personalized pricing uses information about a shopper, such as browsing habits, to estimate what that person will pay. In January 2025, Federal Trade Commission staff published initial findings that suppliers of pricing tools could use details such as location and browsing history to target individual consumers with different prices.',
+          'Seeing two prices establishes a difference, not its cause. Store location, delivery address, promotions and package sizes can all change a comparison.',
+        ],
+      },
+      {
+        heading: 'Same sale price, different discount',
+        paragraphs: [
+          'The study also found something subtler. Instacart sometimes showed different shoppers different “original” prices for the same discounted item. At the Seattle Safeway, most volunteers saw Premium saltine crackers on sale for $3.99, but the crossed-out original price was $5.93, $5.99 or $6.69 depending on the shopper. Everyone paid the same. The bargain looked bigger to some of them.',
+          'A retailer cares about the whole basket, and about whether the customer comes back next week. That depends on trust, which is much harder to put in a pricing model.',
+        ],
+      },
+      {
+        heading: 'What happened after the study',
+        paragraphs: [
+          'The research was published on December 9, 2025. On December 22, Instacart announced it was ending item price tests on its platform. On July 22, 2026, it published pricing principles saying customers shopping from the same store location at the same time will see the same item prices, and that it will not use personal information to set prices. Retailers still set their own prices, and personalized discounts and loyalty offers remain.',
+          'In October 2026, the FTC ordered nine companies, Delta, United, JetBlue, Lyft, Uber, DoorDash, Instacart, Target and Walmart, to provide information on whether personal data is used to set prices and pay. The orders are for a study and do not allege wrongdoing. In December 2026, Consumer Reports reported that Uber and Lyft say they do not personalize base fares, but both personalize discounts and promotions. Uber’s updated privacy notice, which takes effect January 1, 2027, says riders can opt out of personalized offers.',
+        ],
+      },
+      {
+        heading: 'How to compare the final price',
+        paragraphs: [
+          'Compare what you will actually pay. Check the product size, store location, delivery or pickup fees and discounts. If you compare baskets with someone else, use the same store and shop at about the same time, save the prices and check the final total before celebrating a bigger discount.',
+          'A shelf tag tells you what a store wants for a product. A digital price can also teach the store something about you, through your decision to buy or walk away.',
+        ],
+      },
+    ],
+    takeaways: [
+      'In a September 2025 test, 39 volunteers building the same 20-item Instacart basket at one Seattle Safeway saw five totals, from $114.34 to $123.93.',
+      'About three-quarters of the products checked in the study were offered at more than one price.',
+      'Price tests let a retailer learn how demand responds; a different price is not by itself evidence of personalized pricing.',
+      'Some shoppers saw the same sale price with different crossed-out original prices, making the discount look larger or smaller.',
+      'Instacart ended item price tests in December 2025, and the FTC opened a fact-finding inquiry into personalized pricing in October 2026.',
+    ],
+    chapters: [
+      { time: '0:00', label: 'Same cart, different price' },
+      { time: '0:18', label: 'The grocery experiment' },
+      { time: '1:29', label: 'Why retailers test prices' },
+      { time: '2:08', label: 'Instacart and Eversight' },
+      { time: '2:49', label: 'Three pricing mechanisms' },
+      { time: '3:42', label: 'The ketchup discount reveal' },
+      { time: '4:21', label: 'What happened after the study' },
+      { time: '5:37', label: 'How to compare the final price' },
+    ],
+    sources: [
+      {
+        label: 'Instacart’s AI pricing experiment may be inflating your grocery bill (Consumer Reports)',
+        date: 'December 9, 2025',
+        href: 'https://www.consumerreports.org/money/questionable-business-practices/instacart-ai-pricing-experiment-inflating-grocery-bills-a1142182490/',
+        note: 'The Seattle basket totals, the 39 volunteers, about three-quarters of products at more than one price, and the saltine original-price example.',
+      },
+      {
+        label: 'New report exposes Instacart’s hidden price games (Consumer Reports press release)',
+        date: 'December 9, 2025',
+        href: 'https://www.consumerreports.org/media-room/press-releases/2025/12/new-report-exposes-instacarts-hidden-price-games/',
+        note: 'The 193 analyzed submissions, the four cities and the five egg prices in Washington, D.C.',
+      },
+      {
+        label: 'Same Cart, Different Price (Groundwork Collaborative, Consumer Reports and More Perfect Union)',
+        date: 'December 2025',
+        href: 'https://groundworkcollaborative.org/wp-content/uploads/2025/12/Same-Cart-Different-Price.pdf',
+        note: 'The full report behind the investigation.',
+      },
+      {
+        label: 'Instacart acquires Eversight (Instacart)',
+        date: 'September 1, 2022',
+        href: 'https://company.instacart.com/pressreleases/instacart-makes-it-easier-for-customers-to-save-on-groceries-with-acquisition-of-eversight',
+        note: 'Five weeks of price experiments across 30 categories and a 6% margin lift.',
+      },
+      {
+        label: 'Instacart 2025 annual report, Form 10-K (SEC)',
+        date: 'Year ended December 31, 2025',
+        href: 'https://www.sec.gov/Archives/edgar/data/1579091/000157909126000018/cart-20251231.htm',
+        note: 'Orders of 338.8 million in 2025.',
+      },
+      {
+        label: 'The truth about pricing tests on Instacart (Instacart)',
+        date: 'December 18, 2025',
+        href: 'https://company.instacart.com/updates/the-truth-about-pricing-tests-on-instacart',
+        note: 'Instacart’s description of randomized tests that do not use personal information.',
+      },
+      {
+        label: 'Ending item price tests on Instacart (Instacart)',
+        date: 'December 22, 2025',
+        href: 'https://company.instacart.com/updates/ending-item-price-tests-on-instacart',
+        note: 'The end of item price tests on the platform.',
+      },
+      {
+        label: 'Instacart pricing principles (Instacart)',
+        date: 'July 22, 2026',
+        href: 'https://company.instacart.com/updates/instacartpricing',
+        note: 'Same items, same time, same store location, same price.',
+      },
+      {
+        label: 'FTC surveillance pricing study initial findings (Federal Trade Commission)',
+        date: 'January 2025',
+        href: 'https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-surveillance-pricing-study-indicates-wide-range-personal-data-used-set-individualized-consumer',
+        note: 'Staff findings on how location and browsing history can be used to set individualized prices.',
+      },
+      {
+        label: 'FTC launches personalized pricing and compensation inquiry (Federal Trade Commission)',
+        date: 'October 2026',
+        href: 'https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-launches-personalized-pricing-compensation-inquiry',
+        note: 'Orders to nine companies under Section 6(b), for a study.',
+      },
+      {
+        label: 'Uber and Lyft reveal how they use your data to personalize discounts (Consumer Reports)',
+        date: 'December 21, 2026',
+        href: 'https://www.consumerreports.org/money/ride-hailing/lyft-uber-privacy-policies-personalized-prices-a4904921310/',
+        note: 'Base fares not personalized, discounts are; Uber’s notice takes effect January 1, 2027.',
+      },
+    ],
+    sourcesNote:
+      'The study prices are from 2025 and do not show current pricing. Different prices do not by themselves show personalized pricing, and the FTC inquiry is fact-finding. The shoppers in the video are illustrative, not study participants.',
+    related: [
+      {
+        href: '/videos/instacart-caper-cart-wind-down',
+        title: 'Why Instacart Is Winding Down Its AI Shopping Cart',
+        note: 'Another Instacart technology bet, and why it is ending.',
+      },
+      {
+        href: '/videos/walmart-store-ready-grocery-pallets',
+        title: 'Why Walmart Cares Which Groceries Go on Top',
+        note: 'The operations side of grocery economics.',
+      },
+    ],
+    credits:
+      'Illustrative footage: Kindel Media, Kampus Production, Tima Miroshnichenko, Mikhail Nilov, Engin Akyurt, Jack Sparrow, Gustavo Fring, Ahimsa - OM, fauxels, Tiger Lily and Ingo Joseph via Pexels. Aircraft window footage via Mixkit. Heinz photo: Erik Mclean via Pexels. The footage and thumbnail illustrate the reported examples; the shoppers are not the study participants. Price displays are original reconstructions. Music: Filaments by Scott Buckley, CC BY 4.0, excerpted and mixed. Narration uses Robert Hu’s authorized AI voice.',
+    feature: {
+      eyebrow: 'Featured Video',
+      title: 'Why the Same Groceries Can Cost You More',
+      description:
+        'Thirty-nine shoppers filled the same online basket at the same store and saw five different totals. What a price test teaches a retailer, and how to compare.',
+      cta: 'Watch the video',
+    },
+  },
+  {
     slug: 'dulles-mobile-lounge-plane-mate',
     youtubeId: 'CiAee9g_cec',
-    youtubeTitle: 'Why This Airport Still Needs Gates on Wheels',
+    youtubeTitle: 'Why Does Dulles Still Need These Trucks After Building a $1.4 Billion Train System?',
     h1: 'Why Dulles Still Needs Gates on Wheels',
     seoTitle: 'Why Dulles Airport Still Runs Mobile Lounges and Plane Mates',
     metaDescription:
@@ -10562,7 +10743,7 @@ export const VIDEOS: VideoEntry[] = [
 ]
 
 /** Slug of the video shown in the homepage Featured Video slot, or null to hide it. */
-export const FEATURED_VIDEO_SLUG: string | null = 'dulles-mobile-lounge-plane-mate'
+export const FEATURED_VIDEO_SLUG: string | null = 'grocery-price-tests-same-cart-different-price'
 
 export function getVideo(slug: string): VideoEntry | undefined {
   return VIDEOS.find((v) => v.slug === slug)
@@ -10611,6 +10792,7 @@ export type ShortEntry = {
 }
 
 export const SHORTS: ShortEntry[] = [
+  { youtubeId: 'QpxOe_7lemY', title: 'Why Electric Trucks Can Lease Their Batteries', uploadDate: '2026-12-30T14:00:12-08:00', durationLabel: '0:42', thumbnail: '/images/shorts/QpxOe_7lemY.jpg', related: ['catl-electric-truck-battery-swap'] },
   { youtubeId: '0jOmq8YWSkQ', title: 'Why Southwest Took Out Six Seats', uploadDate: '2026-12-29T14:00:34-08:00', durationLabel: '0:45', thumbnail: '/images/shorts/0jOmq8YWSkQ.jpg', related: ['southwest-assigned-seating-extra-legroom'] },
   { youtubeId: 'H_sP_qXWTPw', title: 'The Small Icebreaker That Freed a 678-Foot Freighter', uploadDate: '2026-12-28T14:00:39-08:00', durationLabel: '0:35', thumbnail: '/images/shorts/H_sP_qXWTPw.jpg', related: ['coast-guard-icebreaker-mackinaw-wilfred-sykes'] },
   { youtubeId: 'btPP3QoyAkA', title: 'Why 3M Gave Away Post-it Notes', uploadDate: '2026-12-27T14:00:33-08:00', durationLabel: '0:35', thumbnail: '/images/shorts/btPP3QoyAkA.jpg' },

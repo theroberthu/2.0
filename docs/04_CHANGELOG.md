@@ -6,6 +6,45 @@ thematic, not strict semver.
 
 ---
 
+## Release 2.62 - Grocery price tests video page, one Short, Dulles title (2027-01-01)
+
+**What changed.** New documentary companion page
+`/videos/grocery-price-tests-same-cart-different-price` ("Why the Same Groceries
+Can Cost You More", YouTube l-uNq89uJOg, uploaded December 30, 6:30, topic Retail
+strategy), now the homepage featured video (`FEATURED_VIDEO_SLUG`, replacing the
+Dulles page). New Short "Why Electric Trucks Can Lease Their Batteries"
+(QpxOe_7lemY) at the top of `SHORTS`, related to the CATL battery-swap page. The
+Dulles page's `youtubeTitle` updated to the retitled YouTube video ("Why Does
+Dulles Still Need These Trucks After Building a $1.4 Billion Train System?");
+page copy unchanged and still uses the MWAA paper's $1.3 billion. Local
+thumbnails in `public/images/videos/` and `public/images/shorts/` (540x960).
+
+**Sourcing.** Page text written from the YouTube transcript and checked against
+Consumer Reports (December 9, 2025 investigation and press release: Seattle
+basket totals $114.34 to $123.93, 39 volunteers, 193 analyzed submissions, about
+three-quarters of products at more than one price, D.C. egg prices, the saltine
+original-price example), Instacart (Eversight acquisition September 1, 2022;
+pricing-tests statement December 18, 2025; end of item price tests December 22,
+2025; pricing principles July 22, 2026), Instacart's 2025 10-K (338.8 million
+orders), the FTC (January 2025 surveillance pricing findings; October 2026 6(b)
+orders to nine companies) and Consumer Reports on Uber and Lyft (December 21,
+2026). Changed from the narration: "74%" shown as "about three-quarters"; the
+ketchup crossed-out-price example ($4.99 sale, $5.29 or $5.59 original) could not
+be sourced, so the page uses Consumer Reports' saltine example of the same
+tactic; "a small group of retail partners" dropped as not in Instacart's
+statement. No blog pairing suggested.
+
+**Checks.** tsc, lint and build pass. On a production build: page 200, title,
+VideoObject and BreadcrumbList JSON-LD, zero dashes, /videos lists the page and
+the Short, homepage features the new video, Dulles page shows the new YouTube
+title, both thumbnails 200.
+
+**Follow-ups.** Robert may soften the Dulles YouTube title's $1.4 billion (the
+page's source says $1.3 billion). Add the ketchup example back if the
+Same-Cart report confirms the prices.
+
+---
+
 ## Release 2.61 - Dulles gates-on-wheels video page and five Shorts (2026-12-30)
 
 **What changed.** New documentary companion page
